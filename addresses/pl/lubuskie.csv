@@ -65,11 +65,11 @@ lat,lon,housenumber,street,city
 52.3466507,14.5511517,20,Karl-Marx-Straße,Frankfurt (Oder)
 52.346814,14.5511132,21,Karl-Marx-Straße,Frankfurt (Oder)
 52.346973,14.5510757,22,Karl-Marx-Straße,Frankfurt (Oder)
-52.3469355,14.5502449,176,Karl-Marx-Straße,Frankfurt (Oder)
-52.3467749,14.5502681,177,Karl-Marx-Straße,Frankfurt (Oder)
-52.3466169,14.5502909,178,Karl-Marx-Straße,Frankfurt (Oder)
-52.3464551,14.5503143,179,Karl-Marx-Straße,Frankfurt (Oder)
-52.3462991,14.5503368,180,Karl-Marx-Straße,Frankfurt (Oder)
+52.3470358,14.5502304,176,Karl-Marx-Straße,Frankfurt (Oder)
+52.3468827,14.5502525,177,Karl-Marx-Straße,Frankfurt (Oder)
+52.3467308,14.5502745,178,Karl-Marx-Straße,Frankfurt (Oder)
+52.3465819,14.550296,179,Karl-Marx-Straße,Frankfurt (Oder)
+52.3464282,14.5503182,180,Karl-Marx-Straße,Frankfurt (Oder)
 52.3455471,14.5504415,183,Karl-Marx-Straße,Frankfurt (Oder)
 52.3453697,14.5504657,184,Karl-Marx-Straße,Frankfurt (Oder)
 52.3451864,14.5504907,185,Karl-Marx-Straße,Frankfurt (Oder)
@@ -81,7 +81,6 @@ lat,lon,housenumber,street,city
 52.3438942,14.5506808,191,Karl-Marx-Straße,Frankfurt (Oder)
 52.3429004,14.5506971,193,Karl-Marx-Straße,Frankfurt (Oder)
 52.3491134,14.5577246,1,Jedności Robotniczej,Słubice
-52.3424907,14.5514781,8,Logenstraße,Frankfurt (Oder)
 52.3520724,14.5604021,23,Plac Przyjaźni,Słubice
 51.5163903,14.7628518,68,Skerbersdorfer Straße,Krauschwitz
 52.5804748,14.6395063,1,Władysława Sikorskiego,Kostrzyn nad Odrą
@@ -160,7 +159,7 @@ lat,lon,housenumber,street,city
 51.8778653,16.0712658,1a,Ludwika Waryńskiego,Sława
 52.5927843,15.4935784,15a,2 Lutego,Skwierzyna
 51.779901,14.9845748,1,Władysława Reymonta,Lubsko
-51.8143624,16.3074783,20,Wolsztyńska,Wschowa
+51.8143858,16.3075146,20,Wolsztyńska,Wschowa
 52.7400121,15.2273999,44,Kosynierów Gdyńskich,Gorzów Wielkopolski
 52.2396364,15.5358262,51,,Świebodzin
 51.9354,15.5061,9,Generała Władysława Sikorskiego,Zielona Góra
@@ -202,6 +201,7 @@ lat,lon,housenumber,street,city
 51.9626729,14.7024792,17,Kupferhammerstraße,Guben
 51.9447471,14.7060717,17,Rosa-Luxemburg-Straße,Guben
 51.9476024,14.7054277,14,Pestalozzistraße,Guben
+52.340911,14.5401672,3,Winsestraße,Frankfurt (Oder)
 51.5465748,14.7200264,71,Kirchstraße,Bad Muskau
 51.5457399,14.7206874,49,Kirchstraße,Bad Muskau
 51.5429515,14.7272767,29,Clara-Zetkin-Straße,Bad Muskau
@@ -214,15 +214,14 @@ lat,lon,housenumber,street,city
 52.3439543,14.5528948,31,Große Scharrnstraße,Frankfurt (Oder)
 52.3444558,14.5527824,28,Große Scharrnstraße,Frankfurt (Oder)
 52.344638,14.5522578,2,Schmalzgasse,Frankfurt (Oder)
-52.3460036,14.55037,181,Karl-Marx-Straße,Frankfurt (Oder)
+52.3462765,14.5503401,181,Karl-Marx-Straße,Frankfurt (Oder)
 52.3445095,14.5520312,3,Schmalzgasse,Frankfurt (Oder)
 52.344648,14.5524353,1,Schmalzgasse,Frankfurt (Oder)
-52.3458556,14.5503914,182,Karl-Marx-Straße,Frankfurt (Oder)
 52.3436617,14.5530097,32,Große Scharrnstraße,Frankfurt (Oder)
 52.3441231,14.5528547,30,Große Scharrnstraße,Frankfurt (Oder)
 52.3437623,14.5530101,32,Große Scharrnstraße,Frankfurt (Oder)
-52.3459461,14.5504409,182,Karl-Marx-Straße,Frankfurt (Oder)
-52.3435955,14.5521207,3,Brunnenplatz,Frankfurt (Oder)
+52.3459945,14.5503747,182,Karl-Marx-Straße,Frankfurt (Oder)
+52.3436351,14.5522345,3,Brunnenplatz,Frankfurt (Oder)
 52.3442967,14.5528202,29,Große Scharrnstraße,Frankfurt (Oder)
 52.3436435,14.5524908,2,Brunnenplatz,Frankfurt (Oder)
 52.3440465,14.5538998,2,Marktplatz,Frankfurt (Oder)
@@ -325,8 +324,8 @@ lat,lon,housenumber,street,city
 51.7810983,14.9822127,25,Leopolda Staffa,Lubsko
 51.7818578,14.9799474,5,Leopolda Staffa,Lubsko
 51.7817658,14.9802006,7,Leopolda Staffa,Lubsko
-52.3537882,14.5497392,10,Klingestraße,Frankfurt (Oder)
-52.3538895,14.5500747,11,Klingestraße,Frankfurt (Oder)
+52.353808,14.5497444,10,Klingestraße,Frankfurt (Oder)
+52.353905,14.5500569,11,Klingestraße,Frankfurt (Oder)
 52.3527724,14.5482829,15,Berliner Straße,Frankfurt (Oder)
 52.3527846,14.5484719,15,Klingestraße,Frankfurt (Oder)
 52.3528452,14.5482563,16,Berliner Straße,Frankfurt (Oder)
@@ -362,10 +361,10 @@ lat,lon,housenumber,street,city
 52.3520715,14.5499833,43,Ziegelstraße,Frankfurt (Oder)
 52.3517501,14.5489111,5,Berliner Straße,Frankfurt (Oder)
 52.3519451,14.548812,6,Berliner Straße,Frankfurt (Oder)
-52.3531062,14.5492824,6,Klingestraße,Frankfurt (Oder)
-52.3533121,14.5491808,7,Klingestraße,Frankfurt (Oder)
-52.3535375,14.5490696,8,Klingestraße,Frankfurt (Oder)
-52.3536914,14.5494185,9,Klingestraße,Frankfurt (Oder)
+52.3531608,14.5494898,6,Klingestraße,Frankfurt (Oder)
+52.3533672,14.5493894,7,Klingestraße,Frankfurt (Oder)
+52.3535038,14.5492298,8,Klingestraße,Frankfurt (Oder)
+52.3537148,14.5494382,9,Klingestraße,Frankfurt (Oder)
 51.9513813,14.7182351,19,Frankfurter Straße,Guben
 51.9514608,14.7199763,46,Frankfurter Straße,Guben
 51.9560163,14.704144,96,Karl-Marx-Straße,Guben
@@ -774,7 +773,7 @@ lat,lon,housenumber,street,city
 52.3447267,14.5500591,9,Wollenweberstraße,Frankfurt (Oder)
 52.3464323,14.5430064,38,Rosa-Luxemburg-Straße,Frankfurt (Oder)
 52.3464406,14.5431626,39,Rosa-Luxemburg-Straße,Frankfurt (Oder)
-52.3469145,14.5473023,42,Rosa-Luxemburg-Straße,Frankfurt (Oder)
+52.3468852,14.5472429,42,Rosa-Luxemburg-Straße,Frankfurt (Oder)
 52.3430924,14.546134,22,Franz-Mehring-Straße,Frankfurt (Oder)
 52.3428707,14.5461259,22A,Franz-Mehring-Straße,Frankfurt (Oder)
 52.342451,14.5460712,23,Franz-Mehring-Straße,Frankfurt (Oder)
@@ -6115,9 +6114,9 @@ lat,lon,housenumber,street,city
 52.3475514,14.5417613,29,Grüner Weg,Frankfurt (Oder)
 52.3491824,14.5489472,3,An der Alten Universität,Frankfurt (Oder)
 52.3473489,14.5446484,3,Bruno-Peters-Berg,Frankfurt (Oder)
-52.3476101,14.5429099,36,Sophienstraße,Frankfurt (Oder)
-52.3476311,14.5431227,37,Sophienstraße,Frankfurt (Oder)
-52.3476511,14.5433265,38,Sophienstraße,Frankfurt (Oder)
+52.3476243,14.5429178,36,Sophienstraße,Frankfurt (Oder)
+52.3476438,14.5431172,37,Sophienstraße,Frankfurt (Oder)
+52.3476643,14.5433267,38,Sophienstraße,Frankfurt (Oder)
 52.3491547,14.5487585,4,An der Alten Universität,Frankfurt (Oder)
 52.3473812,14.5450525,4,Bruno-Peters-Berg,Frankfurt (Oder)
 52.3489964,14.5487401,5,An der Alten Universität,Frankfurt (Oder)
@@ -9051,7 +9050,6 @@ lat,lon,housenumber,street,city
 51.9558904,14.7061493,2,Cottbuser Platz,Guben
 51.9557217,14.7062184,3,Cottbuser Platz,Guben
 51.9555878,14.706238,4,Cottbuser Platz,Guben
-51.957991,14.7046349,27,Cottbuser Platz,Guben
 51.957643,14.6985056,15,Cottbuser Straße,Guben
 51.9582163,14.6935578,46,Cottbuser Straße,Guben
 51.9582111,14.6934456,48,Cottbuser Straße,Guben
@@ -14829,7 +14827,6 @@ lat,lon,housenumber,street,city
 51.77779,14.96153,17,Kolejowa,Lubsko
 51.79654,14.97472,17,Pokoju,Lubsko
 51.79844,14.90082,17,,
-51.82682,14.92302,17,,
 51.77551,14.97048,17A,3 Maja,Lubsko
 51.7843,14.97272,17a,Wrocławska,Lubsko
 51.78438,14.97277,17b,Wrocławska,Lubsko
@@ -15470,7 +15467,6 @@ lat,lon,housenumber,street,city
 51.63992,15.07099,20,,
 51.56533,15.14586,20A,Osiedle,Mirostowice Dolne
 51.67622,15.16323,20A,,
-51.6858,15.07255,34,,
 51.60763,15.08813,20a,,
 51.63362,15.20844,22B,,
 51.71913,15.16534,23B,Dolna,Bieniów
@@ -15493,8 +15489,6 @@ lat,lon,housenumber,street,city
 51.57164,15.15612,32,Kolejowa,Mirostowice Dolne
 51.60414,15.09004,33,,
 51.60417,15.08997,33A,,
-51.68591,15.07254,33A,,
-51.68569,15.07198,33C,,
 51.57001,15.09221,34,,
 51.61038,15.04674,34,,
 51.64009,15.06449,34,,
@@ -15816,7 +15810,7 @@ lat,lon,housenumber,street,city
 51.8577432,14.8217652,50B,,
 51.8576395,14.8218486,50C,,
 51.8575649,14.8218647,50D,,
-52.05838,14.77409,50D,,
+52.0583635,14.7740323,50D,,
 51.85784,14.82208,50E,,
 51.85794,14.82215,50F,,
 51.85795,14.82228,50G,,
@@ -20739,6 +20733,7 @@ lat,lon,housenumber,street,city
 52.3461162,14.5512132,18,Karl-Marx-Straße,Frankfurt (Oder)
 52.3405091,14.5532567,2,Heinrich-von-Stephan-Straße,Frankfurt (Oder)
 52.3473838,14.5502111,175,Karl-Marx-Straße,Frankfurt (Oder)
+52.3422391,14.5517791,8,Logenstraße,Frankfurt (Oder)
 51.8062641,15.7218365,5,Harcerska,Nowa Sól
 52.0969,15.61773,1,Wiejska,Sulechów
 52.09497,15.62784,1,Wojska Polskiego,Sulechów
@@ -22490,7 +22485,6 @@ lat,lon,housenumber,street,city
 52.59917,14.65275,1,Osiedle Leśne,Kostrzyn nad Odrą
 52.5889247,14.6500547,1,Osiedle Mieszka I,Kostrzyn nad Odrą
 52.59236,14.66933,1,Przyjazna,Kostrzyn nad Odrą
-52.61573,14.61501,1,Ustronie,Kostrzyn nad Odrą
 52.58869,14.65521,10,Mikołaja Kopernika,Kostrzyn nad Odrą
 52.5887939,14.6494782,10,Osiedle Mieszka I,Kostrzyn nad Odrą
 52.59881,14.68737,10,Osiedle Warniki,Kostrzyn nad Odrą
@@ -23159,7 +23153,7 @@ lat,lon,housenumber,street,city
 51.64141,15.12261,47,Henryka Wieniawskiego,Żary
 51.64325,15.12691,47,Karola Szymanowskiego,Żary
 51.64018,15.12138,47,Kazimierza Wielkiego,Żary
-51.62902,15.12818,47,Stefana Okrzei,Żary
+51.6290038,15.1282174,47,Stefana Okrzei,Żary
 51.63208,15.12023,47,Szarych Szeregów,Żary
 51.64022,15.1214,47a,Kazimierza Wielkiego,Żary
 51.64295,15.12416,48,Ignacego Paderewskiego,Żary
@@ -23180,7 +23174,7 @@ lat,lon,housenumber,street,city
 51.63018,15.12581,1,Częstochowska,Żary
 51.6380002,15.1443271,1,Emilii Plater,Żary
 51.64269,15.1297,1,Fryderyka Chopina,Żary
-51.62994,15.12983,1,Gabrieli Zapolskiej,Żary
+51.6299801,15.1298833,1,Gabrieli Zapolskiej,Żary
 51.64603,15.13362,1,Jana Kilińskiego,Żary
 51.64982,15.13198,1,Juliana Ursyna Niemcewicza,Żary
 51.64137,15.12517,1,Karola Szymanowskiego,Żary
@@ -23468,7 +23462,7 @@ lat,lon,housenumber,street,city
 51.63006,15.12572,3,Częstochowska,Żary
 51.6378556,15.1443775,3,Emilii Plater,Żary
 51.64258,15.12958,3,Fryderyka Chopina,Żary
-51.62989,15.12997,3,Gabrieli Zapolskiej,Żary
+51.6299225,15.1300261,3,Gabrieli Zapolskiej,Żary
 51.63116,15.12667,3,Głogowska,Żary
 51.64556,15.14444,3,Jacka Malczewskiego,Żary
 51.64983,15.13211,3,Juliana Ursyna Niemcewicza,Żary
@@ -23496,9 +23490,9 @@ lat,lon,housenumber,street,city
 51.64504,15.12693,31,Krótka,Żary
 51.6482,15.13572,33,Stanisława Staszica,Żary
 51.63258,15.1219,33,Szarych Szeregów,Żary
-51.62716,15.1336,33,Wincentego Witosa,Żary
-51.62705,15.13367,33A,Wincentego Witosa,Żary
-51.62693,15.13374,33B,Wincentego Witosa,Żary
+51.6271375,15.1336107,33,Wincentego Witosa,Żary
+51.6270267,15.1336767,33A,Wincentego Witosa,Żary
+51.6268992,15.1337641,33B,Wincentego Witosa,Żary
 51.63985,15.12282,33a,17 Lutego,Żary
 51.63526,15.15318,34,Adama Mickiewicza,Żary
 51.643,15.12485,34,Ignacego Paderewskiego,Żary
@@ -23582,14 +23576,14 @@ lat,lon,housenumber,street,city
 51.64078,15.12196,46,Karola Kurpińskiego,Żary
 51.64149,15.12231,49,Henryka Wieniawskiego,Żary
 51.64335,15.12703,49,Karola Szymanowskiego,Żary
-51.62886,15.12799,49,Stefana Okrzei,Żary
+51.628848,15.1280353,49,Stefana Okrzei,Żary
 51.63203,15.12041,49,Szarych Szeregów,Żary
 51.62933,15.14817,4a,Tatrzańska,Żary
 51.62393,15.12385,4b,Zgorzelecka,Żary
 51.62995,15.12559,5,Częstochowska,Żary
 51.6380466,15.1447449,5,Emilii Plater,Żary
 51.64246,15.12943,5,Fryderyka Chopina,Żary
-51.62982,15.13016,5,Gabrieli Zapolskiej,Żary
+51.6298607,15.1301838,5,Gabrieli Zapolskiej,Żary
 51.63286,15.1536,5,Generała Jana Henryka Dąbrowskiego,Żary
 51.64635,15.13391,5,Jana Kilińskiego,Żary
 51.64002,15.12348,5,Karola Kurpińskiego,Żary
@@ -23665,7 +23659,7 @@ lat,lon,housenumber,street,city
 51.6383024,15.1415018,7,Bolesława Chrobrego,Żary
 51.637906,15.1447839,7,Emilii Plater,Żary
 51.64233,15.12934,7,Fryderyka Chopina,Żary
-51.62977,15.13031,7,Gabrieli Zapolskiej,Żary
+51.6298036,15.1303452,7,Gabrieli Zapolskiej,Żary
 51.64356,15.12379,7,Ignacego Paderewskiego,Żary
 51.64006,15.12337,7,Karola Kurpińskiego,Żary
 51.64152,15.12468,7,Karola Szymanowskiego,Żary
@@ -23696,7 +23690,7 @@ lat,lon,housenumber,street,city
 51.60204,15.16959,8a,Generała Władysława Sikorskiego,Żary
 51.60199,15.16972,8b,Generała Władysława Sikorskiego,Żary
 51.64226,15.12925,9,Fryderyka Chopina,Żary
-51.6297,15.13049,9,Gabrieli Zapolskiej,Żary
+51.6297437,15.1305138,9,Gabrieli Zapolskiej,Żary
 51.64365,15.12386,9,Ignacego Paderewskiego,Żary
 51.64664,15.13403,9,Jana Kilińskiego,Żary
 51.64982,15.13293,9,Juliana Ursyna Niemcewicza,Żary
@@ -24427,6 +24421,7 @@ lat,lon,housenumber,street,city
 51.9454893,15.5214465,17,Stanisława Wyspiańskiego,Zielona Góra
 51.563335,15.5253688,13A,Niepodległości,Szprotawa
 51.5635031,15.5290789,33,Marii Konopnickiej,Szprotawa
+51.6291765,15.129656,1,Hutnicza,Żary
 51.9329069,15.5849929,30,Stary Kisielin-Pionierów Lubuskich,Zielona Góra
 51.9444229,15.5133516,21,Kazimierza Wielkiego,Zielona Góra
 52.80666,14.84029,10,,
@@ -26491,7 +26486,6 @@ lat,lon,housenumber,street,city
 52.4781265,15.7628384,15,Kuligowska,Pszczew
 52.4790103,15.7604597,21A,Kuligowska,Pszczew
 52.4467277,15.789828,8A,,
-52.4278748,15.7923082,29,,
 51.6370571,15.1348887,7,Przeładunkowa,Żary
 51.6369873,15.1348167,7,Przeładunkowa,Żary
 51.9591453,15.4958191,126a,Stefana Batorego,Zielona Góra
@@ -26523,9 +26517,9 @@ lat,lon,housenumber,street,city
 51.9479336,14.7149125,37 b,Wilkestraße,Guben
 51.9476955,14.7151646,37 a,Wilkestraße,Guben
 51.9465967,14.7130682,12 c,Wilkestraße,Guben
-51.946623,14.7135838,12 b,Wilkestraße,Guben
+51.946623,14.7135838,12b,Wilkestraße,Guben
 51.9465994,14.7127587,12,Wilkestraße,Guben
-51.9466705,14.714258,12 a,Wilkestraße,Guben
+51.9466705,14.714258,12a,Wilkestraße,Guben
 51.9473731,14.7138047,3,Märkische Straße,Guben
 51.947884,14.7138181,1 a,Wilkestraße,Guben
 51.9470826,14.7145209,7,Wilkestraße,Guben
@@ -27625,6 +27619,7 @@ lat,lon,housenumber,street,city
 52.3130483,15.0686695,9a,Kwiatowa,Torzym
 52.3130395,15.0684632,9b,Kwiatowa,Torzym
 52.303322,14.6598809,43,,
+52.7386199,15.1968195,48,,
 52.0089306,15.4217263,69,Zielonogórska,Czerwieńsk
 52.0126973,15.4266253,9,Łężycka,Czerwieńsk
 52.013124,15.4222398,1A,Bolesława Chrobrego,Czerwieńsk
@@ -27974,7 +27969,7 @@ lat,lon,housenumber,street,city
 52.3451665,14.551393,14,Karl-Marx-Straße,Frankfurt (Oder)
 52.3453331,14.551371,15,Karl-Marx-Straße,Frankfurt (Oder)
 52.3437831,14.5515327,8,Karl-Marx-Straße,Frankfurt (Oder)
-52.3436082,14.5519561,4,Brunnenplatz,Frankfurt (Oder)
+52.3436264,14.5519543,4,Brunnenplatz,Frankfurt (Oder)
 52.3503921,14.5505113,16,Schulstraße,Frankfurt (Oder)
 52.3505612,14.5497958,9,Karl-Ritter-Platz,Frankfurt (Oder)
 52.3505817,14.5499788,8,Karl-Ritter-Platz,Frankfurt (Oder)
@@ -28142,7 +28137,7 @@ lat,lon,housenumber,street,city
 51.9405067,15.4957454,19,Aleja Wojska Polskiego,Zielona Góra
 51.9423901,15.4961719,61,Lisia,Zielona Góra
 51.9424215,15.4961021,61,Lisia,Zielona Góra
-51.9397908,15.5060987,16,Stefana Żeromskiego,Zielona Góra
+51.939764,15.5060762,16,Stefana Żeromskiego,Zielona Góra
 51.9392864,15.502003,3,Mikołaja Reja,Zielona Góra
 51.9410011,15.5080031,11A,Aleja Niepodległości,Zielona Góra
 51.9412475,15.5079977,13,Aleja Niepodległości,Zielona Góra
@@ -28586,7 +28581,6 @@ lat,lon,housenumber,street,city
 51.5229259,14.7249482,89b,Muskauer Straße,Krauschwitz
 51.5228508,14.724876,89a,Muskauer Straße,Krauschwitz
 51.5228008,14.7249677,89,Muskauer Straße,Krauschwitz
-52.4761025,15.7848458,3,Kasztanowa,Pszczew
 52.4884163,15.7769329,20,Międzychodzka,Pszczew
 51.5111419,14.7685741,124,Am Sportplatz,Krauschwitz
 51.5110518,14.7686691,122,Am Sportplatz,Krauschwitz
@@ -29593,7 +29587,6 @@ lat,lon,housenumber,street,city
 51.6902767,14.7176,11,Groß Bademeuseler Straße,Forst (Lausitz)
 51.6897446,14.7175786,14,Groß Bademeuseler Straße,Forst (Lausitz)
 51.8028963,14.6002078,13A,Briesniger Hauptstraße,Forst (Lausitz)
-52.3513438,15.305469,10H,,
 51.7131144,14.6669801,10,Wildweg,Forst (Lausitz)
 51.7134908,14.6671262,8,Wildweg,Forst (Lausitz)
 51.7071902,14.6777679,1,Zur Försterei,Forst (Lausitz)
@@ -30761,6 +30754,7 @@ lat,lon,housenumber,street,city
 52.5894566,14.5898245,9,Gorgaster Weg,Bleyen-Genschmar
 52.5902209,14.5924569,6,Gorgaster Weg,Bleyen-Genschmar
 51.9395577,14.703889,68,Kaltenborner Straße,Guben
+51.560973,14.803078,35B,,Czaple
 51.6343863,15.1351195,5A,Stefana Okrzei,Żary
 51.9448626,15.4867704,19,Działkowa,Zielona Góra
 51.9448305,15.4868362,19,Działkowa,Zielona Góra
@@ -30815,8 +30809,6 @@ lat,lon,housenumber,street,city
 52.3304044,15.28506,6,Podgórna,Łagów
 52.335259,15.2854268,10,Sulęcińska,Łagów
 52.338441,15.2974389,1,Szkolna,Łagów
-52.3558481,15.3109151,49,,
-52.3495203,15.3087275,1G,,
 52.3306408,15.2877867,6,Ignacego Jana Paderewskiego,Łagów
 52.6729758,15.3333122,11A,Bławatkowa,Deszczno
 52.6731934,15.3335095,13,Bławatkowa,Deszczno
@@ -32328,17 +32320,16 @@ lat,lon,housenumber,street,city
 51.6095676,15.1828036,28,Generała Leopolda Okulickiego,Żary
 51.6082898,15.1814811,1,Generała Leopolda Okulickiego,Żary
 51.6096323,15.1838838,26,Generała Leopolda Okulickiego,Żary
-51.6406967,15.1264683,3e,Henryka Wieniawskiego,Żary
+51.6407459,15.1265159,3e,Henryka Wieniawskiego,Żary
 51.6331606,15.1274614,5D,Zwycięzców,Żary
 51.6330927,15.1280351,5C,Zwycięzców,Żary
 51.6198446,15.118091,44a,Zgorzelecka,Żary
 51.6232492,15.1235657,6a,Zgorzelecka,Żary
 51.6198354,15.1183978,42A,Zgorzelecka,Żary
 51.6189049,15.1161451,54,Zgorzelecka,Żary
-51.6210228,15.1419671,14A,Leśna,Żary
-51.6208735,15.1401839,6,Leśna,Żary
-51.6216009,15.1429465,18B,Leśna,Żary
-51.6207074,15.1471835,37,Leśna,Żary
+51.6210629,15.141969,14A,Leśna,Żary
+51.620929,15.1401679,6,Leśna,Żary
+51.6215969,15.1429992,18B,Leśna,Żary
 51.6316397,15.1444589,6,Kujawska,Żary
 51.6322951,15.1519866,18,Józefa Ignacego Kraszewskiego,Żary
 51.633437,15.15345,13A,Józefa Ignacego Kraszewskiego,Żary
@@ -32398,7 +32389,6 @@ lat,lon,housenumber,street,city
 51.657608,15.0902559,76H,,
 51.6574398,15.0903355,76I,,
 51.6543751,15.1082555,101F,,
-51.6622322,15.1130178,91C,,
 51.6565583,15.1040855,54L,,
 51.6565242,15.1044314,54D,,
 51.6580029,15.1177934,17A,,
@@ -32557,7 +32547,6 @@ lat,lon,housenumber,street,city
 51.6346249,15.1228477,26,Katowicka,Żary
 51.6204341,15.1277859,11,Kalinowa,Żary
 51.6192277,15.1258645,8,Kalinowa,Żary
-51.6291204,15.1297892,1,Hutnicza,Żary
 51.6202802,15.1274378,5,Irysowa,Żary
 51.6264945,15.1188305,14,Fabryczna,Żary
 51.6255187,15.1207056,7,Fabryczna,Żary
@@ -32842,7 +32831,6 @@ lat,lon,housenumber,street,city
 51.8269079,14.9780637,170,,
 51.7910388,14.9740677,50b,Krakowskie Przedmieście,Lubsko
 51.7323553,14.89876,6d,,
-51.7205312,15.0142041,31B,,
 51.7897836,14.9701026,25,Kanałowa,Lubsko
 51.785415,14.971128,2,Tkacka,Lubsko
 51.7847489,14.9701396,2,Gazowa,Lubsko
@@ -32924,7 +32912,6 @@ lat,lon,housenumber,street,city
 51.7916849,14.9371299,6,Ignacego Paderewskiego,Lubsko
 51.7877239,14.9491417,55b,Przemysłowa,Lubsko
 51.7738136,14.9731239,11A,Artyleryjska,Lubsko
-51.7268443,15.0196043,65C,,
 51.7954772,14.9201351,67,,
 51.8082349,15.0434581,29,,
 51.7920131,14.9742599,64c,Krakowskie Przedmieście,Lubsko
@@ -33067,6 +33054,7 @@ lat,lon,housenumber,street,city
 52.487122,14.6508198,41,Różana,Górzyca
 52.3469412,14.548872,43,Rosa-Luxemburg-Straße,Frankfurt (Oder)
 52.0539453,15.4732713,17b,Sulechowska,Pomorsko
+52.3286576,14.5452493,39,Konrad-Wachsmann-Straße,Frankfurt (Oder)
 52.73852,15.2234357,7,Aleksandra Kotsisa,Gorzów Wielkopolski
 52.7386689,15.2234286,9,Aleksandra Kotsisa,Gorzów Wielkopolski
 52.738795,15.2236177,11,Aleksandra Kotsisa,Gorzów Wielkopolski
@@ -33627,7 +33615,6 @@ lat,lon,housenumber,street,city
 52.0937969,15.6217081,24,Styczniowa,Sulechów
 52.1368274,15.7738679,21A,Szkolna,Nowe Kramsko
 52.1368996,15.7738298,21,Szkolna,Nowe Kramsko
-51.6292827,15.130751,12,Gabrieli Zapolskiej,Żary
 52.7312328,15.2406893,8,Generała Władysława Sikorskiego,Gorzów Wielkopolski
 52.4477454,15.5642819,28,Jana Zamoyskiego,Międzyrzecz
 52.4479571,15.5643994,29,Jana Zamoyskiego,Międzyrzecz
@@ -38191,7 +38178,6 @@ lat,lon,housenumber,street,city
 52.0479426,15.0161468,17A,,
 52.0482215,15.0163565,16A,,
 52.0485627,15.0170901,15A,,
-52.2343037,15.2362894,19C,,
 52.2352087,15.2396805,42,Osiedle Wiśniowe,Kosobudz
 52.2655407,14.8676137,66,,
 52.2673152,14.8697504,6,,
@@ -39288,7 +39274,6 @@ lat,lon,housenumber,street,city
 51.6978393,15.3004895,60D,,
 51.7052759,15.2918163,82A,,
 51.7692794,15.1005514,10B,,
-51.6859284,15.0725859,33,,
 51.6829117,15.1782094,58,,
 51.6875576,15.1905324,144A,,
 51.6792501,15.1599771,28F,,
@@ -39301,7 +39286,6 @@ lat,lon,housenumber,street,city
 51.6721066,15.0817642,60C,,
 51.6925534,15.1154319,39A,,
 51.6827417,15.1730173,55C,,
-51.6865167,15.0711353,31B,,
 51.6881617,15.1917026,142B,,
 51.6802242,15.1728053,5,,
 51.6871216,15.2056532,46D,,
@@ -40377,14 +40361,11 @@ lat,lon,housenumber,street,city
 52.8572206,15.8370244,4,Rzemieślnicza,Drezdenko
 52.859983,15.8294234,14,Radosna,Drezdenko
 52.8328374,15.827365,12,Poznańska,Drezdenko
-52.8298315,15.8236739,10,Południowa,Drezdenko
 52.854227,15.837728,5,Podgórna,Drezdenko
 52.8647994,15.829588,90,Podgórna,Drezdenko
 52.8677087,15.8295399,115,Podgórna,Drezdenko
 52.8667672,15.8294565,120e,Podgórna,Drezdenko
 52.8710315,15.8281686,120b,Podgórna,Drezdenko
-52.8338571,15.8400173,35B,Pierwszej Brygady,Drezdenko
-52.8335267,15.8397512,35A,Pierwszej Brygady,Drezdenko
 52.8311057,15.8313978,1d,Okrężna,Drezdenko
 52.8389246,15.8323946,8a,Nowogrodzka,Drezdenko
 52.8564144,15.8318483,7,Plac Sportowy,Drezdenko
@@ -41504,7 +41485,6 @@ lat,lon,housenumber,street,city
 51.9524825,15.5088839,46A,Źródlana,Zielona Góra
 51.9521788,15.5089592,48B,Źródlana,Zielona Góra
 51.952389,15.5079093,56A,Źródlana,Zielona Góra
-51.9555983,15.5066594,25,Źródlana,Zielona Góra
 51.9527016,15.5075572,62A,Źródlana,Zielona Góra
 51.9528678,15.4863763,108,Zjednoczenia,Zielona Góra
 51.9425602,15.4809161,7A,Zacisze,Zielona Góra
@@ -45000,7 +44980,6 @@ lat,lon,housenumber,street,city
 51.6432744,15.820257,69a,,
 51.681453,15.7757446,21,,
 51.6791013,15.789072,45,,
-51.6771847,15.7949331,60,,
 51.6763868,15.8026753,53,,
 51.6795058,15.787254,43,,
 51.6817943,15.7776158,18a,,
@@ -48309,21 +48288,8 @@ lat,lon,housenumber,street,city
 52.3460976,15.3011406,6E,Kolonia,Łagów
 52.3455703,15.3027675,4a,Kolonia,Łagów
 52.3114204,15.0670065,1B,Jeziorna,Torzym
-52.3479022,15.321949,26C,,
-52.3551209,15.3132116,51B,,
 52.3004787,15.3012716,1C,,
-52.3528901,15.312347,46N,,
-52.3527971,15.3128421,46P,,
-52.3531665,15.312306,46W,,
-52.353025,15.3128129,46S,,
-52.3534723,15.3125884,46AA,,
-52.3449721,15.3150727,24PC,,
 52.2955018,15.2473101,15E,,
-52.3540508,15.313724,46AN,,
-52.3541298,15.3135539,46AP,,
-52.3542458,15.3133275,46AR,,
-52.3539591,15.3130385,46AJ,,
-52.3538008,15.3134823,46AL,,
 52.2955171,15.2476212,15D,,
 52.3465236,15.2977146,27,Adama Mickiewicza,Łagów
 52.3458802,15.2983826,21,Adama Mickiewicza,Łagów
@@ -48430,35 +48396,7 @@ lat,lon,housenumber,street,city
 52.3366986,15.1751368,26A,,
 52.3536672,15.0928835,7A,,
 52.342767,15.3058844,20J,Fryderyka Chopina,Łagów
-52.3552273,15.313019,51C,,
-52.3552861,15.3128735,51D,,
-52.3529732,15.3121277,46M,,
-52.3528111,15.3125822,46O,,
 52.3091282,15.2968884,22,,
-52.3437338,15.312394,24N,,
-52.3496199,15.3164077,34A,,
-52.3511022,15.3135091,41D,,
-52.353089,15.3125317,46T,,
-52.352897,15.3129538,46R,,
-52.3440754,15.3143842,24P,,
-52.3472845,15.3282527,25N,,
-52.353396,15.3128328,46AB,,
-52.353294,15.3130682,46AC,,
-52.3536703,15.3127925,46AH,,
-52.353586,15.3130061,46AG,,
-52.3532857,15.3133126,46AD,,
-52.3535131,15.3132396,46AF,,
-52.3533872,15.3134108,46AE,,
-52.3442075,15.3136615,24RA,,
-52.3467964,15.3180029,16D,,
-52.3466775,15.3174618,16C,,
-52.3444578,15.3140798,24RB,,
-52.3539811,15.3139667,46AM,,
-52.353892,15.3132537,46AK,,
-52.3537879,15.3138027,46AS,,
-52.3554386,15.3123557,51E,,
-52.3555297,15.3121213,51F,,
-52.3498674,15.3163985,34D,,
 52.3443722,15.3039835,8,Mikołaja Reja,Łagów
 52.3459217,15.3026748,2,Czesława Miłosza,Łagów
 52.3446235,15.3018535,12,Adama Mickiewicza,Łagów
@@ -49723,7 +49661,7 @@ lat,lon,housenumber,street,city
 51.6357047,15.1381165,16D,Śródmiejska,Żary
 51.6365698,15.171064,100H,Żagańska,Żary
 51.6354827,15.1834004,20,Zawiszy Czarnego,Żary
-51.6279243,15.1365697,3,Kaszubska,Żary
+51.6278572,15.136394,3,Kaszubska,Żary
 51.6306154,15.1240467,15A,Częstochowska,Żary
 51.6290732,15.1419228,14,Lubuska,Żary
 51.6215598,15.1397948,54,Kaszubska,Żary
@@ -49737,7 +49675,7 @@ lat,lon,housenumber,street,city
 51.6253539,15.1453543,13,Alfreda Smoczyka,Żary
 51.6248091,15.145697,3,Alfreda Smoczyka,Żary
 51.6260009,15.1455438,29,Alfreda Smoczyka,Żary
-51.6224871,15.1390712,41A,Kaszubska,Żary
+51.6224906,15.1390674,41A,Kaszubska,Żary
 51.6204698,15.1264759,2,Różana,Żary
 51.62108,15.1273358,13,Różana,Żary
 51.625482,15.1459931,9,Alfreda Smoczyka,Żary
@@ -51203,7 +51141,7 @@ lat,lon,housenumber,street,city
 51.9555044,14.7466562,1A,Gdyńska,Gubin
 52.3435808,14.5535921,15,Bischofstraße,Frankfurt (Oder)
 52.3464672,14.5528328,8,Kleine Oderstraße,Frankfurt (Oder)
-52.3469798,14.5537413,50,Große Oderstraße,Frankfurt (Oder)
+52.3469909,14.5537785,50,Große Oderstraße,Frankfurt (Oder)
 52.0757527,15.6102947,15,Południowa,Sulechów
 51.6727276,14.8363109,10,Adama Mickiewicza,Tuplice
 51.9334175,15.4986952,39/5,Stanisława Moniuszki,Zielona Góra
@@ -52224,8 +52162,6 @@ lat,lon,housenumber,street,city
 51.943714,14.7079115,53,Kaltenborner Straße,Guben
 52.4388154,15.1189006,3,Kupiecka,Sulęcin
 52.7311036,15.2420473,8,Obotrycka,
-52.8341815,15.8397682,9A,Cicha,Drezdenko
-52.8340198,15.8400207,9B,Cicha,Drezdenko
 52.8298187,15.8247203,13,Południowa,Drezdenko
 52.8400514,15.8289648,9A,Wiejska,Drezdenko
 51.8658685,15.4961811,15,Kiełpin-Żyrafy,Zielona Góra
@@ -52501,11 +52437,10 @@ lat,lon,housenumber,street,city
 52.0682797,14.7499223,12,Lindenallee,Neißemünde
 52.0021391,15.0484328,69C,Dychów,
 52.0014735,15.0484995,69,,
-51.6303803,15.1297878,35,Stefana Okrzei,Żary
+51.6303537,15.1296631,35,Stefana Okrzei,Żary
 51.6418623,15.1310274,11,Strzelców,Żary
 51.6416041,15.1307807,13,Strzelców,Żary
 52.0159745,15.4644664,2,,
-51.955601,15.5068089,33,Źródlana,Zielona Góra
 51.9333679,15.5240088,1A,Chmielna,Zielona Góra
 51.9333717,15.5237648,1B,Chmielna,Zielona Góra
 52.0247768,15.3548212,45,Tadeusza Kościuszki,Nietków
@@ -53027,7 +52962,6 @@ lat,lon,housenumber,street,city
 52.5590122,14.7943606,5,Ptasia,Słońsk
 52.5682308,14.807103,42,Aleksandra Puszkina,Słońsk
 52.3388708,14.540306,7,Cottbuser Straße,Frankfurt (Oder)
-52.3342082,14.5465395,11,Mixdorfer Straße,Frankfurt (Oder)
 51.9627725,14.7632365,24,Dolna,Komorów
 51.9647486,15.503495,12 G,Tomasza Sobkowiaka,Zielona Góra
 52.7465849,15.2544245,23i,Franciszka Walczaka,Gorzów Wielkopolski
@@ -53181,9 +53115,6 @@ lat,lon,housenumber,street,city
 52.7444696,15.2547272,7-9,Chemiczna,Gorzów Wielkopolski
 52.717069,15.2534911,50,Koniawska,Gorzów Wielkopolski
 52.3422568,14.5538734,59,Große Scharrnstraße,Frankfurt (Oder)
-52.3447212,14.556388,10A,Bischofstraße,Frankfurt (Oder)
-52.3442488,14.556042,10,Bischofstraße,Frankfurt (Oder)
-52.3430604,14.5540429,1,Oberkirchplatz,Frankfurt (Oder)
 52.3409055,14.557192,1,Europaplatz,Frankfurt (Oder)
 52.3403221,14.5566946,5,Fischerstraße,Frankfurt (Oder)
 52.3411307,14.5555454,3,Gartenstraße,Frankfurt (Oder)
@@ -53225,7 +53156,6 @@ lat,lon,housenumber,street,city
 52.0851692,15.6355867,4,Miętowa,Sulechów
 52.0853191,15.6363013,8,Miętowa,Sulechów
 52.0850682,15.6350935,2,Miętowa,Sulechów
-52.8284132,15.819481,2,Makowa,Drezdenko
 52.8438017,15.8314204,21,Niepodległości,Drezdenko
 52.844857,15.8313675,17,Niepodległości,Drezdenko
 51.640512,15.1500712,7,Bohaterów Getta,Żary
@@ -53489,7 +53419,6 @@ lat,lon,housenumber,street,city
 51.7450698,15.0193804,11,Józefa Piłsudskiego,Jasień
 51.7453525,15.0222195,12,Piaskowa,Jasień
 51.760487,15.0107253,28,Akacjowa,Jasień
-51.7713341,15.0958906,81,Guzów,
 51.7707326,15.0925152,64,Guzów,
 51.7678715,15.1050815,32,,
 51.902885,16.1349293,53B,,
@@ -53678,6 +53607,92 @@ lat,lon,housenumber,street,city
 51.9411393,15.5070923,10,Aleja Niepodległości,
 52.7358101,15.1956137,5,Londyńska,
 52.4480914,15.1807214,51,Wędrzyn,
+51.628928,15.1302478,1a,Hutnicza,Żary
+51.9395993,15.508252,17,Kupiecka,
+52.7357196,15.1986477,4,Londyńska,
+52.764831,15.2681618,1,Stefana Starzyńskiego,
+52.7646708,15.26861,1/12,Stefana Starzyńskiego,
+52.7635018,15.262894,38,Szarych Szeregów,
+52.7239215,15.2324355,6a,Towarowa,
+51.8034009,16.3193543,7,Plac Zamkowy,Wschowa
+51.8035042,16.3194609,7,Plac Zamkowy,Wschowa
+51.6247868,15.1319563,4,Świętego Brata Alberta,Żary
+51.7470217,15.5948895,14,Klasztorna,Kożuchów
+52.7309077,15.2262239,102,Aleja Konstytucji 3 Maja,
+52.7309212,15.2260412,102,Aleja Konstytucji 3 Maja,
+52.3593975,15.3187553,152,Trześniowska,Łagówek
+52.3510924,15.3116746,9,Kasztanowa,Łagówek
+52.3501954,15.304041,5G,Trześniowska,Łagówek
+52.3545835,15.3142093,90,Trześniowska,Łagówek
+52.3544958,15.3135364,80,Trześniowska,Łagówek
+52.3507897,15.3073362,3,Plażowa,Łagówek
+52.3492437,15.307128,5B,Trześniowska,Łagówek
+52.3490108,15.3133327,28,Kasztanowa,Łagówek
+52.3554227,15.3146588,114,Trześniowska,Łagówek
+52.3498066,15.305319,5E,Trześniowska,Łagówek
+52.3501211,15.3092172,6,Trześniowska,Łagówek
+52.354731,15.313755,94,Trześniowska,Łagówek
+52.3488687,15.3132015,32,Kasztanowa,Łagówek
+52.348931,15.3132854,30,Kasztanowa,Łagówek
+52.3548764,15.3141619,98,Trześniowska,Łagówek
+52.3512422,15.3131767,16,Polna,Łagówek
+52.3503481,15.3099315,6,Kasztanowa,Łagówek
+52.3505279,15.3112711,5,Kasztanowa,Łagówek
+52.354744,15.3146494,102,Trześniowska,Łagówek
+52.35246,15.3125322,24,Trześniowska,Łagówek
+52.3500495,15.3046846,5F,Trześniowska,Łagówek
+52.3523207,15.3124045,22,Trześniowska,Łagówek
+52.3512624,15.3110686,12,Trześniowska,Łagówek
+52.3550848,15.3146439,106,Trześniowska,Łagówek
+52.3548102,15.3144057,100,Trześniowska,Łagówek
+52.354422,15.3137635,82,Trześniowska,Łagówek
+52.349399,15.313583,15,Kasztanowa,Łagówek
+52.3556362,15.3148563,124,Trześniowska,Łagówek
+52.3542402,15.3142436,86,Trześniowska,Łagówek
+52.3494681,15.3065748,5C,Trześniowska,Łagówek
+52.3549421,15.3139009,96,Trześniowska,Łagówek
+52.3546571,15.3139764,92,Trześniowska,Łagówek
+52.3544714,15.3144454,88,Trześniowska,Łagówek
+52.3543456,15.3139887,84,Trześniowska,Łagówek
+52.3549799,15.3148851,104,Trześniowska,Łagówek
+52.3493614,15.3137,17,Kasztanowa,Łagówek
+52.3554457,15.3144115,112,Trześniowska,Łagówek
+52.3557023,15.3146671,126,Trześniowska,Łagówek
+52.3553455,15.3148891,116,Trześniowska,Łagówek
+52.3552391,15.3141833,110,Trześniowska,Łagówek
+52.355155,15.3144171,108,Trześniowska,Łagówek
+52.3514303,15.3055379,9,Plażowa,Łagówek
+52.3465805,15.3206623,36,Lawendowa,Łagówek
+52.3483586,15.3183392,24,Lawendowa,Łagówek
+52.3456402,15.3207972,21,Kolejowa,Łagówek
+52.3445657,15.314664,11B,Kolejowa,Łagówek
+52.3470368,15.3300108,39A,Kolejowa,Łagówek
+52.3441908,15.3143653,11,Kolejowa,Łagówek
+52.3474603,15.3278063,37C,Kolejowa,Łagówek
+52.3567554,15.3392985,24,Kopalniana,Łagówek
+52.348521,15.3068884,1A,Trześniowska,Łagówek
+52.3593771,15.318132,150,Trześniowska,Łagówek
+52.3499136,15.3164148,46,Polna,Łagówek
+52.3452428,15.3146256,9F,Kolejowa,Łagówek
+52.3555536,15.3150813,122,Trześniowska,Łagówek
+52.355438,15.3153177,120,Trześniowska,Łagówek
+52.3553075,15.3151908,118,Trześniowska,Łagówek
+52.3462931,15.3175311,62C,Kasztanowa,Łagówek
+52.3580729,15.3180949,140,Trześniowska,Łagówek
+52.7530487,15.1280304,2,Stargardzka,Gorzów Wielkopolski
+52.7531441,15.1280977,4,Stargardzka,Gorzów Wielkopolski
+52.753467,15.1283204,6,Stargardzka,Gorzów Wielkopolski
+52.7537646,15.1285237,8,Stargardzka,Gorzów Wielkopolski
+52.3446367,14.5565106,10a,Bischofstraße,Frankfurt (Oder)
+52.8353539,15.8288131,5a,Kazimierza Pułaskiego,Drezdenko
+52.7571171,15.2473615,11,Eugeniusza Kwiatkowskiego,
+52.7638641,15.2609,82,Obrońców Pokoju,
+52.7634116,15.2609187,11,Szarych Szeregów,
+52.762926,15.2649814,22C,Szarych Szeregów,
+51.886482,15.6086934,1K,Sucha,Zielona Góra
+52.6212154,14.5865018,2C,Piaskowa,Kostrzyn nad Odrą
+52.6211529,14.5867078,2D,Piaskowa,Kostrzyn nad Odrą
+51.6221259,15.1543636,34,Leśna,Żary
 51.5463613,14.725354,11,Bauhof,Bad Muskau
 51.5458004,14.7255297,3,Bauhof,Bad Muskau
 51.548303,14.7233409,9,Schloßstraße,Bad Muskau
@@ -53716,7 +53731,8 @@ lat,lon,housenumber,street,city
 51.7440018,14.6504024,18,Mühlenstraße,Forst (Lausitz)
 51.743883,14.6481558,1,Am Markt,Forst (Lausitz)
 52.3426293,14.5435632,1,,Frankfurt (Oder)
-52.3431322,14.5538855,1,Oberkirchplatz,Frankfurt (Oder)
+52.3460679,14.5501516,182,Karl-Marx-Straße,Frankfurt (Oder)
+52.3431295,14.5539058,1,Oberkirchplatz,Frankfurt (Oder)
 51.5019367,14.8122157,7,Lindenstraße,Krauschwitz
 51.502141,14.8107757,11,Mittelstraße,Krauschwitz
 51.5017522,14.8133168,9,Lindenstraße,Krauschwitz
@@ -53769,8 +53785,7 @@ lat,lon,housenumber,street,city
 51.4115498,14.9578648,1,Muskauer Straße,Rothenburg/Oberlausitz
 51.4168288,14.9511126,3,Mühlenweg,Rothenburg/O.L.
 51.417071,14.9513336,4,Mühlenweg,Rothenburg/O.L.
-52.3447661,14.5563016,10A,Bischofstraße,Frankfurt (Oder)
-52.3472221,14.5535588,50,Große Oderstraße,Frankfurt (Oder)
+52.3472471,14.5535342,50,Große Oderstraße,Frankfurt (Oder)
 52.3484852,14.5521324,4a,Schulstraße,Frankfurt (Oder)
 52.3494335,14.5652738,21,Tadeusza Kościuszki,Słubice
 52.3491802,14.5642,22,Tadeusza Kościuszki,Słubice
@@ -53845,6 +53860,7 @@ lat,lon,housenumber,street,city
 51.536767,14.7246044,9,Hermannsbad,Bad Muskau
 51.5492007,14.71792,24,Berliner Straße,Bad Muskau
 51.5514295,14.7148674,4,Berliner Chaussee,Bad Muskau
+52.2585812,14.6652947,15,Kunitzer Loose,Wiesenau
 52.240362,14.700695,5,Dorfstraße,Ziltendorf
 52.2412428,14.7001179,11,Dorfstraße,Ziltendorf
 52.241792,14.701823,8,Dorfstraße,Ziltendorf
@@ -53891,6 +53907,7 @@ lat,lon,housenumber,street,city
 51.349688,14.9485059,105a,Friedensstraße,Rothenburg/Oberlausitz
 51.945418,14.713588,29,Wilkestraße,Guben
 51.945816,14.7133262,17 a,Wilkestraße,Guben
+51.9455295,14.713369,1-4,Dr.-Ayrer-Straße,Guben
 52.3529202,15.3643009,91,,
 52.33913,14.5401885,7,Cottbuser Straße,Frankfurt (Oder)
 51.4996733,15.1975336,4,Kolejowa,Iłowa
@@ -53994,7 +54011,7 @@ lat,lon,housenumber,street,city
 52.3364537,14.5476216,15,Bahnhofsplatz,Frankfurt (Oder)
 52.3372003,14.5480588,8,Posener Hof,Frankfurt (Oder)
 52.3377353,14.5469205,9,Bahnhofsplatz,Frankfurt (Oder)
-52.3442283,14.5550588,10,Bischofstraße,Frankfurt (Oder)
+52.3442284,14.5550586,10,Bischofstraße,Frankfurt (Oder)
 52.1423747,15.7673226,3,Polna,
 52.1414442,15.7715957,47,Powstańców Wielkopolskich,Nowe Kramsko
 52.1424097,15.7774702,8,Grunwaldzka,Nowe Kramsko
@@ -54357,7 +54374,7 @@ lat,lon,housenumber,street,city
 51.4997075,15.1930284,9,Kolejowa,Iłowa
 51.4381629,15.0947466,2C,Kościelna,Gozdnica
 51.4390712,15.0946125,14,Kościelna,Gozdnica
-51.7890002,14.9686623,27,Zamkowa,Lubsko
+51.789196,14.968831,27,Zamkowa,Lubsko
 51.7850365,14.9748865,3,Aleja Wojska Polskiego,Lubsko
 52.1641707,15.8278,11,Plac Powstańców Wielkopolskich,Babimost
 52.164845,15.8289446,3,Wolsztyńska,Babimost
@@ -54381,6 +54398,7 @@ lat,lon,housenumber,street,city
 52.3405944,14.5498026,10,Zehmeplatz,Frankfurt (Oder)
 52.3399338,14.5504441,1,Gubener Straße,Frankfurt (Oder)
 52.3405283,14.5491329,9A,Zehmeplatz,Frankfurt (Oder)
+52.0591452,14.7729722,50,,Gubin
 51.7441662,15.0184882,1,Wesoła,Jasień
 51.7820696,14.9780203,55,Wrocławska,Lubsko
 51.7823526,14.979142,9,Cypriana Kamila Norwida,Lubsko
@@ -55336,6 +55354,7 @@ lat,lon,housenumber,street,city
 52.3628096,14.5305724,1b,An der Brauerei,Frankfurt (Oder)
 52.3681387,14.5304919,5,Lebuser Chaussee,Frankfurt (Oder)
 52.3484469,14.5415806,6,Beckmannstraße,Frankfurt (Oder)
+52.3483016,14.5428254,1b,Beckmannstraße,Frankfurt (Oder)
 52.3526618,14.5373824,82,Moskauer Straße,Frankfurt (Oder)
 52.3572842,14.5437056,78,Goepelstraße,Frankfurt (Oder)
 52.3601506,14.5396426,89B,Goepelstraße,Frankfurt (Oder)
@@ -55375,6 +55394,7 @@ lat,lon,housenumber,street,city
 52.1473526,14.6768089,23,Bollwerk,Eisenhüttenstadt
 52.3440232,14.5459178,4,Franz-Mehring-Straße,Frankfurt (Oder)
 52.35653,14.5403432,38,Goepelstraße,Frankfurt (Oder)
+52.3538147,14.5432467,13,Richtstraße,Frankfurt (Oder)
 52.3435264,14.5466518,3,Franz-Mehring-Straße,Frankfurt (Oder)
 52.3538561,14.5432537,13,Richtstraße,Frankfurt (Oder)
 52.3452958,14.5492511,5A,Wollenweberstraße,Frankfurt (Oder)
@@ -55473,7 +55493,7 @@ lat,lon,housenumber,street,city
 51.950395,14.7192528,5,Winkelstraße,Guben
 51.951701,14.717319,22b,Frankfurter Straße,Guben
 51.9523069,14.7191561,2,Kirchstraße,Guben
-51.9525114,14.7194755,1,Kirchstraße,Guben
+51.9525118,14.7194761,1,Kirchstraße,Guben
 51.9517298,14.7178599,1,Kleine Kirchstraße,Guben
 51.9520518,14.7184091,15,Kirchstraße,Guben
 51.9518628,14.7176231,22a,Frankfurter Straße,Guben
@@ -55582,11 +55602,11 @@ lat,lon,housenumber,street,city
 52.3517414,14.5373786,28,Witebsker Straße,Frankfurt (Oder)
 52.350575,14.5378531,12,Witebsker Straße,Frankfurt (Oder)
 52.3156513,14.5546896,140,Buschmühlenweg,Frankfurt (Oder)
-52.3430198,14.5559756,4,Faberstraße,
-52.3431175,14.5559185,25a,Große Oderstraße,Frankfurt (Oder)
+52.3430198,14.5559756,4,Faberstraße,Frankfurt (Oder)
+52.3431175,14.5559185,4,Faberstraße,Frankfurt (Oder)
 52.3464904,14.555595,9,Hanewald,Frankfurt (Oder)
 52.3445731,14.5574554,7,Holzmarkt,Frankfurt (Oder)
-52.3442015,14.5574731,4A,Holzmarkt,Frankfurt (Oder)
+52.3442015,14.5574731,4a,Holzmarkt,Frankfurt (Oder)
 52.3417573,14.5568623,1,Logenstraße,Frankfurt (Oder)
 52.3454628,14.5472169,11,Halbe Stadt,Frankfurt (Oder)
 52.3445163,14.5474518,8,Halbe Stadt,Frankfurt (Oder)
@@ -55600,7 +55620,7 @@ lat,lon,housenumber,street,city
 52.3504473,14.5495259,10,Karl-Ritter-Platz,Frankfurt (Oder)
 52.3442053,14.5475139,7,Halbe Stadt,Frankfurt (Oder)
 52.3456778,14.5467557,12,Halbe Stadt,Frankfurt (Oder)
-52.3539601,14.5482383,23A,Berliner Straße,Frankfurt (Oder)
+52.3539601,14.5482383,23a,Berliner Straße,Frankfurt (Oder)
 52.3619561,14.5381651,93,Goepelstraße,Frankfurt (Oder)
 52.3587514,14.5404741,15,Oderhang,Frankfurt (Oder)
 52.3589829,14.5355407,10,Goepelstraße,Frankfurt (Oder)
@@ -56569,7 +56589,7 @@ lat,lon,housenumber,street,city
 52.3378494,14.5929501,8B,Transportowa,Słubice
 52.3372025,14.5914798,8C,Transportowa,Słubice
 52.352613,14.5501022,29-31,Ziegelstraße,Frankfurt (Oder)
-52.3533906,14.5504167,5,Klingestraße,Frankfurt (Oder)
+52.3533997,14.5504237,5,Klingestraße,Frankfurt (Oder)
 52.3513635,14.5519058,7,Mühlengasse,Frankfurt (Oder)
 52.3511914,14.5515655,12,Mühlengasse,Frankfurt (Oder)
 52.3514391,14.5514435,11,Mühlengasse,Frankfurt (Oder)
@@ -57091,13 +57111,13 @@ lat,lon,housenumber,street,city
 51.7950689,14.7324563,1,,
 51.7959998,14.7335154,13,,
 51.9512575,14.7317313,8,Doktora Kunickiego,Gubin
-51.848503,14.5904594,34A,Dorfstraße,Jänschwalde
+51.8485187,14.5904728,34A,Dorfstraße,Jänschwalde
 51.8521184,14.5986847,50,Dorfstraße,Jänschwalde
 51.849271,14.591286,35,Dorfstraße,Jänschwalde
 51.8781032,14.6205391,25,Am Waldrand,Schenkendöbern
 51.8517269,14.5912522,41,Dorfstraße,Jänschwalde
 51.8784408,14.6203336,24,Am Waldrand,Schenkendöbern
-51.8518421,14.5891914,71,Dorfstraße,Jänschwalde
+51.8518381,14.5892039,71,Dorfstraße,Jänschwalde
 51.8524167,14.5896229,80,Dorfstraße,Jänschwalde
 51.9522465,14.7140198,39,Berliner Straße,Guben
 51.917544,14.7153584,77,,
@@ -57283,7 +57303,7 @@ lat,lon,housenumber,street,city
 51.7992325,15.2323687,1,Jana Kochanowskiego,Nowogród Bobrzański
 51.7987226,15.2320573,10,Pocztowa,Nowogród Bobrzański
 51.7986653,15.2303858,18,Pocztowa,Nowogród Bobrzański
-51.7517943,15.0103178,1,Graniczna,Jasień
+51.7517941,15.0103176,1,Graniczna,Jasień
 51.7962391,15.2340608,8,Żarska,Nowogród Bobrzański
 51.7958159,15.2317881,13,Winiary,Nowogród Bobrzański
 51.7951686,15.2364716,16,Nadbrzeżna,Nowogród Bobrzański
@@ -57815,6 +57835,7 @@ lat,lon,housenumber,street,city
 52.3343224,14.5459931,4,Spremberger Straße,Frankfurt (Oder)
 52.3340318,14.5458003,6,Spremberger Straße,Frankfurt (Oder)
 52.3342841,14.5464917,11,Mixdorfer Straße,Frankfurt (Oder)
+52.3344725,14.5464441,11,Mixdorfer Straße,Frankfurt (Oder)
 51.9535858,14.7125258,31,Berliner Straße,Guben
 52.5733328,15.4319478,1,,
 51.959252,14.7080773,6,Bahnhofstraße,Guben
@@ -58290,7 +58311,7 @@ lat,lon,housenumber,street,city
 52.4476017,15.1829972,8,,
 52.4482526,15.1800063,4,,
 52.4464599,15.1876038,27,,
-52.4462633,15.1889813,28,,
+52.4460601,15.1891483,28,,
 52.4475447,15.1882104,21,,
 52.4468308,15.185733,14,,
 51.8846006,14.6608817,15,,
@@ -58798,7 +58819,7 @@ lat,lon,housenumber,street,city
 51.8049071,16.3159808,2,Plac Farny,Wschowa
 51.8056038,16.3179668,2,Pocztowa,Wschowa
 51.8045118,16.3165459,1,Kościelna,Wschowa
-51.8033094,16.3192122,7,Plac Zamkowy,Wschowa
+51.8033042,16.3193278,7,Plac Zamkowy,Wschowa
 51.8035835,16.3188667,7A,Plac Zamkowy,Wschowa
 51.80939,16.3150739,2,Plac Grunwaldu,Wschowa
 51.8018173,16.3194535,8,Stanisława Moniuszki,Wschowa
@@ -60127,6 +60148,7 @@ lat,lon,housenumber,street,city
 52.7314417,15.2094632,42,Przy Stadionie,Gorzów Wielkopolski
 52.7317398,15.2096215,36,Olimpijska,Gorzów Wielkopolski
 52.7328198,15.2095223,40,Olimpijska,Gorzów Wielkopolski
+52.7338097,15.2094628,44,Olimpijska,
 52.7339248,15.2094471,44,Olimpijska,Gorzów Wielkopolski
 52.728809,15.2080355,10,Gwiaździsta,Gorzów Wielkopolski
 52.7282119,15.2081019,8,Gwiaździsta,Gorzów Wielkopolski
@@ -67548,7 +67570,7 @@ lat,lon,housenumber,street,city
 51.7525381,15.0100566,4a,Wąska,Jasień
 51.7521776,15.0102272,2b,Wąska,Jasień
 51.7533449,15.010957,5B,XX-lecia,Jasień
-51.7526996,15.0109243,1,XX-lecia,Jasień
+51.7526996,15.0109242,1,XX-lecia,Jasień
 51.7531564,15.0099171,8a,Wąska,Jasień
 51.9479492,15.5217895,19,Dolina Zielona,Zielona Góra
 51.7511605,15.0167738,3,Powstańców Warszawskich,Jasień
@@ -68544,10 +68566,10 @@ lat,lon,housenumber,street,city
 52.6159815,14.6225518,8,Polna,Kostrzyn nad Odrą
 52.6139641,14.628462,8,Szkolna,Kostrzyn nad Odrą
 52.6166384,14.6137733,8,Szumiłowska,Kostrzyn nad Odrą
-52.6099712,14.6194783,8a,Kościelna,Kostrzyn nad Odrą
+52.6099712,14.6194783,8A,Kościelna,Kostrzyn nad Odrą
 52.6157965,14.6233122,8A,Polna,Kostrzyn nad Odrą
-52.6102256,14.6200543,8b,Kościelna,Kostrzyn nad Odrą
-52.6108356,14.6203501,8d,Kościelna,Kostrzyn nad Odrą
+52.6102256,14.6200543,8B,Kościelna,Kostrzyn nad Odrą
+52.6108356,14.6203501,8D,Kościelna,Kostrzyn nad Odrą
 52.6103884,14.6207005,8H,Kościelna,Kostrzyn nad Odrą
 52.6102446,14.6157339,9,Kościelna,Kostrzyn nad Odrą
 52.6160887,14.6216002,9,Leśna,Kostrzyn nad Odrą
@@ -73208,7 +73230,7 @@ lat,lon,housenumber,street,city
 52.5976776,14.6517467,19,Sportowa,Kostrzyn nad Odrą
 52.6019477,14.6526912,23,Sportowa,Kostrzyn nad Odrą
 52.6000724,14.6504421,1,Ogrodowa,Kostrzyn nad Odrą
-52.6020085,14.655692,9,Pralników,Kostrzyn nad Odrą
+52.602008,14.6556912,6,Strażacka,Kostrzyn nad Odrą
 52.5913647,14.6586086,41,Adama Mickiewicza,Kostrzyn nad Odrą
 52.5911242,14.6588604,49,Adama Mickiewicza,Kostrzyn nad Odrą
 52.5914371,14.6584682,37,Adama Mickiewicza,Kostrzyn nad Odrą
@@ -76030,7 +76052,7 @@ lat,lon,housenumber,street,city
 52.2504631,15.817247,8,Gdańska,Zbąszynek
 52.2488562,15.8207342,9,Jana Kasprowicza,Zbąszynek
 52.2479516,15.8173592,8,Jana Kilińskiego,Zbąszynek
-52.2439833,15.8170946,8,PCK,Zbąszynek
+52.2439832,15.8170994,8,PCK,Zbąszynek
 52.2491216,15.8180733,8,Plac Wolności,Zbąszynek
 52.2513041,15.8164085,8,Poznańska,Zbąszynek
 52.2476941,15.819634,8,Szeroka,Zbąszynek
@@ -76056,7 +76078,7 @@ lat,lon,housenumber,street,city
 52.2444892,15.8178341,92,PCK,Zbąszynek
 52.256312,15.819985,9A,,
 52.256321,15.820065,9B,,
-52.244474,15.817015,2,Klubowa,
+52.2444906,15.8170123,2,Klubowa,
 52.256762,15.819798,2I,,
 52.2499498,15.8233639,9,PCK,Zbąszynek
 52.2362258,15.8111589,76,Kościelna,Zbąszynek
@@ -76572,7 +76594,7 @@ lat,lon,housenumber,street,city
 52.2471191,15.5359171,4A,Kolejowa,Świebodzin
 52.2473088,15.5341219,4B,Józefa Piłsudskiego,Świebodzin
 52.248856,15.5423845,5,3 Maja,Świebodzin
-52.2459008,15.5398061,5,Artura Grottgera,Świebodzin
+52.24591,15.5397988,5,Artura Grottgera,Świebodzin
 52.2472758,15.5419042,5,Mała,Świebodzin
 52.2458844,15.5326153,5,Ogrodowa,Świebodzin
 52.2462513,15.5337496,5,Łużycka,Świebodzin
@@ -77788,7 +77810,7 @@ lat,lon,housenumber,street,city
 52.242575,15.517946,8,Jana III Sobieskiego,Świebodzin
 52.2430633,15.5222081,9,Jana III Sobieskiego,Świebodzin
 52.238754,15.514753,14,Jana III Sobieskiego,Świebodzin
-52.3436435,14.5573423,7-9,Faberstraße,Frankfurt (Oder)
+52.3436358,14.5573369,7-9,Faberstraße,Frankfurt (Oder)
 52.2459924,15.5161897,11,Topolowa,Świebodzin
 52.2469319,15.5225664,13,Stanisława Konarskiego,Świebodzin
 52.246612,15.522305,13A,Stanisława Konarskiego,Świebodzin
@@ -79693,6 +79715,7 @@ lat,lon,housenumber,street,city
 51.6284049,15.1338683,3,Adolfa Dygasińskiego,Żary
 51.6275408,15.1263979,61,Stefana Okrzei,Żary
 51.6329651,15.1319828,14,Stefana Okrzei,Żary
+51.6292653,15.1295887,1,Hutnicza,Żary
 51.6298674,15.1281303,60b,Stefana Okrzei,Żary
 51.6280919,15.1224733,7,Rzeszowska,Żary
 51.633663,15.1292701,8,Krzysztofa Baczyńskiego,Żary
@@ -79793,7 +79816,7 @@ lat,lon,housenumber,street,city
 51.6297475,15.1236842,38,Zwycięzców,Żary
 51.6300687,15.1203989,5,Zamojska,Żary
 51.633642,15.1281401,12b,Krzysztofa Baczyńskiego,Żary
-51.6280164,15.1269533,57,Stefana Okrzei,Żary
+51.6280176,15.126953,57,Stefana Okrzei,Żary
 51.6308532,15.1281862,14,Marcina Kasprzaka,Żary
 51.6276692,15.1339807,28a,Wincentego Witosa,Żary
 51.629064,15.1202759,2,Kielecka,Żary
@@ -79833,6 +79856,7 @@ lat,lon,housenumber,street,city
 51.6280156,15.1251743,84,Stefana Okrzei,Żary
 51.6313762,15.1278478,23,Krzysztofa Baczyńskiego,Żary
 51.6308779,15.1230355,15,Częstochowska,Żary
+51.62903,15.1301397,1a,Hutnicza,Żary
 51.6338393,15.1294469,6,Krzysztofa Baczyńskiego,Żary
 51.6307344,15.1272959,31,Krzysztofa Baczyńskiego,Żary
 51.6303593,15.1276483,20,Marcina Kasprzaka,Żary
@@ -80064,6 +80088,7 @@ lat,lon,housenumber,street,city
 52.7535295,15.120297,8,Lipowa,Baczyna
 52.7534801,15.1198887,9,Lipowa,Baczyna
 52.2341574,15.2358694,28,Osiedle Wiśniowe,Kosobudz
+52.2343196,15.236239,19C,,
 52.2547613,15.2172347,1,,
 52.2516927,15.2132071,10,,
 52.2503548,15.2117076,11,,
@@ -81483,7 +81508,7 @@ lat,lon,housenumber,street,city
 51.6258835,15.1443717,70,Pomorska,Żary
 51.6255188,15.143235,3,Podlaska,Żary
 51.611044,15.3026284,64,Przyjaciół Żołnierza,Żagań
-51.6276104,15.136657,7,Kaszubska,Żary
+51.6276105,15.1366573,7,Kaszubska,Żary
 52.7526488,15.1168149,3,Ogrodowa,Baczyna
 52.7530961,15.1153884,5D,Ogrodowa,Baczyna
 52.7531921,15.114823,5F,Ogrodowa,Baczyna
@@ -82774,7 +82799,7 @@ lat,lon,housenumber,street,city
 51.6234325,15.1445958,22,Turystyczna,Żary
 51.6233378,15.1434314,16,Turystyczna,Żary
 51.6237596,15.1410255,3,Turystyczna,Żary
-51.6220643,15.1443958,9,Wypoczynkowa,Żary
+51.6220768,15.1443985,9,Wypoczynkowa,Żary
 51.6237356,15.1463861,10,Sportowa,Żary
 51.6234125,15.1422356,8,Turystyczna,Żary
 51.6236408,15.1435466,19,Turystyczna,Żary
@@ -82859,7 +82884,7 @@ lat,lon,housenumber,street,city
 52.3427529,15.3006688,2,Słoneczna,Łagów
 51.6238285,15.1404013,2,Spacerowa,Żary
 51.6218292,15.1400567,9A,Dębowa,Żary
-51.6200664,15.1397135,2,Sosnowa,Żary
+51.6200668,15.1397139,2,Sosnowa,Żary
 51.6205648,15.1401637,1,Leśna,Żary
 51.6211401,15.144712,23,Leśna,Żary
 51.6233103,15.1395559,42,Kaszubska,Żary
@@ -83782,92 +83807,91 @@ lat,lon,housenumber,street,city
 52.352349,15.2697443,7,,
 52.3523717,15.2699308,8,,
 52.3526949,15.2700676,9,,
-52.3505537,15.3097967,1a,,
-52.350338,15.308479,1b,,
-52.3493901,15.3088694,1g,,
-52.3467386,15.3211969,25,,
-52.3468104,15.3212568,25,,
-52.3465329,15.3220948,25a,,
-52.3473994,15.3210235,26,,
-52.3476768,15.3207702,27,,
-52.3479049,15.3206011,27a,,
-52.3479138,15.3195023,28b,,
-52.3483448,15.3184241,29,,
-52.3484674,15.3175491,30,,
-52.3482941,15.318034,30a,,
-52.348645,15.3173815,31,,
-52.3488866,15.316411,32,,
-52.3488169,15.3168616,32a,,
-52.3495279,15.3164936,33a,,
-52.3490152,15.3163612,33,,
-52.3491488,15.3158271,34,,
-52.3492899,15.315223,35,,
-52.3494982,15.314863,36,,
-52.3495704,15.3143033,38,,
-52.3496512,15.3140422,39,,
-52.3526671,15.3104782,45a,,
-52.3522179,15.3108941,45b,,
-52.3527119,15.3110766,47,,
-52.3521524,15.3127421,48,,
-52.3519147,15.3131823,48a,,
-52.3479291,15.319768,28a,,
-52.3497283,15.3137751,40,,
-52.3499353,15.3131183,41,,
-52.3481838,15.3209255,27c,,
-52.348141,15.3214321,26a,,
-52.3486703,15.3203358,28c,,
-52.3502743,15.3124769,42,,
-52.3474571,15.3214524,26B,,
-52.3523791,15.3135612,48c,,
-52.3508509,15.3114552,43B,,
-52.3517459,15.3134434,52,,
-52.3505834,15.3134874,46a,,
-52.3489081,15.3172568,31b,,
-52.3500111,15.313282,40A,,
-52.3496267,15.3145722,37,,
-52.3501668,15.3128999,41a,,
-52.3481362,15.3186786,28,,
-52.3506018,15.3109865,44,,
-52.3507877,15.3109184,44a,,
-52.350486,15.3121555,43,,
-52.3505182,15.3131995,41b,,
-52.3484781,15.3209088,27b,,
-52.350327,15.3118607,43a,,
-52.3497984,15.3120441,1,,
-52.348501,15.3146673,10,,
-52.3482305,15.3151437,11,,
-52.3481483,15.3153066,11a,,
-52.348113,15.3155211,12,,
-52.3480284,15.3156359,13,,
-52.3477042,15.3161465,13a,,
-52.3480589,15.3165371,14,,
-52.3475369,15.3172787,15,,
-52.3476489,15.3168719,15a,,
-52.3472873,15.3175819,16,,
-52.3469757,15.3186144,17,,
-52.3475656,15.3186153,18,,
-52.3473553,15.3189311,19,,
-52.3494734,15.3124726,2,,
-52.3472595,15.3193151,20,,
-52.347012,15.3195806,21,,
-52.3466627,15.3198697,22,,
-52.3462836,15.3220666,23,,
-52.3462319,15.3214945,23a,,
-52.3464869,15.3210523,23c,,
-52.3455382,15.3223226,24,,
-52.3445943,15.3204612,24b,,
-52.3433887,15.3116126,24c,,
-52.3493278,15.3127503,3,,
-52.348895,15.3132007,4A,,
-52.3493504,15.3136195,5,,
-52.3494452,15.3140298,6,,
-52.3488291,15.3138589,7,,
-52.3487508,15.3143287,8,,
-52.3485634,15.3144631,9,,
-52.3435201,15.3118825,24M,,
-52.3435331,15.3113073,24K,,
-52.3491353,15.3134758,4,,
-52.3459611,15.3171383,16I,,
+52.3505537,15.3097967,2,Kasztanowa,Łagówek
+52.350338,15.308479,13,Trześniowska,Łagówek
+52.3467386,15.3211969,33,Lawendowa,Łagówek
+52.3468104,15.3212568,35,Lawendowa,Łagówek
+52.3465329,15.3220948,39,Lawendowa,Łagówek
+52.3473994,15.3210235,4,Kopalniana,Łagówek
+52.3476768,15.3207702,6,Kopalniana,Łagówek
+52.3479049,15.3206011,5,Kopalniana,Łagówek
+52.3479138,15.3195023,28,Lawendowa,Łagówek
+52.3483448,15.3184241,25,Lawendowa,Łagówek
+52.3484674,15.3175491,22,Lawendowa,Łagówek
+52.3482941,15.318034,23,Lawendowa,Łagówek
+52.348645,15.3173815,21,Lawendowa,Łagówek
+52.3488866,15.316411,18,Lawendowa,Łagówek
+52.3488169,15.3168616,19,Lawendowa,Łagówek
+52.3496257,15.316567,16,Lawendowa,Łagówek
+52.3495279,15.3164936,15,Lawendowa,Łagówek
+52.3490152,15.3163612,17,Lawendowa,Łagówek
+52.3491488,15.3158271,14,Lawendowa,Łagówek
+52.3492899,15.315223,13,Lawendowa,Łagówek
+52.3494982,15.314863,11,Lawendowa,Łagówek
+52.3495704,15.3143033,9,Lawendowa,Łagówek
+52.3496512,15.3140422,8,Lawendowa,Łagówek
+52.3526671,15.3104782,23,Trześniowska,Łagówek
+52.3522179,15.3108941,19,Trześniowska,Łagówek
+52.3527119,15.3110766,25,Trześniowska,Łagówek
+52.3521524,15.3127421,9,Polna,Łagówek
+52.3519147,15.3131823,11,Polna,Łagówek
+52.3479291,15.319768,29,Lawendowa,Łagówek
+52.3497283,15.3137751,7,Lawendowa,Łagówek
+52.3499353,15.3131183,5,Lawendowa,Łagówek
+52.348141,15.3214321,8,Kopalniana,Łagówek
+52.3486703,15.3203358,27,Lawendowa,Łagówek
+52.3473505,15.3221416,6C,Kopalniana,Łagówek
+52.3502743,15.3124769,3,Lawendowa,Łagówek
+52.3474571,15.3214524,6A,Kopalniana,Łagówek
+52.3508509,15.3114552,7,Kasztanowa,Łagówek
+52.3517459,15.3134434,13,Polna,Łagówek
+52.3505834,15.3134874,26,Polna,Łagówek
+52.3489081,15.3172568,20,Lawendowa,Łagówek
+52.351116,15.3135528,20,Polna,Łagówek
+52.3496267,15.3145722,10,Lawendowa,Łagówek
+52.3501668,15.3128999,4,Lawendowa,Łagówek
+52.3481362,15.3186786,26,Lawendowa,Łagówek
+52.3506018,15.3109865,3,Kasztanowa,Łagówek
+52.3507877,15.3109184,1,Kasztanowa,Łagówek
+52.3505182,15.3131995,24,Polna,Łagówek
+52.3484781,15.3209088,9,Kopalniana,Łagówek
+52.350327,15.3118607,1,Lawendowa,Łagówek
+52.3497984,15.3120441,18,Kasztanowa,Łagówek
+52.348501,15.3146673,40,Kasztanowa,Łagówek
+52.3482305,15.3151437,42,Kasztanowa,Łagówek
+52.3481483,15.3153066,44,Kasztanowa,Łagówek
+52.348113,15.3155211,46,Kasztanowa,Łagówek
+52.3480284,15.3156359,48,Kasztanowa,Łagówek
+52.3477042,15.3161465,52,Kasztanowa,Łagówek
+52.3480589,15.3165371,25,Kasztanowa,Łagówek
+52.3475369,15.3172787,56,Kasztanowa,Łagówek
+52.3476489,15.3168719,54,Kasztanowa,Łagówek
+52.3472873,15.3175819,58,Kasztanowa,Łagówek
+52.3469757,15.3186144,64,Kasztanowa,Łagówek
+52.3475656,15.3186153,29,Kasztanowa,Łagówek
+52.3473553,15.3189311,66,Kasztanowa,Łagówek
+52.3494734,15.3124726,22,Kasztanowa,Łagówek
+52.3472595,15.3193151,30,Lawendowa,Łagówek
+52.347012,15.3195806,32,Lawendowa,Łagówek
+52.3466627,15.3198697,34,Lawendowa,Łagówek
+52.3462836,15.3220666,42,Lawendowa,Łagówek
+52.3462319,15.3214945,40,Lawendowa,Łagówek
+52.3464869,15.3210523,38,Lawendowa,Łagówek
+52.3445943,15.3204612,16,Kolejowa,Łagówek
+52.3493278,15.3127503,24,Kasztanowa,Łagówek
+52.3494452,15.3140298,19,Kasztanowa,Łagówek
+52.3488291,15.3138589,34,Kasztanowa,Łagówek
+52.3487508,15.3143287,36,Kasztanowa,Łagówek
+52.3485634,15.3144631,38,Kasztanowa,Łagówek
+52.3462641,15.3170884,60C,Kasztanowa,Łagówek
+52.3435201,15.3118825,5,Kolejowa,Łagówek
+52.3435331,15.3113073,3B,Kolejowa,Łagówek
+52.3491353,15.3134758,26,Kasztanowa,Łagówek
+52.3459611,15.3171383,62D,Kasztanowa,Łagówek
+52.3468346,15.3179856,62A,Kasztanowa,Łagówek
+52.3476747,15.3158875,50,Kasztanowa,Łagówek
+52.3496271,15.3123974,20,Kasztanowa,Łagówek
+52.3489547,15.3149011,21,Kasztanowa,Łagówek
 52.2707871,15.5006963,37,,
 52.2710422,15.5013658,36,,
 52.2703176,15.5005082,11a,,
@@ -88020,10 +88044,8 @@ lat,lon,housenumber,street,city
 52.1853966,15.4558308,24,,
 52.3512098,15.3464871,24,,
 52.351107,15.3460542,25,,
-52.3504262,15.3396037,25c,,
 52.3056919,15.5717567,26,,
 52.3508253,15.3464013,26,,
-52.3508187,15.3453132,27,,
 52.1852834,15.4559056,27,,
 52.2550352,15.5464384,28,Młyńska,Świebodzin
 52.2116004,15.4377056,3,Kolonia,Ołobok
@@ -88042,7 +88064,6 @@ lat,lon,housenumber,street,city
 52.1865077,15.5793133,5,,
 52.174219,15.4969185,50,,
 52.1814476,15.4528387,50,,
-52.3733495,15.3053271,51,,
 52.308449,15.4156297,5a,,
 52.186292,15.5789537,6,,
 52.1533416,15.4598273,6,,
@@ -92532,6 +92553,8 @@ lat,lon,housenumber,street,city
 52.8336993,15.8308434,8,Słoneczna,Drezdenko
 52.8335134,15.840015,34,Pierwszej Brygady,Drezdenko
 52.8407453,15.8322298,28A,Józefa Poniatowskiego,Drezdenko
+52.8341356,15.8397353,9A,Cicha,Drezdenko
+52.8331955,15.8388263,19,Pierwszej Brygady,Drezdenko
 52.8342505,15.8394952,9,Cicha,Drezdenko
 52.8324478,15.830026,4,Marii Konopnickiej,Drezdenko
 52.8384966,15.8343093,8A,Stefana Żeromskiego,Drezdenko
@@ -92562,8 +92585,10 @@ lat,lon,housenumber,street,city
 52.8322572,15.8347633,4,Owocowa,Drezdenko
 52.837633,15.8332945,1,Młyńska,Drezdenko
 52.8373272,15.8338351,3,,
+52.8338162,15.8399458,35B,Pierwszej Brygady,Drezdenko
 52.8382654,15.8306517,15,Tadeusza Kościuszki,Drezdenko
 52.8410202,15.836923,11e,Józefa Poniatowskiego,Drezdenko
+52.8338969,15.8400112,9B,Cicha,Drezdenko
 52.8405512,15.837633,9A,Józefa Poniatowskiego,Drezdenko
 52.8386337,15.8330207,12a,Nowogrodzka,Drezdenko
 52.8311402,15.8322262,1a,Okrężna,Drezdenko
@@ -92582,6 +92607,7 @@ lat,lon,housenumber,street,city
 52.8379307,15.8317398,3A,Marszałkowska,Drezdenko
 52.8376596,15.8419733,14c,Aleja Piastów,Drezdenko
 52.8408202,15.8362215,15A,Józefa Poniatowskiego,Drezdenko
+52.8335201,15.8397052,35A,Pierwszej Brygady,Drezdenko
 51.9765748,15.4676894,18B,Przylep-Skokowa,Zielona Góra
 51.9775827,15.4670505,18D,Przylep-Skokowa,Zielona Góra
 51.9742875,15.4621994,17,Przylep-Skokowa,Zielona Góra
@@ -94416,7 +94442,7 @@ lat,lon,housenumber,street,city
 51.9404128,15.4796015,1,Zacisze,Zielona Góra
 51.9437389,15.4766195,13,Prosta,Zielona Góra
 51.9407964,15.4775264,16,Zacisze,Zielona Góra
-51.9437983,15.4784189,2a,Działkowa,Zielona Góra
+51.9437894,15.4784292,2a,Działkowa,Zielona Góra
 51.9427196,15.4797174,7,Zacisze,Zielona Góra
 51.942988,15.4789675,2,Działkowa,Zielona Góra
 52.9971121,15.7786772,1,,
@@ -96349,7 +96375,7 @@ lat,lon,housenumber,street,city
 51.9801185,15.444096,86d,Przylep-Solidarności,Zielona Góra
 51.978071,15.4436175,86a,Przylep-Solidarności,Zielona Góra
 51.975827,15.4433577,86b,Przylep-Solidarności,Zielona Góra
-52.243924,15.4030138,1,,Tyczyno
+52.2439244,15.4030142,1,,Tyczyno
 51.9477471,15.5152762,14,Towarowa,Zielona Góra
 51.9484066,15.5156311,14a,Towarowa,Zielona Góra
 51.9484007,15.5154471,14b,Towarowa,Zielona Góra
@@ -98508,8 +98534,8 @@ lat,lon,housenumber,street,city
 52.0702727,15.0490297,1,Kościelna,Osiecznica
 52.0702897,15.0464369,2,Kościelna,Osiecznica
 52.0702536,15.0460169,4,Kościelna,Osiecznica
-52.0709229,15.0419857,19,Nadrzeczna,Osiecznica
-52.0710115,15.0417267,21,Nadrzeczna,Osiecznica
+52.070885,15.0419929,19,Nadrzeczna,Osiecznica
+52.0709736,15.0417339,21,Nadrzeczna,Osiecznica
 52.0811309,15.0443106,42,Krośnieńska,Osiecznica
 51.7809508,14.7836543,21,,
 51.7828874,14.7762482,27,Górna,Brody
@@ -105672,7 +105698,7 @@ lat,lon,housenumber,street,city
 51.6903511,15.7262751,19,,
 51.6901627,15.7263431,18,,
 51.6907224,15.7265676,6a,Gołaszyn,Nowe Miasteczko
-52.3420317,14.5567504,2,Logenstraße,Frankfurt (Oder)
+52.342038,14.5566929,2,Logenstraße,Frankfurt (Oder)
 51.6941205,15.7376513,5,Parkowa,Nowe Miasteczko
 51.6942712,15.7364523,1,Parkowa,Nowe Miasteczko
 51.6947387,15.7373829,1,Szosa Bytomska,Nowe Miasteczko
@@ -106036,28 +106062,27 @@ lat,lon,housenumber,street,city
 52.0406214,15.6031603,14,Kwiatowa,Cigacice
 52.0407837,15.5983885,14,Kwiatowa,cigacice
 52.0419921,15.5983662,14,Kwiatowa,cigacice
-52.110271,15.1203854,17,,
-52.1102745,15.1211857,17,,
-52.1101296,15.1213913,18,,
-52.1101794,15.1217643,19,,
-52.1099326,15.1221171,20,,
-52.1099505,15.1223941,21,,
-52.1097725,15.1231732,22,,
+52.1102394,15.120365,17,,
+52.1102444,15.1211731,17,,
+52.1100976,15.1213845,18,,
+52.1101399,15.1217568,19,,
+52.1099056,15.1221085,20,,
+52.1099327,15.1224027,21,,
+52.1097452,15.123177,22,,
 52.1098353,15.1236556,23,,
 52.1115983,15.1213924,16,,
 52.111267,15.1203942,15,,
 52.1112371,15.1194712,13,,
 52.1114022,15.1193196,14,,
-52.1093913,15.1238435,2,,
-52.1094525,15.1227105,3,,
-52.1093533,15.1224105,4,,
-52.1094277,15.12188,5,,
-52.1095243,15.1214645,6,,
-52.1096683,15.1209072,7,,
-52.1101937,15.1195959,11,,
-52.1099105,15.1206144,8,,
-52.1099518,15.1203602,9,,
-52.110115,15.1201781,10,,
+52.1093645,15.123849,2,,
+52.1092542,15.1223874,4,,
+52.1094006,15.1218695,5,,
+52.1094952,15.1214524,6,,
+52.1096361,15.1209091,7,,
+52.110172,15.1195974,11,,
+52.1098772,15.1206068,8,,
+52.1099163,15.120353,9,,
+52.110078,15.1201696,10,,
 52.1069953,15.1226439,1A,,
 52.1082977,15.1248706,1,,
 52.1078481,15.1255751,24,,
@@ -107768,8 +107793,8 @@ lat,lon,housenumber,street,city
 51.9439596,15.4996159,39a,Generała Jarosława Dąbrowskiego,Zielona Góra
 51.9443269,15.4988472,41a,Generała Jarosława Dąbrowskiego,Zielona Góra
 51.9445368,15.4983765,41b,Generała Jarosława Dąbrowskiego,Zielona Góra
-51.9440465,15.4986635,41c,Generała Jarosława Dąbrowskiego,Zielona Góra
-51.9441109,15.4985213,41e,Generała Jarosława Dąbrowskiego,Zielona Góra
+51.9440462,15.4986606,41c,Generała Jarosława Dąbrowskiego,Zielona Góra
+51.9441119,15.4985184,41e,Generała Jarosława Dąbrowskiego,Zielona Góra
 51.9445368,15.4983765,41f,Generała Jarosława Dąbrowskiego,Zielona Góra
 51.9441681,15.4992029,41,Generała Jarosława Dąbrowskiego,Zielona Góra
 52.3490169,14.5385022,16,Grüner Weg,Frankfurt (Oder)
@@ -109357,7 +109382,7 @@ lat,lon,housenumber,street,city
 52.6377248,15.2416939,37,,
 52.6676697,15.1406414,15,,
 52.7088588,15.3615267,19,Wiejska,Ciecierzyce
-52.7090253,15.3578049,33,Wiejska,Ciecierzyce
+52.7090229,15.3578084,33,Wiejska,Ciecierzyce
 52.7089494,15.3586817,29,Wiejska,Ciecierzyce
 52.7120531,15.327393,38,Spacerowa,Ciecierzyce
 52.7090065,15.3557388,41,Wiejska,Ciecierzyce
@@ -109376,9 +109401,9 @@ lat,lon,housenumber,street,city
 52.7080985,15.3594975,6,Śliwkowa,Ciecierzyce
 52.7079767,15.3660093,4,Wiejska,Ciecierzyce
 52.7087709,15.3586112,28,Wiejska,Ciecierzyce
-52.7082805,15.3630056,13,Wiejska,Ciecierzyce
+52.7082958,15.3629943,13,Wiejska,Ciecierzyce
 52.7090112,15.3598879,23,Wiejska,Ciecierzyce
-52.7085313,15.3595694,24,Wiejska,Ciecierzyce
+52.7085173,15.3595602,24,Wiejska,Ciecierzyce
 52.7083845,15.3652699,9,Wiejska,Ciecierzyce
 52.7087978,15.3553424,42,Wiejska,Ciecierzyce
 52.7087405,15.3565721,38,Wiejska,Ciecierzyce
@@ -109386,13 +109411,12 @@ lat,lon,housenumber,street,city
 52.7077468,15.3595464,5,Śliwkowa,Ciecierzyce
 52.708023,15.3665344,2,Wiejska,Ciecierzyce
 52.7044906,15.3597359,2,Śliwkowa,Ciecierzyce
-52.7081509,15.3629113,14,Wiejska,Ciecierzyce
 52.7089898,15.3561091,39,Wiejska,Ciecierzyce
 52.7077718,15.3578358,30,Wiejska,Ciecierzyce
 52.7089549,15.3603942,21,Wiejska,Ciecierzyce
 52.7090007,15.3566635,37,Wiejska,Ciecierzyce
 52.7084626,15.3620825,16,Wiejska,Ciecierzyce
-52.7081663,15.3592727,26,Wiejska,Ciecierzyce
+52.7081682,15.3592564,26,Wiejska,Ciecierzyce
 52.7082023,15.3612024,18,Wiejska,Ciecierzyce
 52.7082467,15.3636237,12,Wiejska,Ciecierzyce
 52.7043232,15.3586746,1,Śliwkowa,Ciecierzyce
@@ -113483,7 +113507,7 @@ lat,lon,housenumber,street,city
 52.5983557,15.4993247,4,Bolesława Prusa,Skwierzyna
 52.5928245,15.5066169,20,Jana III Sobieskiego,Skwierzyna
 52.5883811,15.4866585,4,Nowa,Skwierzyna
-52.5991425,15.504385,1,Władysława Łokietka,Skwierzyna
+52.5991424,15.5043849,1,Władysława Łokietka,Skwierzyna
 52.5940053,15.499051,12,Marii Konopnickiej,Skwierzyna
 52.595697,15.4998867,2,Ogrodowa,Skwierzyna
 52.5966537,15.5057697,13,Feliksa Nowowiejskiego,Skwierzyna
@@ -113742,7 +113766,7 @@ lat,lon,housenumber,street,city
 52.5877021,15.5040889,5,Mikołaja Kopernika,Skwierzyna
 52.590633,15.4875613,16,Gorzowska,Skwierzyna
 52.6005157,15.5043801,40,Powstańców Wielkopolskich,Skwierzyna
-52.5844695,15.4832156,36,Sportowa,Skwierzyna
+52.5844694,15.4832193,36,Sportowa,Skwierzyna
 52.5880211,15.5077313,21C,Kolejowa,Skwierzyna
 52.5978683,15.4996659,14,Marszałka Józefa Piłsudskiego,Skwierzyna
 52.5920647,15.4918583,31,Gorzowska,Skwierzyna
@@ -115000,9 +115024,9 @@ lat,lon,housenumber,street,city
 52.5037396,15.2335947,4,Orzechowa,Lubniewice
 52.511599,15.243847,55,Jana Pawła II,Lubniewice
 52.5076885,15.2391922,10A,Ariańska,Lubniewice
-52.4746834,15.2337465,100,,
-52.4749172,15.2336785,101,,
-52.4758883,15.2339066,102,,
+52.4746837,15.2337454,100,,
+52.4749196,15.2336738,101,,
+52.4757881,15.233866,102,,
 52.4762098,15.2340023,103,,
 52.4772776,15.2341263,104,,
 52.4772102,15.2337126,105,,
@@ -115010,40 +115034,40 @@ lat,lon,housenumber,street,city
 52.4770422,15.2329708,106,,
 52.4767498,15.231873,108,,
 52.4767432,15.2316191,109,,
-52.4766083,15.230998,110,,
-52.4765773,15.2308654,111,,
+52.4766527,15.2312017,110,,
+52.476607,15.2309941,111,,
 52.4764574,15.2303441,112,,
 52.476314,15.2298985,113,,
 52.4773527,15.2243227,128,,
 52.4760229,15.229535,114,,
-52.4749981,15.2336817,101a,,
-52.475335,15.228143,116A,,
+52.4749196,15.2336738,101a,,
+52.4753085,15.2282459,116A,,
 52.4759908,15.2289183,116,,
-52.4760404,15.2253363,117a,,
-52.4767205,15.2246002,117c,,
+52.4760988,15.2254377,117a,,
+52.4766184,15.2246995,117c,,
 52.4763794,15.2257303,118A,,
 52.4761298,15.2271513,118B,,
 52.476527,15.2263383,118C,,
 52.4770332,15.2265087,118D,,
-52.4771844,15.225948,118E,,
-52.4768711,15.2282938,118G,,
-52.4764948,15.2287771,118L,,
+52.4771965,15.225978,118E,,
+52.4767954,15.228475,118G,,
+52.4764952,15.2289691,118L,,
 52.4771358,15.2434756,122/10,,
-52.4779649,15.2440244,122/11,,
+52.4779037,15.2441096,122/11,,
 52.4775882,15.2427578,122/12,,
 52.4736475,15.2339459,122/13,,
 52.4738808,15.2338278,122/14,,
 52.4741121,15.2337066,122/15,,
 52.4739034,15.2346783,122/16,,
-52.4743013,15.2392942,122/4,,
+52.4742142,15.239186,122/4,,
 52.4745657,15.2426098,122/7,,
 52.473733,15.2433427,122/8,,
 52.4745198,15.2357722,122/9,,
-52.4766373,15.2256901,124A,,
+52.4765516,15.2258001,124A,,
 52.4770304,15.2247123,126,,
 52.4778357,15.2366426,12,,
-52.4777047,15.2279558,130,,
-52.4780445,15.2280644,131,,
+52.4776925,15.2279728,130,,
+52.4780156,15.2280571,131,,
 52.477803,15.2369386,13,,
 52.4778196,15.2372244,14,,
 52.4777524,15.2375036,15,,
@@ -115059,19 +115083,19 @@ lat,lon,housenumber,street,city
 52.4766112,15.2406845,24,,
 52.4764577,15.241061,25,,
 52.4763453,15.2410927,26,,
-52.4763796,15.241331,27,,
-52.4762973,15.241585,28,,
+52.4763271,15.2414671,27,,
+52.4763119,15.2415498,28,,
 52.4762485,15.2416715,29,,
-52.4768306,15.2308761,2,,
+52.4768412,15.2310092,2,,
 52.4763638,15.2423182,30,,
 52.4769783,15.2433466,31,,
 52.4768029,15.2435568,32,,
-52.4765066,15.2430535,33,,
-52.4762471,15.2429186,34,,
+52.476556,15.2431366,33,,
+52.4763658,15.2430637,34,,
 52.4760767,15.2427203,35,,
 52.4759294,15.2425422,36,,
-52.4759539,15.2420737,37,,
-52.4758342,15.24234,38,,
+52.4759177,15.2421917,37,,
+52.4758096,15.2424281,38,,
 52.4756915,15.2427498,39,,
 52.4768888,15.2312276,3,,
 52.4755422,15.2430456,40,,
@@ -115083,8 +115107,8 @@ lat,lon,housenumber,street,city
 52.4748012,15.2451657,47,,
 52.4743079,15.246191,48,,
 52.4743146,15.2465127,49,,
-52.4769912,15.2315261,4A,,
-52.4769382,15.2314339,4,,
+52.47698,15.2317,4A,,
+52.4769334,15.2314365,4,,
 52.4740194,15.24685,50,,
 52.473986,15.2476724,51,,
 52.4738523,15.2482903,52,,
@@ -115101,19 +115125,18 @@ lat,lon,housenumber,street,city
 52.4745645,15.2550992,59B,,
 52.4746053,15.2551307,59C,,
 52.4746463,15.2551621,59D,,
-52.4740853,15.2528379,59,,
+52.4739845,15.2528032,59,,
 52.4772073,15.232671,5,,
 52.4733877,15.2529061,60,,
 52.4734184,15.2518754,61a,,
-52.4734604,15.2521677,61,,
 52.4734686,15.2509294,63,,
 52.4734717,15.2500514,64,,
 52.4732837,15.2495542,65,,
-52.4730603,15.2498089,66,,
-52.4728276,15.2494022,67a,,
+52.4729928,15.2498836,66,,
+52.4729491,15.2495088,67a,,
 52.4728867,15.2495788,67,,
-52.4730942,15.2491084,68,,
-52.4731562,15.2490302,69,,
+52.4730924,15.2492896,68,,
+52.4732125,15.2491406,69,,
 52.4773016,15.233281,6,,
 52.473653,15.2473305,70,,
 52.473012,15.2466902,71,,
@@ -115130,12 +115153,12 @@ lat,lon,housenumber,street,city
 52.474753,15.2442972,81,,
 52.4749523,15.2437206,82,,
 52.474,15.2445239,83,,
-52.4757159,15.2404075,84,,
-52.4758677,15.2402959,85,,
+52.4757874,15.2405619,84,,
+52.4758056,15.240181,85,,
 52.4758777,15.2397747,86A,,
 52.4760339,15.2399731,86,,
 52.4764589,15.2393869,87,,
-52.4765676,15.2392364,88,,
+52.4764915,15.2390911,88,,
 52.4768721,15.2388121,89,,
 52.4770412,15.2385116,90,,
 52.4771423,15.238324,91,,
@@ -115145,11 +115168,11 @@ lat,lon,housenumber,street,city
 52.4773384,15.2371156,95,,
 52.4776073,15.2367947,96,,
 52.4775593,15.2364172,97,,
-52.4745157,15.233803,99,,
+52.4745326,15.2339269,99,,
 52.4749838,15.2553494,58,,
 52.4775352,15.2350938,98,,
 52.4776393,15.2346192,8,,
-52.4749869,15.2404427,84C,,
+52.4750739,15.2406013,84C,,
 52.4753179,15.2436199,43,,
 52.4758092,15.2270456,117,,
 52.4777871,15.2351774,9,,
@@ -115767,7 +115790,7 @@ lat,lon,housenumber,street,city
 52.5644932,15.4616039,2,,
 52.5646522,15.4621467,3,,
 52.5859775,15.4854279,7,Piaskowa,Skwierzyna
-52.584532,15.480748,2B,Bledzewska,Skwierzyna
+52.5845223,15.4807214,2B,Bledzewska,Skwierzyna
 52.5822256,15.4795068,7C,Bledzewska,Skwierzyna
 52.5907777,15.5067839,6,Runge,Skwierzyna
 52.5893046,15.5054199,11,Kolejowa,Skwierzyna
@@ -115780,7 +115803,7 @@ lat,lon,housenumber,street,city
 52.5891501,15.5058084,13,Kolejowa,Skwierzyna
 52.5893527,15.5065317,10,Doktora Śmigielskiego,Skwierzyna
 52.5826196,15.4803193,42,Sportowa,Skwierzyna
-52.5819038,15.4795478,50,Sportowa,Skwierzyna
+52.5819183,15.4795149,50,Sportowa,Skwierzyna
 52.590826,15.5052317,7,Pułkownika Kaletki,Skwierzyna
 52.5593251,15.4311353,10,,
 52.5597507,15.4303651,12,,
@@ -116738,7 +116761,7 @@ lat,lon,housenumber,street,city
 51.7435497,16.2014306,70,,
 51.743795,16.2016509,71,,
 51.7439851,16.2017863,72,,
-51.7450384,16.2819634,8B,,
+51.7453496,16.282598,8B,,
 51.7428042,16.2018848,17A,,
 52.1327441,15.6753194,18A,,
 52.1329873,15.6750143,18,,
@@ -122907,7 +122930,7 @@ lat,lon,housenumber,street,city
 51.8042666,16.3168101,6,Rynek,Wschowa
 51.8040258,16.3153497,4,Plac Farny,Wschowa
 51.8034979,16.3184419,6A,Plac Zamkowy,Wschowa
-51.8037229,16.319255,7,Plac Zamkowy,Wschowa
+51.8037161,16.3192719,7,Plac Zamkowy,Wschowa
 51.8047868,16.3172847,7,Powstańców Wielkopolskich,Wschowa
 51.8043013,16.316255,7,Rynek,Wschowa
 51.8047641,16.3174882,8,Jana Kilińskiego,Wschowa
@@ -123120,7 +123143,7 @@ lat,lon,housenumber,street,city
 52.4780957,15.7804972,1,Międzyrzecka,Pszczew
 52.4783331,15.7776964,1,Młyńska,Pszczew
 52.4757282,15.7742973,1,Osiedle Powstańców Wielkopolskich,Pszczew
-52.4772591,15.7788718,1,Parkowa,Pszczew
+52.4772588,15.7788726,1,Parkowa,Pszczew
 52.47884,15.7782058,1,Pasieka,Pszczew
 52.4798857,15.779596,1,Poznańska,Pszczew
 52.4803867,15.7779429,1,Rynek,Pszczew
@@ -123940,7 +123963,7 @@ lat,lon,housenumber,street,city
 51.9684897,15.5261111,31,Dębowa,Zielona Góra
 51.9690029,15.5245856,41,Dębowa,Zielona Góra
 51.9693142,15.5244713,20,Dębowa,Zielona Góra
-51.9437041,15.5027127,16,Stefana Batorego,Zielona Góra
+51.9437049,15.5027051,16,Stefana Batorego,Zielona Góra
 51.9592057,15.5076639,1,Franciszka Rzeźniczaka,Zielona Góra
 51.9531777,15.4827221,110b,Zjednoczenia,Zielona Góra
 51.9532237,15.483954,110c,Zjednoczenia,Zielona Góra
@@ -123974,7 +123997,7 @@ lat,lon,housenumber,street,city
 51.7492261,15.0196918,11,Ogrodowa,Jasień
 51.7485753,15.0177524,11,Polna,Jasień
 51.7504062,15.016927,11,Powstańców Warszawskich,Jasień
-51.7505836,15.0148915,11,Tadeusza Kościuszki,Jasień
+51.7505835,15.0148915,11,Tadeusza Kościuszki,Jasień
 51.747964,15.0167175,11,Żarska,Jasień
 51.7497013,15.0175046,12,Ludwika Waryńskiego,Jasień
 51.7492976,15.0191715,12,Ogrodowa,Jasień
@@ -123989,7 +124012,7 @@ lat,lon,housenumber,street,city
 51.7498195,15.0179416,13,Ludwika Waryńskiego,Jasień
 51.7491452,15.0195964,13,Ogrodowa,Jasień
 51.750265,15.0168374,13,Powstańców Warszawskich,Jasień
-51.7504429,15.0149561,13,Tadeusza Kościuszki,Jasień
+51.7504428,15.0149561,13,Tadeusza Kościuszki,Jasień
 51.7478968,15.0169114,13,Żarska,Jasień
 51.7523111,15.0242845,14,Kolejowa,Jasień
 51.7494485,15.0173435,14,Ludwika Waryńskiego,Jasień
@@ -124049,7 +124072,7 @@ lat,lon,housenumber,street,city
 51.7520127,15.0124217,20B,Jana Pawła II,Jasień
 51.7499655,15.016143,20a,Powstańców Warszawskich,Jasień
 51.7498727,15.0160968,20b,Powstańców Warszawskich,Jasień
-51.7492984,15.0133909,21,Kościelna,Jasień
+51.7492983,15.0133908,21,Kościelna,Jasień
 51.7491438,15.0175094,21,Ludwika Waryńskiego,Jasień
 51.7494281,15.0163088,21,Powstańców Warszawskich,Jasień
 51.7500249,15.0149724,21,Tadeusza Kościuszki,Jasień
@@ -124084,7 +124107,7 @@ lat,lon,housenumber,street,city
 51.7480957,15.0134804,28,Kościelna,Jasień
 51.7492567,15.0157451,28,Powstańców Warszawskich,Jasień
 51.7496166,15.022478,28,Stefana Okrzei,Jasień
-51.7492153,15.0146028,28,Tadeusza Kościuszki,Jasień
+51.7492153,15.0146029,28,Tadeusza Kościuszki,Jasień
 51.7466533,15.0216626,28,Żarska,Jasień
 51.748168,15.013526,28a,Kościelna,Jasień
 51.7492594,15.0150337,29,Tadeusza Kościuszki,Jasień
@@ -124125,7 +124148,7 @@ lat,lon,housenumber,street,city
 51.7516399,15.0147798,4,Konstytucji 3 Maja,Jasień
 51.7504378,15.0179762,4,Ludwika Waryńskiego,Jasień
 51.749806,15.0195388,4,Ogrodowa,Jasień
-51.7505357,15.0206102,4,Parkowa,Jasień
+51.7505356,15.0206101,4,Parkowa,Jasień
 51.7458645,15.0230544,4,Piaskowa,Jasień
 51.7486392,15.0165627,4,Polna,Jasień
 51.7517781,15.0231904,4,Ptasia,Jasień
@@ -124180,7 +124203,7 @@ lat,lon,housenumber,street,city
 51.7524288,15.0165748,7,Kolejowa,Jasień
 51.7502695,15.0182307,7,Ludwika Waryńskiego,Jasień
 51.7455734,15.0241962,7,Sportowa,Jasień
-51.7508561,15.0147129,7,Tadeusza Kościuszki,Jasień
+51.7508561,15.0147128,7,Tadeusza Kościuszki,Jasień
 51.7481525,15.0165056,7,Żarska,Jasień
 51.74612,15.0254417,75,Żarska,Jasień
 51.7508511,15.0166576,7A,Powstańców Warszawskich,Jasień
@@ -124217,17 +124240,17 @@ lat,lon,housenumber,street,city
 51.7501883,15.0116571,1,Geodetów,Jasień
 51.7520595,15.0111713,1,Henryka Piątkowskiego,Jasień
 51.750358,15.010215,1,I Armii,Jasień
-51.7511993,15.0138877,1,Jana Pawła II,Jasień
+51.7511992,15.0138872,1,Jana Pawła II,Jasień
 51.7444734,15.0138678,1,Krucza,Jasień
 51.7460435,15.014763,1,Lipowa,Jasień
 51.7535223,15.01998,1,Lisia,Jasień
-51.751337,15.0125072,1,Plac Wolności,Jasień
+51.7513369,15.0125069,1,Plac Wolności,Jasień
 51.7527028,15.0191387,1,Podgórna,Jasień
 51.7565135,15.0196729,1,Przemysłowa,Jasień
 51.7508254,15.0137851,1,Żwirowa,Jasień
 51.749946,15.0125437,10,Kościelna,Jasień
 51.7544105,15.0113613,10,Obrońców,Jasień
-51.7511396,15.0106508,10,Plac Wolności,Jasień
+51.7511396,15.0106506,10,Plac Wolności,Jasień
 51.7530176,15.0115738,10,XX-lecia,Jasień
 51.7494587,15.0122258,11,Geodetów,Jasień
 51.746435,15.0156531,11,Henryka Sienkiewicza,Jasień
@@ -124238,7 +124261,7 @@ lat,lon,housenumber,street,city
 51.7517173,15.0110311,12,Plac Wolności,Jasień
 51.7531353,15.0115334,12,XX-lecia,Jasień
 51.7493455,15.0124273,13,Geodetów,Jasień
-51.7461793,15.0156748,13,Henryka Sienkiewicza,Jasień
+51.7461792,15.0156737,13,Henryka Sienkiewicza,Jasień
 51.749365,15.011071,13,I Armii,Jasień
 51.7515451,15.0127516,13,Jana Pawła II,Jasień
 51.7532363,15.0127525,13,Młynarska,Jasień
@@ -124248,8 +124271,8 @@ lat,lon,housenumber,street,city
 51.7491275,15.010526,14,I Armii,Jasień
 51.749759,15.0128771,14,Kościelna,Jasień
 51.7546775,15.0114139,14,Obrońców,Jasień
-51.7506883,15.0106418,14,Podmokła,Jasień
-51.7531739,15.0115202,14,XX-lecia,Jasień
+51.7506882,15.0106419,14,Podmokła,Jasień
+51.7531738,15.0115201,14,XX-lecia,Jasień
 51.7491405,15.0111962,15,I Armii,Jasień
 51.7526174,15.0183354,15,Kolejowa,Jasień
 51.7498159,15.0129723,15,Kościelna,Jasień
@@ -124259,7 +124282,7 @@ lat,lon,housenumber,street,city
 51.7545559,15.0121204,16,Obrońców,Jasień
 51.750842,15.010259,16,Podmokła,Jasień
 51.750033,15.0294063,16,Stefana Żeromskiego,Jasień
-51.7532529,15.0114899,16,XX-lecia,Jasień
+51.7532528,15.0114893,16,XX-lecia,Jasień
 51.7497403,15.0130358,17,Kościelna,Jasień
 51.746001,15.0150735,18,Henryka Sienkiewicza,Jasień
 51.7485472,15.0110191,18,I Armii,Jasień
@@ -124275,7 +124298,7 @@ lat,lon,housenumber,street,city
 51.7462081,15.015086,2,Lipowa,Jasień
 51.7538542,15.0211138,2,Lisia,Jasień
 51.7509778,15.0103409,2,Mała,Jasień
-51.751314,15.0123072,2,Plac Wolności,Jasień
+51.7513141,15.0123075,2,Plac Wolności,Jasień
 51.7566517,15.019121,2,Przemysłowa,Jasień
 51.752199,15.0271623,2,Stefana Żeromskiego,Jasień
 51.7511041,15.0140871,2,Tadeusza Kościuszki,Jasień
@@ -124293,20 +124316,20 @@ lat,lon,housenumber,street,city
 51.7522825,15.0253111,22,Kolejowa,Jasień
 51.7451002,15.015528,23,Henryka Sienkiewicza,Jasień
 51.7482716,15.0122457,23,I Armii,Jasień
-51.7455561,15.0150481,24,Henryka Sienkiewicza,Jasień
+51.7455561,15.0150479,24,Henryka Sienkiewicza,Jasień
 51.7478736,15.0118067,24B,I Armii,Jasień
 51.7449097,15.015548,25,Henryka Sienkiewicza,Jasień
-51.7454148,15.0150384,26,Henryka Sienkiewicza,Jasień
+51.7454148,15.0150382,26,Henryka Sienkiewicza,Jasień
 51.7522588,15.0256658,26,Kolejowa,Jasień
-51.7447098,15.0155204,27,Henryka Sienkiewicza,Jasień
-51.7453249,15.0147058,28,Henryka Sienkiewicza,Jasień
+51.7447097,15.0155202,27,Henryka Sienkiewicza,Jasień
+51.7453249,15.0147052,28,Henryka Sienkiewicza,Jasień
 51.7475822,15.0120708,28,I Armii,Jasień
 51.7445192,15.0155184,29,Henryka Sienkiewicza,Jasień
 51.7508264,15.0131822,2a,Boczna,Jasień
 51.7511727,15.0134258,3,Boczna,Jasień
 51.7500397,15.0117825,3,Geodetów,Jasień
 51.7521638,15.0112475,3,Henryka Piątkowskiego,Jasień
-51.750959,15.0124996,3,Kościelna,Jasień
+51.7509589,15.0124996,3,Kościelna,Jasień
 51.7459923,15.0142957,3,Lipowa,Jasień
 51.7535539,15.0201901,3,Lisia,Jasień
 51.7507745,15.010455,3,Mała,Jasień
@@ -124361,7 +124384,7 @@ lat,lon,housenumber,street,city
 51.7532186,15.0281758,65,Kolejowa,Jasień
 51.7513559,15.0136912,7,Boczna,Jasień
 51.7524399,15.0114197,7,Henryka Piątkowskiego,Jasień
-51.7471538,15.0156711,7,Henryka Sienkiewicza,Jasień
+51.7471538,15.0156709,7,Henryka Sienkiewicza,Jasień
 51.7497778,15.0103849,7,I Armii,Jasień
 51.7503743,15.0125235,7,Kościelna,Jasień
 51.7512054,15.0113458,7,Plac Wolności,Jasień
@@ -124379,7 +124402,7 @@ lat,lon,housenumber,street,city
 51.7497481,15.0105379,9,I Armii,Jasień
 51.7514864,15.0131491,9,Jana Pawła II,Jasień
 51.7503031,15.0127138,9,Kościelna,Jasień
-51.7511551,15.0108938,9,Plac Wolności,Jasień
+51.751155,15.0108937,9,Plac Wolności,Jasień
 51.7504573,15.0109235,9,Podmokła,Jasień
 51.7494971,15.0107507,9A,I Armii,Jasień
 51.750373,15.0288773,12,Stefana Żeromskiego,Jasień
@@ -124397,13 +124420,13 @@ lat,lon,housenumber,street,city
 51.7547545,15.0104335,1,Cmentarna,Jasień
 51.7567006,15.0119266,1,Jasna,Jasień
 51.7538221,15.0108413,1,Lubska,Jasień
-51.7535975,15.0108082,1,Marii Konopnickiej,Jasień
+51.7535975,15.0108081,1,Marii Konopnickiej,Jasień
 51.755033,15.0113915,1,Obrońców,Jasień
-51.7509224,15.0095764,1,Plac Armii Krajowej,Jasień
+51.7509223,15.0095764,1,Plac Armii Krajowej,Jasień
 51.756831,15.0072477,1,Wincentego Witosa,Jasień
 51.7542483,15.0102752,10,Lubska,Jasień
-51.753707,15.0088245,10,Marii Konopnickiej,Jasień
-51.7590607,15.0107782,11,Akacjowa,Jasień
+51.753707,15.0088244,10,Marii Konopnickiej,Jasień
+51.7590606,15.0107782,11,Akacjowa,Jasień
 51.7536126,15.0072478,11,Józefa Rogali,Jasień
 51.7543575,15.0097383,11,Lubska,Jasień
 51.7533558,15.0091165,11,Marii Konopnickiej,Jasień
@@ -124435,7 +124458,7 @@ lat,lon,housenumber,street,city
 51.7575397,15.0103203,2,Brukowa,Jasień
 51.7523069,15.0082024,2,Graniczna,Jasień
 51.7569883,15.0120897,2,Jasna,Jasień
-51.7524129,15.0063352,2,Kwiatowa,Jasień
+51.7524128,15.0063339,2,Kwiatowa,Jasień
 51.7537414,15.0106241,2,Marii Konopnickiej,Jasień
 51.7511847,15.0093613,2,Plac Armii Krajowej,Jasień
 51.7570098,15.0111122,20,Adama Mickiewicza,Jasień
@@ -124456,7 +124479,7 @@ lat,lon,housenumber,street,city
 51.755425,15.0119181,26,Obrońców,Jasień
 51.7554544,15.0089013,28,Lubska,Jasień
 51.7555704,15.0119591,28,Obrońców,Jasień
-51.7527443,15.0049048,29,Graniczna,Jasień
+51.7527443,15.0049043,29,Graniczna,Jasień
 51.7558433,15.0082012,29,Lubska,Jasień
 51.7570328,15.0107465,3,Adama Mickiewicza,Jasień
 51.7515847,15.0085368,3,Graniczna,Jasień
@@ -124468,7 +124491,7 @@ lat,lon,housenumber,street,city
 51.7556201,15.0087448,30,Lubska,Jasień
 51.7557305,15.0119175,30,Obrońców,Jasień
 51.7560405,15.0080152,31,Lubska,Jasień
-51.752728,15.0046731,31,Graniczna,Jasień
+51.752728,15.0046728,31,Graniczna,Jasień
 51.7558308,15.0087126,32,Lubska,Jasień
 51.7558798,15.0119782,32,Obrońców,Jasień
 51.7561458,15.0077578,33,Lubska,Jasień
@@ -124503,7 +124526,7 @@ lat,lon,housenumber,street,city
 51.7534441,15.0070696,7,Józefa Rogali,Jasień
 51.7515325,15.0058506,7,Kwiatowa,Jasień
 51.7541667,15.0101037,7,Lubska,Jasień
-51.7534345,15.0096494,7,Marii Konopnickiej,Jasień
+51.7534345,15.0096492,7,Marii Konopnickiej,Jasień
 51.7557535,15.0116139,7,Obrońców,Jasień
 51.7586275,15.0115947,8,Akacjowa,Jasień
 51.7535835,15.005147,8,Cicha,Jasień
@@ -124517,7 +124540,7 @@ lat,lon,housenumber,street,city
 51.7515434,15.0087769,1B,Graniczna,Jasień
 51.7516297,15.0079496,7B,Graniczna,Jasień
 51.7518988,15.0060536,6,Kwiatowa,Jasień
-51.7519235,15.0093111,3,Wąska,Jasień
+51.7519236,15.0093112,3,Wąska,Jasień
 51.75396,15.0103348,5A,Lubska,Jasień
 51.7544186,15.0072492,17,Lubska,
 51.7524772,15.004601,31a,Graniczna,Jasień
@@ -124547,6 +124570,7 @@ lat,lon,housenumber,street,city
 51.6241949,15.1386299,33,Kaszubska,Żary
 51.6236702,15.1304026,9,Świętego Brata Alberta,Żary
 51.6247759,15.131651,4,Świętego Brata Alberta,Żary
+51.622724,15.1379306,41,Kaszubska,Żary
 51.6243722,15.1363892,15,Huculska,Żary
 51.6244615,15.1358367,19a,Huculska,Żary
 51.625019,15.1352968,21,Huculska,Żary
@@ -128116,7 +128140,7 @@ lat,lon,housenumber,street,city
 51.9498455,15.5205103,1a,Marii Skłodowskiej-Curie,Zielona Góra
 51.9691593,15.533269,1a,Łężycka,Zielona Góra
 51.9679197,15.5298042,1b,Malinowa,Zielona Góra
-51.9639413,15.52984,1b,Truskawkowa,Zielona Góra
+51.963941,15.529847,1b,Truskawkowa,Zielona Góra
 51.969205,15.5328423,1b,Łężycka,Zielona Góra
 51.9692179,15.5323002,1c,Łężycka,Zielona Góra
 51.9662062,15.5290076,2,Borówkowa,Zielona Góra
@@ -128914,7 +128938,7 @@ lat,lon,housenumber,street,city
 52.0331054,15.6116415,19,Portowa,Cigacice
 52.0322526,15.6124493,1,Portowa,Cigacice
 52.0329055,15.625925,55,,
-52.0322175,15.6151431,21b,Podgórna,Cigacice
+52.0322108,15.6151408,21b,Podgórna,Cigacice
 52.0346559,15.6062899,41,Portowa,Cigacice
 52.0373513,15.6202661,17a,Akacjowa,Cigacice
 52.0387558,15.5990373,19,,
@@ -129109,7 +129133,7 @@ lat,lon,housenumber,street,city
 51.6188035,15.1575622,15,Sarnia,Żary
 51.6186344,15.1570944,14,Sarnia,Żary
 51.6187456,15.1565191,15,Dziewina,Żary
-51.6214204,15.1551411,1,Dziewina,Żary
+51.6214274,15.1551388,1,Dziewina,Żary
 51.6208042,15.1599324,98,Aleja Wojska Polskiego,Żary
 51.6210805,15.1600932,98a,Aleja Wojska Polskiego,Żary
 51.6210953,15.1594036,96,Aleja Wojska Polskiego,Żary
@@ -138261,7 +138285,6 @@ lat,lon,housenumber,street,city
 51.9593743,15.506518,15,Mechaników,Zielona Góra
 51.9480996,15.486801,15,Osadnicza,Zielona Góra
 51.9535537,15.5021261,15,Rusałki,Zielona Góra
-51.9458317,15.4777307,15,Zacisze,Zielona Góra
 51.9532497,15.5069368,15,Źródlana,Zielona Góra
 51.9429684,15.5017345,15a,Generała Jarosława Dąbrowskiego,Zielona Góra
 51.9473623,15.4983493,15a,Jana z Kolna,Zielona Góra
@@ -142307,9 +142330,9 @@ lat,lon,housenumber,street,city
 52.0099309,15.1483429,18,Szeroka,Dąbie
 52.0107888,15.1500443,10,Szeroka,Dąbie
 52.0106263,15.1490201,12,Szeroka,Dąbie
-52.3466029,15.3285614,25H,,
-52.3472618,15.3284198,25K,,
-52.3558717,15.3105796,49,,
+52.3466029,15.3285614,35,Kolejowa,Łagówek
+52.3472618,15.3284198,37A,Kolejowa,Łagówek
+52.3558717,15.3105796,17,Słowikowy Jar,Łagówek
 51.9310089,15.6533246,2,Lipowa,Droszków
 51.7481343,14.6475601,12,Gubener Straße,Forst (Lausitz)
 52.6216208,14.9566566,10,,
@@ -142681,7 +142704,7 @@ lat,lon,housenumber,street,city
 52.690007,15.4654302,5,,
 52.6419234,15.450955,1,Skwierzyńska,Murzynowo
 52.6458105,15.4441696,1,Warcińska,Murzynowo
-52.6424807,15.4442817,11,Kościelna,Murzynowo
+52.6424792,15.4442954,11,Kościelna,Murzynowo
 52.641746,15.4523135,12,Skwierzyńska,Murzynowo
 52.6418177,15.4520315,14,Skwierzyńska,Murzynowo
 52.6435761,15.4463688,15,Kościelna,Murzynowo
@@ -142779,7 +142802,7 @@ lat,lon,housenumber,street,city
 52.6326241,15.5886993,97,,
 52.6328163,15.5899855,80,,
 52.6320654,15.5932178,30,,
-52.6327748,15.5879295,23,,
+52.6327828,15.5878869,23,,
 52.630907,15.5931498,91B,,
 52.6306022,15.593085,91C,,
 52.6330163,15.5884335,84,,
@@ -142813,7 +142836,7 @@ lat,lon,housenumber,street,city
 52.6343101,15.5761976,18,,
 52.6336918,15.5795735,19A,,
 52.6338761,15.5797739,19,,
-52.6323676,15.5846708,21G,,
+52.6323781,15.5846698,21G,,
 52.6330373,15.5846727,21d,,
 52.6281562,15.5393263,2,,
 52.6295673,15.5424501,3,,
@@ -144424,7 +144447,7 @@ lat,lon,housenumber,street,city
 52.5720353,15.6825282,9,Topolowa,Przytoczna
 52.5725561,15.6889096,9,Piaskowa,Przytoczna
 52.5720617,15.6888892,11,Piaskowa,Przytoczna
-52.578037,15.6888707,22,Główna,Przytoczna
+52.5780872,15.6887458,22,Główna,Przytoczna
 52.5762107,15.6817035,12,Pocztowa,Przytoczna
 52.5762665,15.6828411,6,Jeziorna,Przytoczna
 52.5781857,15.6942921,25,Główna,Przytoczna
@@ -144871,10 +144894,10 @@ lat,lon,housenumber,street,city
 52.5457355,15.1150057,8,,
 52.5453807,15.1144198,9,,
 52.4450206,15.1904218,29,,
-52.4477352,15.1981759,1,,
+52.4478114,15.1982793,1,,
 52.4458582,15.1953457,37,,
 52.4461266,15.1956836,35,,
-52.4483647,15.198199,3,,
+52.4483624,15.1982142,3,,
 52.4468553,15.1885892,23,,
 52.4475947,15.1880461,22,,
 52.0559509,15.098753,16,1 Maja,Krosno Odrzańskie
@@ -145558,16 +145581,16 @@ lat,lon,housenumber,street,city
 52.4387232,15.1156506,2h,Wincentego Witosa,Sulęcin
 52.440169,15.1154663,2A,Stefana Żeromskiego,Sulęcin
 52.4378998,15.1187703,2a,Mirosława Dudka,Sulęcin
-52.4746979,15.2268373,115,,
+52.4746948,15.226875,115,,
 52.4782226,15.2224103,118,,
 52.4781562,15.221151,119A,,
 52.4789932,15.2212191,119,,
 52.4550999,15.2277092,1,,
 52.4548104,15.2260246,3,,
 52.4541883,15.2243025,5,,
-52.4544621,15.2240358,7,,
-52.4551231,15.2254864,8,,
-52.4541617,15.2234009,9,,
+52.4545309,15.2241783,7,,
+52.4551805,15.2256182,8,,
+52.4541883,15.2234724,9,,
 52.3374284,14.6111623,24,Osiedle Przemysłowe,Słubice
 52.33227,14.622703,7,Osiedle Przemysłowe,Słubice
 52.3371227,14.6158634,13,Osiedle Przemysłowe,Słubice
@@ -150904,7 +150927,7 @@ lat,lon,housenumber,street,city
 51.8055304,16.2942277,105a,,
 51.8034194,16.3119437,9,Obrońców Warszawy,Wschowa
 51.802386,16.3137515,8,Obrońców Warszawy,Wschowa
-51.8043864,16.317873,3,Jana Kilińskiego,Wschowa
+51.80432,16.3181164,3,Jana Kilińskiego,Wschowa
 51.8052077,16.3051698,30,Marii Konopnickiej,Wschowa
 51.8065428,16.3032978,1,Henryka Sienkiewicza,Wschowa
 51.8086064,16.3141869,3,Cicha,Wschowa
@@ -151044,7 +151067,7 @@ lat,lon,housenumber,street,city
 51.8096545,16.3047864,21,Zacisze,Wschowa
 51.807075,16.3120028,8A,Tadeusza Kościuszki,Wschowa
 51.8079274,16.302932,26,Starowiejska,Wschowa
-51.8037319,16.3186824,8,Plac Zamkowy,Wschowa
+51.8037128,16.3188481,8,Plac Zamkowy,Wschowa
 51.8079314,16.3001675,22d,Starowiejska,Wschowa
 51.8048769,16.2950925,9A,,
 51.805569,16.3018305,7,Ignacego Paderewskiego,Wschowa
@@ -151472,7 +151495,6 @@ lat,lon,housenumber,street,city
 51.8061881,16.2921994,104A,,
 51.8072731,16.3132918,4,Tadeusza Kościuszki,Wschowa
 51.8059149,16.3035711,25,Tylna,Wschowa
-51.8044622,16.3178747,5,Jana Kilińskiego,Wschowa
 51.8033927,16.3062819,36A,Obrońców Warszawy,Wschowa
 51.8044615,16.2966434,7A,,
 51.8071788,16.3038997,8,Władysława Reymonta,Wschowa
@@ -151780,7 +151802,7 @@ lat,lon,housenumber,street,city
 51.8055134,16.3239918,2,Lwia,Wschowa
 51.8055139,16.3232769,40A,Księdza Andrzeja Kostki,Wschowa
 51.8010425,16.3211265,17,Stanisława Moniuszki,Wschowa
-51.8021723,16.3192681,8a,Stanisława Moniuszki,Wschowa
+51.802172,16.319267,8a,Stanisława Moniuszki,Wschowa
 51.8058964,16.3238243,5,Staroleszczyńska,Wschowa
 51.8055262,16.3257605,7c,Staroleszczyńska,Wschowa
 51.799164,16.3198543,1,Sportowa,Wschowa
@@ -153158,7 +153180,7 @@ lat,lon,housenumber,street,city
 51.6982288,15.099048,14,,
 51.6963381,15.1008447,89i,,
 51.6976537,15.0967727,95,,
-51.6966085,15.1009386,17,,
+51.6966014,15.1009299,17,,
 51.6963884,15.1027094,86,,
 51.6974709,15.0978307,94,,
 51.6987598,15.0957007,8A,,
@@ -158627,6 +158649,7 @@ lat,lon,housenumber,street,city
 51.6895944,15.7494152,21,Stanisława Augusta Poniatowskiego,Nowe Miasteczko
 51.6896897,15.748853,19,Stanisława Augusta Poniatowskiego,Nowe Miasteczko
 51.6899592,15.7458601,9,Stanisława Augusta Poniatowskiego,Nowe Miasteczko
+51.6772239,15.7949432,60,,
 51.6899446,15.7613262,25,Stanisława Augusta Poniatowskiego,Gołaszyn
 51.6896054,15.7500586,24,Stanisława Augusta Poniatowskiego,Nowe Miasteczko
 51.6897489,15.748273,17,Stanisława Augusta Poniatowskiego,Nowe Miasteczko
@@ -165527,7 +165550,7 @@ lat,lon,housenumber,street,city
 51.7709563,15.8144232,3,Sosnowa,Siedlisko
 51.770564,15.8184051,16,Głogowska,Siedlisko
 51.7710129,15.8121658,13,Kasztanowa,Siedlisko
-51.7666392,15.8052391,26,Plac Zamkowy,Siedlisko
+51.766718,15.805063,26,Plac Zamkowy,Siedlisko
 51.7704217,15.818959,35,Głogowska,Siedlisko
 51.7713835,15.8165726,14,Słoneczna,Siedlisko
 51.7698791,15.8147071,2,Willowa,Siedlisko
@@ -166229,7 +166252,7 @@ lat,lon,housenumber,street,city
 52.4274437,14.930096,24,,
 52.4249264,14.929543,20,,
 52.4291656,14.9318062,32,,
-52.5708785,14.8063891,1,Plac Zamkowy,Słońsk
+52.5707499,14.8064114,1,Plac Zamkowy,Słońsk
 52.5711767,14.8058714,2,Plac Zamkowy,Słońsk
 52.5697877,14.8048866,8,Plac Wolności,Słońsk
 52.5706133,14.8049045,4a,Plac Wolności,Słońsk
@@ -166981,7 +167004,7 @@ lat,lon,housenumber,street,city
 51.6908277,16.2640816,34,,
 51.6906611,16.2668956,4,,
 51.6907285,16.2665475,5,,
-51.6894874,16.2662565,16,,
+51.6894875,16.2662566,16,,
 51.6899056,16.2657307,12,,
 51.6909183,16.265498,8,,
 51.6904053,16.265753,9,,
@@ -168959,7 +168982,7 @@ lat,lon,housenumber,street,city
 51.7067558,15.2895979,84A,,
 51.7052735,15.2909479,89,,
 51.7070657,15.2891135,84c,,
-51.7053105,15.2737712,42,,
+51.7053104,15.2737711,42,,
 51.705904,15.2897376,100,,
 51.7054969,15.2906675,97,,
 51.7050975,15.2896977,95,,
@@ -172145,10 +172168,10 @@ lat,lon,housenumber,street,city
 51.766443,15.0806049,22,,
 51.7663656,15.0793663,18,,
 51.7660812,15.0812649,24A,Mirkowice,
-51.8014702,15.0386597,12,,
+51.8014702,15.0386596,12,,
 51.7719606,15.0854922,58,,
 51.766117,15.0798452,24,,
-51.8016632,15.038761,11,,
+51.8016631,15.038761,11,,
 51.7666147,15.0796493,19,,
 51.7724133,15.0887215,57,,
 51.7665414,15.0808203,23,,
@@ -172158,16 +172181,16 @@ lat,lon,housenumber,street,city
 51.802266,15.0437067,4,,
 51.8028455,15.0397908,18A,,
 51.8025655,15.0430549,21,,
-51.8013449,15.0438483,5,,
-51.8026625,15.0448071,2,,
+51.8013448,15.0438482,5,,
+51.8026624,15.044807,2,,
 51.8028215,15.0395547,18,,
-51.801878,15.0388837,10,,
+51.801878,15.0388835,10,,
 51.8026855,15.0441688,23,,
 51.8011761,15.0381139,15,,
 51.801069,15.0384969,13,,
-51.8022914,15.0431991,7,,
+51.8022912,15.0431989,7,,
 51.8023996,15.0440248,3,,
-51.800953,15.0384013,14,,
+51.800953,15.0384011,14,,
 51.8025069,15.0437104,22,,
 51.8029385,15.0402848,20,,
 51.8025367,15.04334,21a,,
@@ -172175,7 +172198,7 @@ lat,lon,housenumber,street,city
 51.8020802,15.0390506,9,,
 51.8026007,15.0398038,8,,
 51.8025469,15.0389026,17,,
-51.8029677,15.0449985,1,,
+51.802947,15.0449953,1,,
 51.8616378,14.9373539,3,,
 51.8586635,14.9371204,1,,
 51.8618334,14.9373244,3a,,
@@ -175325,27 +175348,29 @@ lat,lon,housenumber,street,city
 51.6778894,15.0797839,48A,,
 51.6833047,15.073051,39,,
 51.6834702,15.0727966,38,,
-51.6868759,15.0709701,30,,
+51.6868768,15.070965,30,,
 51.685547,15.0717025,90,,
 51.6855294,15.0710363,91,,
 51.682833,15.0713087,83,,
 51.6867934,15.0720316,28,,
 51.6844721,15.0705073,88,,
-51.6865753,15.0713709,31A,,
+51.6865724,15.0713662,31A,,
 51.6843317,15.0711521,87,,
 51.682059,15.0744633,40A,,
-51.6871879,15.0708974,29,,
+51.6871892,15.0708944,29,,
 51.6833907,15.0708379,85,,
-51.6860061,15.0727372,33B,,
+51.6865586,15.0710635,31B,,
+51.6860053,15.0727341,33B,,
 51.6823083,15.0744387,40,,
-51.6860553,15.0712798,32,,
-51.686664,15.0711619,31,,
+51.6860573,15.0712791,32,,
+51.6866574,15.0711539,31,,
 51.6870578,15.072127,28A,,
 51.6824613,15.072989,80A,,
 51.6819302,15.0746396,41A,,
 51.6869994,15.0701547,29A,,
+51.6859617,15.0725017,33,,
 51.6847544,15.0726381,37,,
-51.68488,15.0729425,37,,Drożków
+51.6848821,15.0729407,37,,Drożków
 51.6826908,15.0745017,40B,,
 51.6848998,15.0722304,36,,
 51.6822043,15.0730171,80,,
@@ -175393,7 +175418,7 @@ lat,lon,housenumber,street,city
 51.6924095,15.0692916,9,,
 51.6930526,15.0699664,8,,
 51.692893,15.0683204,104,,
-51.6917158,15.0712653,13,,
+51.6917364,15.0712904,13,,
 51.6934013,15.0681748,6,,
 51.6910169,15.0701936,101A,,
 51.6908501,15.0731092,16,,
@@ -175406,7 +175431,7 @@ lat,lon,housenumber,street,city
 51.6944342,15.0684081,3,,
 51.6946755,15.065809,108,,
 51.6940178,15.0666443,106A,,
-51.6953338,15.064469,109,,
+51.69531,15.0643482,109,,
 51.69407,15.0674067,2,,
 51.6963329,14.994125,1B,,
 51.6955008,14.9954899,28/2,,
@@ -176574,8 +176599,8 @@ lat,lon,housenumber,street,city
 51.6250172,15.1470052,10,Feliksa Stamma,Żary
 51.6249805,15.1463781,68,Janusza Kusocińskiego,Żary
 51.6208644,15.1395135,4,Leśna,Żary
-51.6215348,15.1452203,1,Letniskowa,Żary
-51.6222761,15.1454285,4,Letniskowa,Żary
+51.6215814,15.1451707,1,Letniskowa,Żary
+51.6223201,15.1454554,4,Letniskowa,Żary
 51.6218169,15.1510719,34,Leśna,Żary
 51.6263491,15.1361827,16,Dolnośląska,Żary
 51.6261617,15.137931,22,Kaszubska,Żary
@@ -178043,7 +178068,7 @@ lat,lon,housenumber,street,city
 51.724893,15.0551272,14,,
 51.7396178,15.0734697,11,,
 51.7254806,15.0542618,22,,
-51.7256076,15.0539495,23,,
+51.7256076,15.0539494,23,,
 51.7253685,15.0545514,21,,
 51.7256246,15.0542659,23A,,
 51.7398194,15.0748098,37,,
@@ -178051,12 +178076,12 @@ lat,lon,housenumber,street,city
 51.7401449,15.0732154,7,,
 51.7401583,15.0743555,40,,
 51.7255092,15.0536632,11,,
-51.7252082,15.0548677,20,,
+51.7252081,15.0548677,20,,
 51.7395781,15.0745133,12,,
 51.7402498,15.0742374,41,,
 51.7250814,15.0552117,19,,
 51.7389054,15.0749603,14,,
-51.8086764,15.046008,24a,,
+51.8086616,15.0459903,24a,,
 51.7435888,15.1838748,37c,,
 51.7429744,15.182595,32,,
 51.7424511,15.1793103,42,,
@@ -178068,7 +178093,7 @@ lat,lon,housenumber,street,city
 51.8092074,15.0460407,49,,
 51.7414289,15.1826369,41A,,
 51.7419626,15.1826014,40,,
-51.8091966,15.0456301,48,,
+51.8091983,15.0456311,48,,
 51.8088041,15.0455016,25,,
 51.7424424,15.1829334,39,,
 51.9460571,15.5004159,2a,Jana z Kolna,Zielona Góra
@@ -180376,7 +180401,7 @@ lat,lon,housenumber,street,city
 51.7200061,15.0121639,30,,
 51.7236654,15.014511,4,,
 51.7206364,15.0119475,28,,
-51.7199646,15.0152197,32,,
+51.7199652,15.0152192,32,,
 51.721595,15.0229911,41,,
 51.7200972,15.0183542,34,,
 51.7209919,15.0185586,26,,
@@ -180406,15 +180431,15 @@ lat,lon,housenumber,street,city
 51.727639,15.0495112,28,,
 51.7271432,15.0483939,3,,
 51.7256268,15.0530803,9,,
-51.7275886,15.0489055,1a,,Jasień
+51.7275887,15.0489054,1a,,Jasień
 51.7271361,15.0477659,4,,Jasień
 51.7238818,15.0544186,15,,
 51.7245585,15.0553593,17,,
-51.7267104,15.0502828,26,,
+51.7267103,15.0502827,26,,
 51.7260461,15.0534873,25,,
 51.7272281,15.0486687,2,,Jasień
 51.7257044,15.0496215,8,,
-51.7246114,15.0556619,18,,
+51.7246158,15.0556583,18,,
 51.7338766,15.0632403,17,,
 51.7235045,15.0547206,16B,,
 51.7189391,15.0438552,5,,
@@ -180780,7 +180805,7 @@ lat,lon,housenumber,street,city
 51.7810293,15.0234724,21,,
 51.7838313,15.0221351,62,,
 51.7832207,15.0221649,68,,
-51.7806662,15.0238721,22,,
+51.7806511,15.0238327,22,,
 51.7800308,15.0245651,24,,
 51.7812461,15.0228743,96,,
 51.7803737,15.0237654,30,,
@@ -180841,7 +180866,7 @@ lat,lon,housenumber,street,city
 51.7714942,15.0984867,6,,
 51.7689631,15.1057623,22,,Guzów
 51.768639,15.0984563,46,,
-51.7715815,15.09772,50,,
+51.7715814,15.0977199,50,,
 51.7733494,15.095198,55,,
 51.7718184,15.0972052,54,,
 51.7681273,15.1042401,35,,Guzów
@@ -181002,10 +181027,10 @@ lat,lon,housenumber,street,city
 51.7535759,15.3402541,34,Rzeczna,Przybymierz
 51.7531713,15.3385802,36,Rzeczna,Przybymierz
 51.7362688,15.2618302,37,,
-51.7361085,15.2608568,34,,
+51.7361085,15.2608567,34,,
 51.7358481,15.2616672,33,,
 51.7365966,15.2617965,38,,
-51.7358864,15.2578122,41,,
+51.7358864,15.2578121,41,,
 51.7370398,15.261819,39,,
 51.7401852,15.1345919,33A,,
 51.7402829,15.1374201,88,,
@@ -183226,24 +183251,26 @@ lat,lon,housenumber,street,city
 51.8086022,15.0430214,38,,
 51.8081901,15.0426313,30,,
 51.8085082,15.043909,28,,
-51.8085836,15.0442452,26,,
+51.8085835,15.0442451,26,,
 51.8084496,15.0423362,36,,
 51.8079203,15.0409123,33,,
 51.8089976,15.0419053,41,,
+51.8085948,15.049342,58,,
 51.8091312,15.0492327,53,,
-51.8088315,15.0475418,55,,
+51.808833,15.0475432,55,,
+51.8093734,15.0475707,52B,,
 51.8091002,15.0500253,57,,
 51.8093073,15.0415957,43,,
 51.8092715,15.0428767,45,,
 51.8092406,15.0422422,44,,
-51.8091319,15.043546,46,,
-51.8087543,15.04881,54,,
+51.8091318,15.0435459,46,,
+51.8087543,15.0488099,54,,
 51.80904,15.0413669,42,,
 51.8090661,15.0445037,47,,
 51.8091708,15.0475861,52,,
 51.8088823,15.0413325,42a,,
 51.81023,15.0470866,50,,
-51.8088986,15.0471329,56,,
+51.8089,15.047134,56,,
 51.6153625,15.6340738,172,,
 51.6159921,15.6331549,173,,
 51.6169057,15.6326804,174,,
@@ -183519,10 +183546,10 @@ lat,lon,housenumber,street,city
 51.7932602,14.7660496,4B,Wysockiego,Brody
 51.7933303,14.7660738,4C,Wysockiego,Brody
 51.7912905,14.7722902,8B,Jana Kilińskiego,Brody
-51.8288241,15.0298922,1,,
-51.8289736,15.0298808,2,,
+51.8288241,15.0298921,1,,
+51.8289735,15.0298807,2,,
 51.8446004,14.9396016,36,,
-51.8292321,15.0298487,3,,
+51.8292321,15.0298485,3,,
 51.8320412,15.029497,7,,
 51.8309157,15.0294318,9,,
 51.8035474,15.0828094,47A,,
@@ -190128,7 +190155,7 @@ lat,lon,housenumber,street,city
 51.7962347,15.0770451,1J,,
 51.7966728,15.077116,1K,,
 51.7965854,15.0772682,1L,,
-51.744346,15.0158142,7,Wesoła,Jasień
+51.7443454,15.0158133,7,Wesoła,Jasień
 51.7530622,15.0099423,8b,Wąska,Jasień
 51.7524438,15.0100847,4b,Wąska,Jasień
 51.7527538,15.0100197,6b,Wąska,Jasień
@@ -191784,7 +191811,7 @@ lat,lon,housenumber,street,city
 52.0610621,14.8007056,47,,
 52.0625597,14.7982866,30,,
 52.0616645,14.7990094,32,,
-52.0575344,14.7723213,22,,
+52.0575439,14.7723331,22,,
 52.0632532,14.7991055,43,,
 52.0604082,14.8003129,34,,
 52.0635375,14.8007636,51,,
@@ -192803,7 +192830,7 @@ lat,lon,housenumber,street,city
 51.8381791,16.3332759,99,,
 51.8395983,16.3360683,43,,
 51.8371911,16.3327253,94,,
-51.8379072,16.3334509,98,,
+51.8379064,16.3334532,98,,
 51.8374219,16.3318222,101,,
 51.8374582,16.3331176,96,,
 51.8369975,16.3336571,93a,,
@@ -198483,7 +198510,7 @@ lat,lon,housenumber,street,city
 52.0713321,15.7756741,9,,
 52.071136,15.7756702,10A,,
 52.0711276,15.7750035,10,,
-52.0706262,15.7744695,101A,,
+52.0706258,15.7744136,101A,,
 52.0707619,15.7747177,102,,
 52.070658,15.7761553,106,,
 52.0704687,15.7759096,107,,
@@ -198520,7 +198547,6 @@ lat,lon,housenumber,street,city
 51.681305,16.325866,11,,
 51.6804621,16.3236684,12,,
 51.6803604,16.3250074,14,,
-51.957448,14.7034727,98,Karl-Marx-Straße,Guben
 51.875302,16.2420874,22a,,
 51.8753583,16.2415393,22,,
 51.875026,16.24158,20,,
@@ -199748,6 +199774,7 @@ lat,lon,housenumber,street,city
 51.7722697,16.3882803,35,,
 52.7822558,15.8204511,56b,,
 52.3348208,15.2997651,3a,22 Października,Łagów
+52.3449435,15.3149517,11C,Kolejowa,Łagówek
 52.6342193,15.5812912,87A,,
 52.6339855,15.5844715,87K,,
 52.6336471,15.5844299,87J,,
@@ -201007,8 +201034,8 @@ lat,lon,housenumber,street,city
 51.8877426,15.386157,3,Klonowa,Świdnica
 51.8825655,15.3854911,5,Grzybowa,Świdnica
 51.8562304,15.7856449,80,,
-51.8555654,15.7843098,79C,,
-51.8556182,15.7823271,79B,,
+51.8555654,15.7843098,79B,,
+51.8556182,15.7823271,79C,,
 51.8006769,15.2342173,3,Warzywna,Nowogród Bobrzański
 51.800429,15.2342089,5,Warzywna,Nowogród Bobrzański
 51.8025923,15.2321437,11,Bukowa,Nowogród Bobrzański
@@ -201095,14 +201122,14 @@ lat,lon,housenumber,street,city
 51.9017005,15.3343934,60B,,
 51.8610972,15.2421473,1,Sosnowa,Bogaczów
 52.3380175,14.5560467,75,Fischerstraße,Frankfurt (Oder)
-52.3379572,14.5558702,74,Fischerstraße,Frankfurt (Oder)
-52.3378873,14.5558668,73,Fischerstraße,Frankfurt (Oder)
-52.3378241,14.5558638,72,Fischerstraße,Frankfurt (Oder)
-52.3377522,14.5558604,71,Fischerstraße,Frankfurt (Oder)
-52.3376171,14.5558539,69,Fischerstraße,Frankfurt (Oder)
-52.3375526,14.5558509,68,Fischerstraße,Frankfurt (Oder)
-52.3376171,14.5558539,70,Fischerstraße,Frankfurt (Oder)
-52.3380798,14.5558759,76,Fischerstraße,Frankfurt (Oder)
+52.337957,14.5558771,74,Fischerstraße,Frankfurt (Oder)
+52.3378872,14.5558727,73,Fischerstraße,Frankfurt (Oder)
+52.337824,14.5558687,72,Fischerstraße,Frankfurt (Oder)
+52.3377521,14.5558641,71,Fischerstraße,Frankfurt (Oder)
+52.3376171,14.5558556,69,Fischerstraße,Frankfurt (Oder)
+52.3375526,14.5558515,68,Fischerstraße,Frankfurt (Oder)
+52.3376171,14.5558556,70,Fischerstraße,Frankfurt (Oder)
+52.3380796,14.5558849,76,Fischerstraße,Frankfurt (Oder)
 51.7937286,15.2346216,2,Różana,Nowogród Bobrzański
 51.7985766,15.2793056,1C,Klonowa,Klępina
 51.8665944,15.4582637,3,Ochla-Bażantowa,Zielona Góra
@@ -201919,24 +201946,21 @@ lat,lon,housenumber,street,city
 52.247988,15.5354189,29A,Głogowska,Świebodzin
 52.308966,15.3015672,30,,
 52.3093275,15.3015296,32,,
-52.3731361,15.3031288,51A,,
-52.3742947,15.3036823,50,,
-52.3743273,15.3043163,50A,,
-52.3506294,15.3149646,38a,,
-52.3523725,15.3115417,46D,,
-52.3522422,15.3116859,46C,,
-52.3521835,15.3119126,46B,,
-52.3521106,15.3121499,46A,,
-52.3524289,15.312135,46G,,
-52.3525097,15.3119038,46F,,
-52.3525804,15.3116977,46E,,
-52.3527727,15.3118778,46L,,
-52.3527007,15.3120822,46K,,
-52.3526211,15.3123123,46J,,
-52.3525135,15.3125302,46H,,
-52.3527236,15.3132633,48B,,
-52.3525242,15.3143882,52A,,
-52.35477,15.3127851,49D,,
+52.3506294,15.3149646,36,Polna,Łagówek
+52.3523725,15.3115417,1,Polna,Łagówek
+52.3522422,15.3116859,3,Polna,Łagówek
+52.3521835,15.3119126,5,Polna,Łagówek
+52.3521106,15.3121499,7,Polna,Łagówek
+52.3524289,15.312135,20,Trześniowska,Łagówek
+52.3525097,15.3119038,18,Trześniowska,Łagówek
+52.3525804,15.3116977,16,Trześniowska,Łagówek
+52.3527727,15.3118778,30,Trześniowska,Łagówek
+52.3527007,15.3120822,28,Trześniowska,Łagówek
+52.3526211,15.3123123,26,Trześniowska,Łagówek
+52.3527236,15.3132633,9B,Polna,Łagówek
+52.3526592,15.3138291,11A,Polna,Łagówek
+52.3525242,15.3143882,13B,Polna,Łagówek
+52.35477,15.3127851,80B,Trześniowska,Łagówek
 52.323492,15.2915625,10,Wczasowa,Łagów
 52.3488166,15.2810265,14,Sulęcińska,Łagów
 52.3433741,15.3021296,5,Henryka Sienkiewicza,Łagów
@@ -202315,10 +202339,11 @@ lat,lon,housenumber,street,city
 52.4543081,14.8907689,6,Towarowa,Ośno Lubuskie
 52.2908168,15.523788,16B,,
 52.8804542,15.5344629,4,Adama Mickiewicza,Strzelce Krajeńskie
-52.3513104,15.3069144,1D,,
-52.3514466,15.3065004,1F,,
-52.3487367,15.3078059,1M,,
+52.3513104,15.3069144,4,Plażowa,Łagówek
+52.3514466,15.3065004,6,Plażowa,Łagówek
+52.3487367,15.3078059,5,Trześniowska,Łagówek
 51.8853387,15.3662335,13A,Leśna,Świdnica
+52.3496867,15.3129429,13,Kasztanowa,Łagówek
 51.9073629,15.5125648,57a,Jędrzychowska,Zielona Góra
 51.9011441,15.5144918,10,Jana Heweliusza,Zielona Góra
 51.9007569,15.5142704,14,Jana Heweliusza,Zielona Góra
@@ -202420,7 +202445,7 @@ lat,lon,housenumber,street,city
 52.3489095,14.5422483,5,Beckmannstraße,Frankfurt (Oder)
 52.3489101,14.5425657,4,Beckmannstraße,Frankfurt (Oder)
 52.348731,14.542731,3,Beckmannstraße,Frankfurt (Oder)
-52.3485298,14.5427955,2,Beckmannstraße,Frankfurt (Oder)
+52.3485212,14.5427759,2,Beckmannstraße,Frankfurt (Oder)
 52.3480179,14.5430628,10,Sophienstraße,Frankfurt (Oder)
 52.3484632,14.5467214,22,Halbe Stadt,Frankfurt (Oder)
 52.3482377,14.5469394,21,Halbe Stadt,Frankfurt (Oder)
@@ -202913,6 +202938,7 @@ lat,lon,housenumber,street,city
 52.8321147,15.819483,18,Wita Stwosza,Drezdenko
 52.8321184,15.8193388,18a,Wita Stwosza,Drezdenko
 52.8321115,15.8190583,19,Wita Stwosza,Drezdenko
+52.8298525,15.8236936,10,Południowa,Drezdenko
 52.8163579,15.8415618,137e,,
 52.8149232,15.8508103,5a,,
 51.5537718,14.7022133,25,Drosselweg,Bad Muskau
@@ -203841,6 +203867,9 @@ lat,lon,housenumber,street,city
 52.7640899,15.2067499,3,Cyprysowa,Chwalęcice
 51.8158909,15.7107701,2D,Grobla,Nowa Sól
 52.3654879,15.8736529,19,Plac Zjednoczenia Narodowego,Trzciel
+52.3434152,15.311533,3,Kolejowa,Łagówek
+52.34371,15.3124774,7,Kolejowa,Łagówek
+52.344237,15.3135753,9A,Kolejowa,Łagówek
 51.7603841,15.5369147,14B,,
 51.9505674,15.5186195,14a,Sulechowska,Zielona Góra
 52.7449314,15.158449,1,Złotego Smoka,Gorzów Wielkopolski
@@ -203979,6 +204008,9 @@ lat,lon,housenumber,street,city
 52.7641494,15.2835358,25D,Brzozowa,Wawrów
 52.2259343,15.4891616,26,,
 52.2349861,15.5039338,32,Podmiejska,Świebodzin
+52.355374,15.3125687,7,Słowikowy Jar,Łagówek
+52.3553586,15.3129367,5,Słowikowy Jar,Łagówek
+52.3551227,15.3131134,3,Słowikowy Jar,Łagówek
 52.764504,15.2829713,28B,Brzozowa,Wawrów
 52.7645187,15.2831014,28A,Brzozowa,Wawrów
 52.7645474,15.2833744,26B,Brzozowa,Wawrów
@@ -204002,7 +204034,6 @@ lat,lon,housenumber,street,city
 52.085735,15.6359293,9,Miętowa,Sulechów
 52.0857973,15.6362672,11,Miętowa,Sulechów
 52.0858834,15.6367323,13,Miętowa,Sulechów
-52.7366502,15.266091,10a,Ptasia,Gorzów Wielkopolski
 52.7365874,15.2675496,8,Ptasia,Gorzów Wielkopolski
 52.1874747,14.7956056,17B,Białkowska,
 52.0013399,15.537467,41A,Krępa-Odrzańska,Zielona Góra
@@ -205700,7 +205731,8 @@ lat,lon,housenumber,street,city
 52.2505417,15.5107074,99,Zachodnia,Świebodzin
 52.2554642,15.5247215,24/2,Zachodnia,Świebodzin
 52.7582203,15.2705541,41B,Franciszka Walczaka,Gorzów Wielkopolski
-51.7507094,15.0067962,1,Podmokła,Jasień
+51.7507095,15.0067962,1,Podmokła,Jasień
+51.826862,14.923361,17,,
 52.2586854,15.5377466,39,Osiedle Wichrowe Wzgórze,Świebodzin
 52.2585716,15.5376493,38,Osiedle Wichrowe Wzgórze,Świebodzin
 52.2585333,15.5375004,37,Osiedle Wichrowe Wzgórze,Świebodzin
@@ -205988,7 +206020,16 @@ lat,lon,housenumber,street,city
 52.5221775,15.2382697,4,Poziomkowa,Lubniewice
 52.2365367,15.5282393,134,,Świebodzin
 52.2363759,15.5372973,8,Świerkowa,Świebodzin
-52.3486056,15.3060236,1W,,
+52.3502445,15.3092121,8,Trześniowska,Łagówek
+52.3486056,15.3060236,1C,Trześniowska,Łagówek
+52.3531946,15.3124074,46,Trześniowska,Łagówek
+52.3531146,15.312652,44,Trześniowska,Łagówek
+52.3529675,15.312818,42,Trześniowska,Łagówek
+52.352841,15.3129914,40,Trześniowska,Łagówek
+52.3527374,15.3127504,38,Trześniowska,Łagówek
+52.3528705,15.3125247,36,Trześniowska,Łagówek
+52.3529492,15.3122954,34,Trześniowska,Łagówek
+52.3530176,15.3121039,32,Trześniowska,Łagówek
 51.8348859,15.7093427,91,Zielonogórska,Nowa Sól
 51.7790242,15.724088,72,Głogowska,Nowa Sól
 51.7905194,15.7200631,59A,Wrocławska,Nowa Sól
@@ -206640,6 +206681,16 @@ lat,lon,housenumber,street,city
 51.9289484,15.4001351,9,Diamentowa,Słone
 51.905896,15.3712911,13,Osiedle Słoneczne Wzgórze,Buchałów
 51.9053175,15.3713985,17,Osiedle Słoneczne Wzgórze,Buchałów
+52.3472618,15.3284198,37B,Kolejowa,Łagówek
+52.3445683,15.3195817,14,Kolejowa,Łagówek
+52.3535092,15.3125639,48,Trześniowska,Łagówek
+52.3534413,15.3127618,50,Trześniowska,Łagówek
+52.353362,15.3129932,52,Trześniowska,Łagówek
+52.3533227,15.3132922,54,Trześniowska,Łagówek
+52.3534634,15.3134263,56,Trześniowska,Łagówek
+52.3535748,15.3131954,58,Trześniowska,Łagówek
+52.353657,15.3129619,60,Trześniowska,Łagówek
+52.3537243,15.312765,62,Trześniowska,Łagówek
 52.3012075,15.3014786,1a,,
 52.3075638,15.4426916,1D,Ogrodowa,Lubrza
 52.3072547,15.4435055,1B,Ogrodowa,Lubrza
@@ -206694,6 +206745,7 @@ lat,lon,housenumber,street,city
 51.6503398,15.1313929,1,Wincentego Pola,Żary
 51.6551662,15.1227112,1,Łąkowa,Grabik
 51.664005,15.1177367,2R,,
+51.6623249,15.1130065,91C,,
 51.6550425,15.0854555,8,Makowa,Grabik
 51.6596049,15.1367207,8,Transportowa,Żary
 51.6482574,15.1425239,7,Orzechowa,Żary
@@ -206843,6 +206895,7 @@ lat,lon,housenumber,street,city
 52.0064479,15.139787,2,Widokowa,Dąbie
 51.8425148,15.1920377,18,,
 51.6374855,14.9952607,11,Słoneczna,Lipinki Łużyckie
+51.6856818,15.0720343,33C,,
 51.8021796,15.2536482,5,Turkusowa,Nowogród Bobrzański
 51.809819,15.2501777,23,Promykowa,Nowogród Bobrzański
 51.8091461,15.2522754,1,Unii Europejskiej,Nowogród Bobrzański
@@ -206877,7 +206930,7 @@ lat,lon,housenumber,street,city
 51.7862786,15.1217789,19,,
 51.771258,15.0969511,86,Guzów,
 51.7448479,15.0163433,6,Żurawia,Jasień
-51.7452458,15.0161615,4,Żurawia,Jasień
+51.7452476,15.0161616,4,Żurawia,Jasień
 51.7453474,15.0162412,2,Żurawia,Jasień
 51.769716,14.9961046,50C,Budziechów,
 51.7711684,14.9923381,40B,,
@@ -206898,6 +206951,7 @@ lat,lon,housenumber,street,city
 51.7405009,15.0771097,38,,Jasień
 51.7186183,15.0180673,35,,
 51.7185463,15.0184848,36,,
+51.7204113,15.0142486,31B,,
 51.7613234,15.0350629,61a,Mirkowice,
 51.7437422,15.0146189,2,Krucza,Jasień
 51.7452267,15.0296978,99,Żarska,Jasień
@@ -206919,6 +206973,7 @@ lat,lon,housenumber,street,city
 51.6227102,15.3093194,56,Śląska,Żagań
 51.62286,15.309754,54,Śląska,Żagań
 51.5888457,14.7531078,35,Kościelna,
+51.5610028,14.8030471,35b,,
 51.6228581,15.3741539,107D,,
 51.5047853,15.2085875,13,Jaśminowa,Iłowa
 51.515444,15.1959392,7,Żaków,Iłowa
@@ -207381,7 +207436,7 @@ lat,lon,housenumber,street,city
 52.3560131,14.547011,6,Herbert-Jensch-Straße,Frankfurt (Oder)
 52.3555419,14.5502166,2,Hafenstraße,Frankfurt (Oder)
 52.3555626,14.5502386,2,Hafenstraße,Frankfurt (Oder)
-52.3539099,14.5508837,5A,Klingestraße,Frankfurt (Oder)
+52.3539099,14.5508837,5a,Klingestraße,Frankfurt (Oder)
 52.3518824,14.5512758,18,Ziegelstraße,Frankfurt (Oder)
 52.3516401,14.5514691,10,Mühlengasse,Frankfurt (Oder)
 52.3508978,14.5518802,1,Kietzer Gasse,Frankfurt (Oder)
@@ -207532,7 +207587,7 @@ lat,lon,housenumber,street,city
 52.353562,14.546606,186,Bergstraße,Frankfurt (Oder)
 52.3540355,14.547382,189,Bergstraße,Frankfurt (Oder)
 52.3539513,14.5476073,24,Berliner Straße,Frankfurt (Oder)
-52.3544751,14.547449,23C,Berliner Straße,Frankfurt (Oder)
+52.3544751,14.547449,23c,Berliner Straße,Frankfurt (Oder)
 52.3543141,14.5474912,24B,Berliner Straße,Frankfurt (Oder)
 52.3561404,14.5445502,62,Goepelstraße,Frankfurt (Oder)
 52.3569453,14.5424611,43,Goepelstraße,Frankfurt (Oder)
@@ -208690,7 +208745,7 @@ lat,lon,housenumber,street,city
 52.8178504,15.8441536,140h,,
 52.8322262,15.8148899,2,Strumykowa,Osów
 52.8283834,15.8199314,4,Makowa,Drezdenko
-52.8290345,15.8215493,1,Diamentowa,Drezdenko
+52.8290491,15.8215581,1,Diamentowa,Drezdenko
 52.8301572,15.8377462,2,Towarowa,Drezdenko
 52.8295235,15.8354642,1,Miedziana,Drezdenko
 52.8265265,15.8380336,156,,
@@ -208901,7 +208956,7 @@ lat,lon,housenumber,street,city
 52.3528571,14.5487729,13,Klingestraße,Frankfurt (Oder)
 52.3529243,14.5489295,13,Klingestraße,Frankfurt (Oder)
 52.3468882,14.5491374,43,Rosa-Luxemburg-Straße,Frankfurt (Oder)
-52.3469065,14.5491357,43A,Rosa-Luxemburg-Straße,Frankfurt (Oder)
+52.3469065,14.5491357,43a,Rosa-Luxemburg-Straße,Frankfurt (Oder)
 52.3469157,14.5497804,44,Wollenweberstraße,Frankfurt (Oder)
 52.3461792,14.5498937,21,Wollenweberstraße,Frankfurt (Oder)
 52.3462707,14.5497051,3,Rosengasse,Frankfurt (Oder)
@@ -208923,7 +208978,7 @@ lat,lon,housenumber,street,city
 52.344588,14.5569167,2A,Faberstraße,Frankfurt (Oder)
 52.3446626,14.5570321,2,Faberstraße,Frankfurt (Oder)
 52.3447539,14.5570256,2,Carl-Philipp-Emanuel-Bach-Straße,Frankfurt (Oder)
-51.946517,15.4759806,19,Zacisze,Zielona Góra
+51.9465336,15.4759933,19,Zacisze,Zielona Góra
 52.5900427,14.5913204,8,Gorgaster Weg,Bleyen-Genschmar
 52.5901213,14.5919205,7,Gorgaster Weg,Bleyen-Genschmar
 52.5903254,14.5930247,2,Gorgaster Weg,Bleyen-Genschmar
@@ -209478,6 +209533,7 @@ lat,lon,housenumber,street,city
 51.9561111,15.5079234,37,Zdrojowa,Zielona Góra
 51.9556067,15.5077371,35,Zdrojowa,Zielona Góra
 51.9561262,15.5068134,31,Zdrojowa,Zielona Góra
+51.9556355,15.5066688,33,Źródlana,Zielona Góra
 52.3130872,14.5510126,11,Am Spring,Frankfurt (Oder)
 52.3124605,14.5520992,17B,Hinter den Höfen,Frankfurt (Oder)
 51.7087726,16.1581126,28,Leszczyńska,Krzekotów
@@ -209488,7 +209544,7 @@ lat,lon,housenumber,street,city
 51.8724778,16.0776708,5,Nad Doliną,Sława
 51.8721544,16.0773182,10,Nad Doliną,Sława
 51.7727625,14.9986079,61G,Budziechów,
-51.751602,15.0057166,5,Wrzosowa,Jasień
+51.7516018,15.0057165,5,Wrzosowa,Jasień
 51.7572213,15.0065921,3,Tarnopolska,Jasień
 51.7716291,14.9331294,10A,,
 51.7593743,15.0093549,10,Brzozowa,Jasień
@@ -209549,7 +209605,7 @@ lat,lon,housenumber,street,city
 51.7467672,15.018072,10,Porzeczkowa,Jasień
 51.7467624,15.0176103,8,Porzeczkowa,Jasień
 51.7463836,15.0184623,5,Wojciecha Korfantego,Jasień
-51.7457625,15.0180662,3,Ignacego Paderewskiego,
+51.7457624,15.0180662,3,Ignacego Paderewskiego,
 51.7777009,14.984578,3,Wisławy Szymborskiej,
 51.777233,14.9826956,12,Wisławy Szymborskiej,Lubsko
 51.7722255,14.9920719,7,Ogrodowa,Budziechów
@@ -209563,13 +209619,14 @@ lat,lon,housenumber,street,city
 51.7420892,15.0743425,47B,Bieszków,
 51.7591533,15.1981507,17A,Dąbrowiec,
 51.7689608,15.0781215,57B,,
-51.7712055,15.0961984,82,Guzów,
+51.771213,15.0962201,82,Guzów,
 51.7866346,15.1244621,43C,,
 51.7342989,15.0713936,18A,Bieszków,Jasień
 51.7454122,15.0275443,91A,Żarska,Jasień
 51.8058904,15.0782784,61B,,
 51.7563819,15.2021176,12,Dąbrowiec,
 51.7542201,15.0790793,33,Roztoki,
+51.6858136,15.0744534,35B,,
 52.3163899,14.5521156,8,Am Zwickel,Frankfurt (Oder)
 52.3208173,14.5536019,57,Buschmühlenweg,Frankfurt (Oder)
 52.3205932,14.5534482,57A,Buschmühlenweg,Frankfurt (Oder)
@@ -209710,7 +209767,7 @@ lat,lon,housenumber,street,city
 52.851104,15.2659667,6,Dębowa,Łośno
 52.8510842,15.2653658,8,Dębowa,Łośno
 52.845638,15.2712974,14,Lipowa,Łośno
-51.6219891,15.1520989,34,Leśna,Żary
+51.6220162,15.1522538,34,Leśna,Żary
 52.5714238,15.6932414,16,Piaskowa,przytoczna
 51.8679223,15.727249,14,Wiśniowa,Bobrowniki
 51.8668459,15.7287048,8,Wiśniowa,Bobrowniki
@@ -209842,11 +209899,18 @@ lat,lon,housenumber,street,city
 52.3543721,14.5650117,1,Józefa Piłsudskiego,Słubice
 52.7367945,15.2278782,10/11,Henryka Sienkiewicza,Gorzów Wielkopolski
 52.8796359,15.5443281,5F,Grodziska,Strzelce Krajeńskie
-51.8027315,16.3203851,10B,Stanisława Moniuszki,Wschowa
-51.8024584,16.3205538,10A,Stanisława Moniuszki,Wschowa
+51.8026793,16.3209679,10B,Stanisława Moniuszki,Wschowa
+51.8024668,16.3210162,10A,Stanisława Moniuszki,Wschowa
 51.5333668,14.7417611,7B,Leśna,Łęknica
-52.3524751,15.3104882,45,,
-52.3518035,15.3109753,44D,,
+52.3524751,15.3104882,17,Trześniowska,Łagówek
+52.3445539,15.3139504,9B,Kolejowa,Łagówek
+52.3534454,15.3150854,13E,Polna,Łagówek
+52.3524237,15.3141401,13A,Polna,Łagówek
+52.3518035,15.3109753,14,Trześniowska,Łagówek
+52.3467036,15.3216531,37,Lawendowa,Łagówek
+52.347867,15.3218652,8A,Kopalniana,Łagówek
+52.3499015,15.3132254,6,Lawendowa,Łagówek
+52.3501815,15.3121389,2,Lawendowa,Łagówek
 52.2661458,15.5032563,7GA,,
 52.232132,15.54347,4,Szmaragdowa,Świebodzin
 52.2361243,15.5110456,53,Skrajna,Świebodzin
@@ -210210,6 +210274,8 @@ lat,lon,housenumber,street,city
 52.219446,15.3949543,17E,Niesulice,Skąpe
 52.2191722,15.3943124,17E,Niesulice,Skąpe
 52.3882064,14.9505758,3A,,
+52.3466542,15.3172583,60A,Kasztanowa,Łagówek
+52.3464661,15.3171908,60B,Kasztanowa,Łagówek
 51.5045755,15.1901731,8H,Ogrodowa,Iłowa
 51.5040411,15.1899186,7G,Ogrodowa,Iłowa
 51.504118,15.1913372,8D,Ogrodowa,Iłowa
@@ -210479,6 +210545,16 @@ lat,lon,housenumber,street,city
 51.9128426,15.5692632,5,Racula-Janusza Korczaka,Zielona Góra
 51.9124124,15.5682298,69,Racula-Głogowska,Zielona Góra
 51.5256006,14.7277971,8,Brückenstraße,Krauschwitz
+52.3539081,15.3138426,72,Trześniowska,Łagówek
+52.3541147,15.3136993,74,Trześniowska,Łagówek
+52.3541292,15.3134028,76,Trześniowska,Łagówek
+52.3543175,15.3133184,78,Trześniowska,Łagówek
+52.35386,15.3137971,70,Trześniowska,Łagówek
+52.3538593,15.3133548,66,Trześniowska,Łagówek
+52.3539851,15.3130079,64,Trześniowska,Łagówek
+52.3538315,15.3134346,68,Trześniowska,Łagówek
+52.3555476,15.3120443,11,Słowikowy Jar,Łagówek
+52.3554618,15.3123014,9,Słowikowy Jar,Łagówek
 51.9040882,15.5866103,119,Racula-Głogowska,Zielona Góra
 51.8100077,15.2488871,8,Promykowa,Nowogród Bobrzański
 51.8099514,15.2495586,14,Promykowa,Nowogród Bobrzański
@@ -211550,7 +211626,7 @@ lat,lon,housenumber,street,city
 51.5512297,15.54274,11,Mikołaja Reja,Szprotawa
 51.5496551,15.5507655,3A,Czesława Miłosza,Szprotawa
 52.0174013,14.9471286,68B,Wężyska,
-51.747116,15.0150686,10,Henryka Sienkiewicza,Jasień
+51.7471149,15.0150704,10,Henryka Sienkiewicza,Jasień
 51.7454058,15.0178916,4,Ignacego Paderewskiego,Jasień
 51.7454837,15.0175053,2,Ignacego Paderewskiego,Jasień
 51.7470039,15.012544,18,Leśna,Jasień
@@ -211590,11 +211666,11 @@ lat,lon,housenumber,street,city
 52.6268736,14.5892881,24,Familijna,Kostrzyn nad Odrą
 52.9699718,15.7541549,32,Gdańska,Dobiegniew
 51.7536956,15.0113707,20,XX-lecia,Jasień
-51.7534434,15.0114233,20a,XX-lecia,Jasień
+51.7534433,15.0114234,20a,XX-lecia,Jasień
 51.7454547,15.0185695,10,Ignacego Paderewskiego,Jasień
 51.7461166,15.0175114,2,Wojciecha Korfantego,
 51.7433034,15.0136321,50,Henryka Sienkiewicza,Jasień
-51.7485375,15.0096956,5,Słoneczna,Jasień
+51.7485376,15.0096956,5,Słoneczna,Jasień
 51.7759322,15.6119591,27,,
 51.926758,15.614557,5A,Nowy Kisielin-Rozwojowa,Zielona Góra
 51.8729552,16.0766818,4,Nad Doliną,Sława
@@ -211610,7 +211686,7 @@ lat,lon,housenumber,street,city
 51.6123049,15.3371232,65,Józefa Piłsudskiego,Żagań
 52.0590891,15.0874869,1B,Mieszka I,Krosno Odrzańskie
 51.7497021,15.0052147,10C,Łąkowa,Jasień
-51.7523893,15.0059377,3,Wrzosowa,Jasień
+51.7523895,15.0059363,3,Wrzosowa,Jasień
 51.62891,15.3333422,36,Porzeczkowa,Żagań
 51.6278887,15.3333046,20,Porzeczkowa,
 51.6289894,15.332795,42,Porzeczkowa,Żagań
@@ -211627,7 +211703,7 @@ lat,lon,housenumber,street,city
 51.7489216,15.0224131,8,Kazimierza Wielkiego,Jasień
 51.746441,15.0160621,11B,Henryka Sienkiewicza,Jasień
 51.7452135,15.0269869,48,Żarska,Jasień
-51.7502578,15.0226925,29,Stefana Okrzei,
+51.7502581,15.0226939,29,Stefana Okrzei,
 51.750401,15.0219009,25,Stefana Okrzei,Jasień
 52.3545146,14.5491001,6,Hafenstraße,Frankfurt (Oder)
 51.5427691,14.7187695,1b,Am Parkrand,Bad Muskau
@@ -211666,7 +211742,7 @@ lat,lon,housenumber,street,city
 51.7454122,15.0275443,91B,Żarska,Jasień
 51.7457647,15.0188765,9,Ignacego Paderewskiego,Jasień
 51.7587125,15.0078064,7,Rolnicza,
-51.7484283,15.0091142,7,Słoneczna,Jasień
+51.7484282,15.0091142,7,Słoneczna,Jasień
 52.6259194,14.5798449,1,Jesionowa,Kostrzyn nad Odrą
 52.6260479,14.5800984,3,Jesionowa,Kostrzyn nad Odrą
 52.6262863,14.5802915,5,Jesionowa,Kostrzyn nad Odrą
@@ -211761,6 +211837,7 @@ lat,lon,housenumber,street,city
 52.211413,15.402536,7,Tęczowa,Niesulice
 52.147379,15.4016436,2A,,
 52.8846607,15.8643378,2b,,
+51.7268361,15.0191734,65C,,
 52.8128663,15.8440542,135c,,
 51.6915258,15.0008682,12A,,
 51.7144869,14.9576623,29G,,
@@ -211966,3 +212043,25 @@ lat,lon,housenumber,street,city
 51.952207,15.495926,2B,Energetyków,Zielona Góra
 52.7029781,15.2620643,23,Poznańska,Gorzów
 52.7142467,15.2665283,77,Kobylogórska,Gorzów
+51.79991,15.6820563,8,Osiedle Armii Krajowej,Nowa Sól
+51.7267689,15.0188156,65B,,
+51.957989,14.704527,27,Cottbuser Platz,Guben
+51.8043963,16.318037,5,Jana Kilińskiego,Wschowa
+51.6395459,15.1607399,20,Ptasia,Żary
+51.634157,14.818258,1A,Zamkowa,Trzebiel
+52.7620068,15.2367806,1,Jana Dekerta,Gorzów Wielkopolski
+52.6156239,14.615082,1,Ustronie,Kostrzyn nad Odrą
+52.4279473,15.7923437,29,,
+52.8285385,15.8194922,2,Makowa,Drezdenko
+52.3552929,14.5444889,18,Pflaumenweg,Frankfurt (Oder)
+52.3551306,14.5448663,19,Pflaumenweg,Frankfurt (Oder)
+52.3549442,14.5452751,20,Pflaumenweg,Frankfurt (Oder)
+52.3543937,14.54692,23d,Berliner Straße,Frankfurt (Oder)
+51.7712724,15.0957497,81,Guzów,
+51.6620814,15.1119149,91B,,
+51.6707298,15.0997197,91A,,
+51.6858579,15.0726688,33A,,
+51.6863506,15.0747158,35E,,
+52.6104633,14.6202457,8C,Kościelna,Kostrzyn nad Odrą
+51.8102308,15.0447079,46D,,
+51.8094473,15.0439868,46A,,
