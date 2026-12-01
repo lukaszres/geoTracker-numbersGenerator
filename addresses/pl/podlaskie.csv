@@ -84,7 +84,6 @@ lat,lon,housenumber,street,city
 53.1154375,23.1348981,18,Pogodna,Białystok
 53.1167037,23.1449812,43,Wiejska,Białystok
 53.1157717,23.1287378,11,Składowa,Białystok
-52.3324059,23.0442142,132,Brzeska,Mielnik
 53.1165132,23.1406251,35,Pogodna,Białystok
 53.1396654,22.9854312,31A,Dominikańska,Choroszcz
 53.1135464,23.1397496,5,Zachodnia,Białystok
@@ -3537,7 +3536,6 @@ lat,lon,housenumber,street,city
 53.1223771,23.2101859,114,Baranowicka,Białystok
 53.1229473,23.21312,115,Baranowicka,Białystok
 53.1224531,23.2121186,116/1,Baranowicka,Białystok
-53.1223674,23.2123336,118,Baranowicka,Białystok
 53.12251,23.2126953,118/1,Baranowicka,Białystok
 53.1225341,23.2131315,118A,Baranowicka,Białystok
 53.1225651,23.2134442,120,Baranowicka,Białystok
@@ -3565,7 +3563,8 @@ lat,lon,housenumber,street,city
 53.1116429,23.1214989,8,Transportowa,Białystok
 52.6409303,22.7608155,73B,,
 53.130824,23.1593759,10,Legionowa,Białystok
-52.4629092,23.0796833,5,Szkolna,Nurzec-Stacja
+52.462883,23.0797944,5,Szkolna,Nurzec-Stacja
+52.3981292,22.8718042,247A,11 Listopada,Siemiatycze
 53.0999257,23.2280026,45,Zabłudowska,Białystok
 52.3905559,22.5776997,1,,
 52.4090501,22.6170504,1,,
@@ -6717,8 +6716,8 @@ lat,lon,housenumber,street,city
 52.43227,22.87734,9d,Kasztanowa,Siemiatycze
 52.4261682,22.8734717,1,Polna,Siemiatycze
 52.41663,22.84701,104,Stefana Żeromskiego,Siemiatycze
-52.4217,22.83647,131,Drohiczyńska,Siemiatycze
-52.42088,22.83277,145,Drohiczyńska,Siemiatycze
+52.4214154,22.8352308,131,Drohiczyńska,Siemiatycze
+52.4206608,22.8319385,145,Drohiczyńska,Siemiatycze
 52.42109,22.87692,18,Marii Konopnickiej,Siemiatycze
 52.42797,22.86049,18,Księdza Piotra Ściegiennego,Siemiatycze
 52.43205,22.87853,24,Leśna,Siemiatycze
@@ -41423,7 +41422,6 @@ lat,lon,housenumber,street,city
 53.96405,23.05843,12,,
 53.97703,22.94124,12,,
 53.99258,22.92979,12,,
-54.00763,23.11356,12,,
 53.96808,23.04452,121,,
 53.9505,22.99454,12A,,
 53.96219,22.97258,12A,,
@@ -41465,7 +41463,6 @@ lat,lon,housenumber,street,city
 53.96297,22.90708,10,,
 53.97613,22.94391,10,,
 53.99409,22.89076,10,,
-54.00684,23.11016,10,,
 53.96824,23.05244,10A,,
 53.91792,22.96605,11,,
 53.9302232,22.9454601,11,,
@@ -41476,7 +41473,6 @@ lat,lon,housenumber,street,city
 53.97288,23.15133,11,,
 53.97589,22.94227,11,,
 53.99209,22.93049,11,,
-54.00746,23.11226,11,,
 53.9624,23.03204,112,,
 53.96874,22.97385,11A,,
 53.9728232,23.1518909,11B,,
@@ -41667,7 +41663,6 @@ lat,lon,housenumber,street,city
 53.97499,23.08888,3,,
 53.98708,22.93105,3,,
 53.995,22.89648,3,,
-54.00511,23.09647,3,,
 53.90526,22.97091,30,,
 53.96604,23.08053,30,,
 53.97173,22.94108,30,,
@@ -41725,7 +41720,6 @@ lat,lon,housenumber,street,city
 53.98839,22.93179,4,,
 53.99489,22.89598,4,,
 53.99634,22.9176,4,,
-54.00493,23.10303,4,,
 53.90223,22.97043,40,,
 53.93602,22.97538,40,,
 53.99347,22.91086,40,,
@@ -41822,7 +41816,6 @@ lat,lon,housenumber,street,city
 53.97685,23.05358,6,,
 53.9889,22.92962,6,,
 53.99324,22.89474,6,,
-54.00728,23.10415,6,,
 53.92403,22.97918,60,,
 53.93343,22.98617,60,,
 53.97932,22.93521,60,,
@@ -41842,7 +41835,6 @@ lat,lon,housenumber,street,city
 53.93411,22.98496,68,,
 53.93367,22.98389,69,,
 53.96078,22.95424,6A,,
-54.00844,23.10293,6A,,
 53.9670117,23.145597,6B,,
 53.92686,22.94672,7,,
 53.92839,22.97957,7,,
@@ -41862,7 +41854,6 @@ lat,lon,housenumber,street,city
 53.9517,22.92256,8,,
 53.96172,23.03465,8,,
 53.96441,22.90645,8,,
-54.00669,23.10871,8,,
 53.92657,22.94614,8A,,
 53.96175,23.03295,8A,,
 53.92736,22.94582,8B,,
@@ -41879,7 +41870,6 @@ lat,lon,housenumber,street,city
 53.97581,22.94412,9,,
 53.99148,22.93166,9,,
 53.99429,22.89184,9,,
-54.00659,23.10935,9,,
 53.97219,23.15093,9A,,
 53.99941,23.0802,9A,,
 53.95691,23.10322,9B,,
@@ -45588,7 +45578,7 @@ lat,lon,housenumber,street,city
 53.1490172,23.0901496,1,Józefa Mackiewicza,Białystok
 53.1453082,23.1203057,4,Blokowa,Białystok
 53.1456631,23.1200217,4,Blokowa,Białystok
-53.1455688,23.1201125,4,Blokowa,Białystok
+53.1455968,23.1200864,4,Blokowa,Białystok
 53.1448385,23.1181599,9,Dziecinna,Białystok
 53.1456171,23.1244429,4c,Rzemieślnicza,Białystok
 53.1590465,23.1338129,42,Orzechowa,Białystok
@@ -60266,7 +60256,7 @@ lat,lon,housenumber,street,city
 52.53067,23.06999,23,,
 52.53312,23.08864,23,,
 52.5393,23.18683,23,,
-52.55054,23.03101,23,,
+52.5505322,23.0309419,23,,
 52.56594,23.15619,23,,
 52.57458,23.11621,23,,
 52.50597,23.25878,23A,,
@@ -60379,7 +60369,6 @@ lat,lon,housenumber,street,city
 52.5295,23.07014,31,,
 52.53457,23.09462,31,,
 52.54112,23.18295,31,,
-52.554088,23.0308699,31,,
 52.55755,23.05408,31,,
 52.56517,23.15659,31,,
 52.57369,23.11293,31,,
@@ -60402,7 +60391,7 @@ lat,lon,housenumber,street,city
 52.50685,23.22665,33,,
 52.51451,23.2383,33,,
 52.52917,23.07048,33,,
-52.5473429,23.025827,33,,
+52.5473749,23.0258687,33,,
 52.55826,23.05561,33,,
 52.56505,23.1569,33,,
 52.57378,23.11251,33,,
@@ -60647,7 +60636,6 @@ lat,lon,housenumber,street,city
 52.51308,23.24138,55,,
 52.53965,23.05149,55,,
 52.54773,23.05544,55,,
-52.55582,23.03127,55,,
 52.56291,23.15933,55,,
 52.5727,23.10641,55,,
 52.52028,23.13314,56,3 Maja,Milejczyce
@@ -62098,7 +62086,6 @@ lat,lon,housenumber,street,city
 53.41826,21.95327,15,,
 53.41867,22.06307,15,,
 53.42446,21.89073,15,,
-53.42573,21.98691,15,,
 53.4314,21.83547,15,,
 53.43936,22.02827,15,,
 53.39168,21.82374,217,,
@@ -62840,7 +62827,7 @@ lat,lon,housenumber,street,city
 53.41517,22.02629,18,,
 53.41995,22.06572,18,,
 53.42021,21.9524,18,,
-53.42309,21.99654,18,,
+53.4231068,21.9966205,18,,
 53.4246,21.88902,18,,
 53.44106,22.02827,18,,
 53.45468,22.06835,18,,
@@ -70799,8 +70786,6 @@ lat,lon,housenumber,street,city
 52.7481281,23.1890849,80,Studziwodzka,Bielsk Podlaski
 52.7726392,23.2064645,80B,Dubicze,Bielsk Podlaski
 52.7724463,23.2067454,80C,Dubicze,Bielsk Podlaski
-52.7856137,23.1919139,80E,Białostocka,Bielsk Podlaski
-52.7859197,23.1895011,80a,Białostocka,Bielsk Podlaski
 52.7684619,23.1706138,81,11 Listopada,Bielsk Podlaski
 52.7615737,23.1719877,81,Brańska,Bielsk Podlaski
 52.7523198,23.1790176,81,Dubiażyńska,Bielsk Podlaski
@@ -76529,7 +76514,7 @@ lat,lon,housenumber,street,city
 52.45785,23.09466,5,Nowa,Nurzec-Stacja
 52.4658,23.08729,5,Pogodna,Nurzec-Stacja
 52.46095,23.09661,5,Polna,Nurzec-Stacja
-52.46275,23.08025,5,Szkolna,Nurzec-Stacja
+52.4629026,23.0797524,5,Szkolna,Nurzec-Stacja
 52.46024,23.09452,5,Tartaczna,Nurzec-Stacja
 52.463,23.08495,5,Wodociągowa,Nurzec-Stacja
 52.45924,23.0964,5,Zakątna,Nurzec-Stacja
@@ -90183,7 +90168,7 @@ lat,lon,housenumber,street,city
 53.1354141,23.1665522,6,Warszawska,Białystok
 53.1360046,23.1664248,1A,Warszawska,Białystok
 53.1355213,23.1664885,6,Warszawska,Białystok
-53.1333121,23.1702342,21,Warszawska,Białystok
+53.1333641,23.1702057,21,Warszawska,Białystok
 53.1476812,23.1093596,27,Swobodna,Białystok
 53.1476738,23.1081472,26,Swobodna,Białystok
 53.1479708,23.1088455,20,Swobodna,Białystok
@@ -95483,7 +95468,6 @@ lat,lon,housenumber,street,city
 53.06248,22.74365,30,,
 53.03351,22.69913,30a,,
 52.98447,22.71874,31,,
-53.00262,22.65023,31,,
 53.0607,22.77791,31,,
 53.06068,22.77762,32,,
 52.99651,22.70009,33,Tykocińska,Sokoły
@@ -99279,7 +99263,6 @@ lat,lon,housenumber,street,city
 53.1563674,22.0793495,13,Sybiraków,Łomża
 52.5194094,23.1328961,1,Parkowa,Milejczyce
 52.56617,22.9173986,1D,,
-52.5631948,22.9115888,62,,
 52.3790048,22.9969527,17,,
 52.3790563,22.9969945,17,,
 53.1478331,23.1847019,77A,Wasilkowska,Białystok
@@ -99929,6 +99912,8 @@ lat,lon,housenumber,street,city
 53.1183423,23.2090081,2A,Pozioma,Białystok
 53.1181596,23.2097978,2A,Pozioma,Białystok
 53.1175786,23.2097469,40,Sowlańska,Białystok
+53.1934308,22.0983628,14,Szkolna,Piątnica Poduchowna
+53.193187,22.0985482,10,Szkolna,Piątnica Poduchowna
 53.09578,23.11655,1/1,Marii Dąbrowskiej,Kleosin
 53.08003,23.09491,10,Bociania,Księżyno
 53.08057,23.16571,10,Wesoła,Olmonty
@@ -100204,6 +100189,7 @@ lat,lon,housenumber,street,city
 53.2068203,23.3422305,1,Plac Tadeusza Kościuszki,Supraśl
 53.2606189,23.7785807,3,Spółdzielcza,Krynki
 53.26603,23.75618,49,Sokólska,Krynki
+54.1103956,23.3488963,9,Wileńska,Sejny
 53.1355719,23.1672347,5,Warszawska,Białystok
 53.1260643,23.1712841,11A,Adama Mickiewicza,Białystok
 52.71933,22.72674,1,Łąkowa,Rudka
@@ -100710,6 +100696,7 @@ lat,lon,housenumber,street,city
 53.143351,23.2124535,3,Jana Brzechwy,Białystok
 53.1239394,23.1577409,24A,Marii Skłodowskiej-Curie,Białystok
 53.1223122,23.1594435,2/1,Michała Wołodyjowskiego,Białystok
+53.125696,23.1638674,25,Marii Skłodowskiej-Curie,Białystok
 52.9911381,22.8739083,1,Jana Matejki,Łapy
 53.55551,22.28815,11,Józefa Pioli,Szczuczyn
 53.56679,22.37058,13A,,
@@ -101052,12 +101039,11 @@ lat,lon,housenumber,street,city
 53.0741459,23.0814059,6,Bajkowa,Niewodnica Korycka
 53.0741197,23.081487,6a,Bajkowa,Niewodnica Korycka
 53.073967,23.0862026,4,Zajęcza,Księżyno
-53.133446,23.1700374,21,Warszawska,Białystok
-53.1335136,23.170016,21,Warszawska,Białystok
-53.1333414,23.1701796,21,Warszawska,Białystok
-53.1333486,23.1705497,21,Warszawska,Białystok
-53.1333856,23.1706517,21,Warszawska,Białystok
-53.1333124,23.170303,21,Warszawska,Białystok
+53.1334724,23.1700505,21,Warszawska,Białystok
+53.1334056,23.1701392,21,Warszawska,Białystok
+53.1333607,23.1706674,21,Warszawska,Białystok
+53.1333956,23.1706386,21,Warszawska,Białystok
+53.1333366,23.170347,21,Warszawska,Białystok
 53.1323115,23.1658572,9a,Jana Kilińskiego,Białystok
 53.1321114,23.1610475,5A,Rynek Kościuszki,Białystok
 53.13172,23.1610311,2,Henryka Sienkiewicza,Białystok
@@ -101373,7 +101359,7 @@ lat,lon,housenumber,street,city
 54.1101438,22.9282811,2,Mikołaja Reja,Suwałki
 53.1210942,23.168703,18,Podleśna,Białystok
 53.1593518,23.0874413,14B,Generała Franciszka Kleeberga,Białystok
-53.1105843,23.2014916,26,Księdza Stanisława Suchowolca,Białystok
+53.1102329,23.2021232,26,Księdza Stanisława Suchowolca,Białystok
 53.1250246,23.1750807,3,Marii Konopnickiej,Białystok
 53.1446482,23.1273593,1B,Antoniuk Fabryczny,Białystok
 53.1197532,23.0962652,13,Magnoliowa,Białystok
@@ -101593,7 +101579,7 @@ lat,lon,housenumber,street,city
 54.1009381,22.9339046,10,Marii Konopnickiej,Suwałki
 53.4126934,21.9305954,10A,11 Listopada,Kolno
 53.131564,23.1811575,20,Skorupska,Białystok
-53.1333275,23.1705728,21,Warszawska,Białystok
+53.1333517,23.1705419,21,Warszawska,Białystok
 54.0994096,22.9337727,5c,Marii Konopnickiej,Suwałki
 52.9909379,22.8806461,15,Główna,Łapy
 52.9928778,22.8797148,15,Nowy Rynek,Łapy
@@ -102710,7 +102696,6 @@ lat,lon,housenumber,street,city
 53.1200212,23.0889172,45,Szkolna,Białystok
 53.1201416,23.0893876,12A,Lawendowa,Białystok
 53.1199714,23.088924,45A,Szkolna,Białystok
-53.1290756,23.0829415,110,Księdza Jerzego Popiełuszki,Białystok
 53.1211202,23.0882884,35,Szkolna,Białystok
 53.1181135,23.0847815,60A,Meksykańska,Białystok
 53.1184232,23.0900407,55,Szkolna,Białystok
@@ -104501,7 +104486,7 @@ lat,lon,housenumber,street,city
 53.1341488,23.1491997,24,Lipowa,Białystok
 53.135631,23.1711055,15,Starobojarska,Białystok
 53.1357749,23.1565195,17,Nowy Świat,Białystok
-53.134486,23.1602269,25,Ludwika Zamenhofa,Białystok
+53.1345482,23.1603368,25,Ludwika Zamenhofa,Białystok
 53.1402248,23.138038,7,Antoniukowska,Białystok
 53.1508464,23.1594315,4,Kombatantów,Białystok
 52.9854684,23.347099,80A,,
@@ -105338,7 +105323,6 @@ lat,lon,housenumber,street,city
 53.1346229,23.1508088,4,Ludwika Waryńskiego,Białystok
 53.1338725,23.1535192,16,Lipowa,Białystok
 53.1366623,23.1624466,1,Jurowiecka,Białystok
-53.1240248,23.0985856,20,Wrocławska,Białystok
 53.1227196,23.1779104,2,Czesława Miłosza,Białystok
 54.1074258,22.9333321,15,Generała Józefa Dwernickiego,Suwałki
 53.1256493,23.1693433,15,Świętojańska,Białystok
@@ -106036,7 +106020,7 @@ lat,lon,housenumber,street,city
 53.1237878,23.1563575,17,Jerzego Waszyngtona,Białystok
 53.1241522,23.1583174,24A,Marii Skłodowskiej-Curie,Białystok
 53.1247944,23.1624839,26,Marii Skłodowskiej-Curie,Białystok
-53.1319624,23.1621532,5,Rynek Kościuszki,Białystok
+53.1319518,23.1620785,5,Rynek Kościuszki,Białystok
 53.2056391,23.3416241,4,Posterunkowa,Supraśl
 53.2057822,23.341579,4,Posterunkowa,Supraśl
 53.1977187,23.2052333,2,Tadeusza Kościuszki,Wasilków
@@ -106158,10 +106142,10 @@ lat,lon,housenumber,street,city
 52.427501,22.8637881,14,Plac Jana Pawła II,Siemiatycze
 52.4223571,22.8671094,45,11 Listopada,Siemiatycze
 52.4272465,22.8696172,36,Grodzieńska,Siemiatycze
-52.4006091,22.6580386,12,Warszawska,Drohiczyn
+52.4006078,22.658216,12,Warszawska,Drohiczyn
 52.583243,22.7395572,4A,Bielska,Grodzisk
 52.581658,22.7348469,11,1 Maja,Grodzisk
-52.3952857,22.6576358,12,Tadeusza Kościuszki,Drohiczyn
+52.3952787,22.6576104,12,Tadeusza Kościuszki,Drohiczyn
 52.42714,22.8624015,16,Plac Jana Pawła II,Siemiatycze
 52.4209686,22.8666359,1A,Szpitalna,Siemiatycze
 52.9756314,22.2458876,1,Fabryczna,Zambrów
@@ -106373,7 +106357,7 @@ lat,lon,housenumber,street,city
 53.1480559,23.1167659,45,Antoniuk Fabryczny,Białystok
 52.9893241,22.8723556,15,Jana Matejki,Łapy
 53.143305,23.1081718,54C,Swobodna,Białystok
-53.1256105,23.1675079,28,Świętojańska,Białystok
+53.125581,23.1675272,28,Świętojańska,Białystok
 53.1305672,23.1589406,14/16,Legionowa,Białystok
 53.1300955,23.1589428,3,Legionowa,Białystok
 53.786474,23.0436728,38A,,
@@ -106780,7 +106764,7 @@ lat,lon,housenumber,street,city
 53.0875241,23.1089632,14E,,
 53.1324164,23.1653993,12,Jana Kilińskiego,Białystok
 53.1230958,23.1238774,97,Mikołaja Kopernika,Białystok
-53.1346514,23.1601075,25,Ludwika Zamenhofa,Białystok
+53.1344678,23.160201,25,Ludwika Zamenhofa,Białystok
 53.1258031,23.1272288,58A,Mikołaja Kopernika,Białystok
 53.0937968,23.6808204,1,Spółdzielcza,Gródek
 53.952687,23.2055521,12,Wigierska,Macharce
@@ -108327,7 +108311,7 @@ lat,lon,housenumber,street,city
 53.1286288,23.1579141,8/1,Marii Skłodowskiej-Curie,Białystok
 53.1372079,23.1669666,4,Ogrodowa,Białystok
 53.1303594,23.1173659,44,Hetmańska,Białystok
-53.1332978,23.1704227,21,Warszawska,Białystok
+53.1333313,23.1704298,21,Warszawska,Białystok
 54.0799019,23.1049181,13,,
 53.1358242,23.1360727,12,Kolejowa,Białystok
 53.13597,23.1306835,10,Zwycięstwa,Białystok
@@ -111211,7 +111195,7 @@ lat,lon,housenumber,street,city
 53.1334338,23.1438262,9,Świętego Rocha,Białystok
 53.1399471,23.1561336,21,Włókiennicza,Białystok
 53.1367604,23.1468053,2A,Artyleryjska,Białystok
-53.1459438,23.1503818,5A,Zagumienna,Białystok
+53.1459516,23.1503675,5A,Zagumienna,Białystok
 53.1367753,23.1316257,30,Choroszczańska,Białystok
 53.1493333,23.1109845,8,Swobodna,Białystok
 52.9917577,22.885307,13A,Generała Władysława Sikorskiego,Łapy
@@ -111774,6 +111758,7 @@ lat,lon,housenumber,street,city
 52.7483853,22.8289859,11,Kasztanowa,Brańsk
 52.7410357,23.571648,16,Polna,Hajnówka
 53.4052063,23.4936078,5,Krzysztofa Jakuba Putry,Sokółka
+53.6404593,22.4423559,1,Braci Świackich,
 53.1600116,23.1240605,52,Generała Stanisława Maczka,Białystok
 53.7755531,23.0436798,6A,Rzepiski,Rzepiski
 53.113472,23.147397,71,Wiejska,Białystok
@@ -112207,7 +112192,7 @@ lat,lon,housenumber,street,city
 53.1154185,23.2756753,16,Truskawkowa,Sobolewo
 53.1153365,23.2756367,14,Truskawkowa,Sobolewo
 53.1138932,23.2687937,1A,Ogrodowa,Sobolewo
-53.1213302,23.2859272,10,Kanarkowa,Sobolewo
+53.1213106,23.2860548,10,Kanarkowa,Sobolewo
 53.113033,23.27802,64,Ogrodowa,Sobolewo
 53.1173552,23.2706951,27,Owocowa,Sobolewo
 53.1166137,23.2673571,11A,Zaciszna,Sobolewo
@@ -112787,8 +112772,8 @@ lat,lon,housenumber,street,city
 53.1584239,22.9993366,21,Warszawska,Choroszcz
 53.7293634,22.6792962,11,Franciszka Zabielskiego,Rajgród
 53.7297399,22.6857898,21,1 Maja,Rajgród
-53.7322887,22.6901144,24,Szkolna,Rajgród
-53.7285994,22.6858466,9,Warszawska,Rajgród
+53.7322921,22.6901653,24,Szkolna,Rajgród
+53.7285722,22.6857773,9,Warszawska,Rajgród
 53.1544363,23.2037334,20B,Trawiasta,Białystok
 53.1076953,23.1121718,6c,Aleja Ignacego Jana Paderewskiego,Białystok
 53.8390977,22.9739055,42a,Wojska Polskiego,Augustów
@@ -112863,7 +112848,7 @@ lat,lon,housenumber,street,city
 54.0882082,22.927818,7,Rotmistrza Kazimierza Ptaszyńskiego,
 53.41025,23.5208137,61,Kresowa,Sokółka
 53.1825735,22.5000666,25,,
-53.7321778,22.6901138,24,Szkolna,Rajgród
+53.7321753,22.6901457,24,Szkolna,Rajgród
 53.3896406,22.0368073,63C,,
 53.1495938,23.0899184,1,Józefa Mackiewicza,Białystok
 53.1310469,23.1389987,2/86,Kardynała Stefana Wyszyńskiego,Białystok
@@ -112962,7 +112947,7 @@ lat,lon,housenumber,street,city
 53.7304015,22.6895001,8A,Plac 1000-lecia,Rajgród
 53.1227108,23.1582249,37A,Szpitalna,Białystok
 53.151529,23.1550746,10,Aleja Tysiąclecia Państwa Polskiego,Białystok
-53.7322937,22.6907471,24,Szkolna,Rajgród
+53.7322931,22.6907062,24,Szkolna,Rajgród
 53.1341044,23.1555262,10,Doktor Ireny Białówny,Białystok
 53.1694406,22.0808002,31,Rycerska,Łomża
 53.1699744,22.0807841,33,Rycerska,Łomża
@@ -113495,6 +113480,7 @@ lat,lon,housenumber,street,city
 53.0820847,23.0507746,1,Gajowa,Niewodnica Kościelna
 53.0821352,23.0508462,3,Gajowa,Niewodnica Kościelna
 53.0821867,23.0516276,4,Gajowa,Niewodnica Kościelna
+53.0870456,23.1173822,3,Jodłowa,Ignatki-Osiedle
 53.2888037,23.1998526,1A,,
 52.9082608,22.7468811,3A,,
 52.9089645,22.7978531,1,,
@@ -114047,6 +114033,18 @@ lat,lon,housenumber,street,city
 53.4048809,23.500702,12A,Bohaterów Monte Cassino,Sokółka
 53.730247,22.6944644,37,Warszawska,Rajgród
 53.1440503,23.0699158,31,Elewatorska,
+53.725043,22.6802657,4C,Podchoinki,Rajgród
+53.730383,22.6961092,43A,Warszawska,Rajgród
+53.1426845,23.1985145,6,Sielska,Białystok
+53.1746917,22.0630954,166/0.14,Gen. Władysława Sikorskiego,Łomża
+53.1170712,23.1168267,6A,Handlowa,Białystok
+53.1345137,23.1602786,25,Ludwika Zamenhofa,Białystok
+53.1160292,23.1454205,49,Wiejska,Białystok
+53.1160101,23.1454431,49,Wiejska,Białystok
+53.1345023,23.1602545,25,Ludwika Zamenhofa,Białystok
+53.1256397,23.2718217,111,Szosa Baranowicka,Grabówka
+53.732506,22.6992922,16,Piaski,Rajgród
+53.1223605,23.2123898,118,Baranowicka,Białystok
 53.1500214,23.122789,2,Świętego Kazimierza,Białystok
 53.403598,23.5076616,8,Kolejowa,Sokółka
 53.4991237,23.3458537,1,,
@@ -115011,9 +115009,9 @@ lat,lon,housenumber,street,city
 53.9507431,22.7539494,15,,
 53.9494719,22.7580737,11,,
 53.9460476,22.7606657,5,,
-53.1261313,23.1576365,14,Jerzego Waszyngtona,Białystok
+53.1261315,23.1576335,14,Jerzego Waszyngtona,Białystok
 53.1275398,23.1584774,12,Jerzego Waszyngtona,Białystok
-53.127057,23.1576373,14A,Jerzego Waszyngtona,Białystok
+53.1270491,23.1576125,14A,Jerzego Waszyngtona,Białystok
 53.1268411,23.1559873,16,Jerzego Waszyngtona,Białystok
 53.950904,22.8017096,15,,
 53.9878239,22.7841881,1,1 Maja,Raczki
@@ -115675,8 +115673,8 @@ lat,lon,housenumber,street,city
 53.211013,23.337317,1,Klasztorna,Supraśl
 53.2111932,23.3377666,1,Klasztorna,Supraśl
 53.210835,23.336232,62/1,Józefa Piłsudskiego,Supraśl
-53.1271653,23.1565773,14B,Jerzego Waszyngtona,Białystok
-53.1265371,23.1550886,18,Jerzego Waszyngtona,Białystok
+53.1271625,23.156579,14B,Jerzego Waszyngtona,Białystok
+53.1265421,23.1550966,18,Jerzego Waszyngtona,Białystok
 53.1251057,23.1544855,22,Jerzego Waszyngtona,Białystok
 53.1260986,23.1543693,22A,Jerzego Waszyngtona,Białystok
 53.1263977,23.1530796,24,Jerzego Waszyngtona,Białystok
@@ -116212,11 +116210,11 @@ lat,lon,housenumber,street,city
 53.1292033,23.1019578,33a,Stroma,Białystok
 53.1295373,23.1023856,29,Stroma,Białystok
 53.1284648,23.1002367,92,Upalna,Białystok
-53.1290682,23.1006476,37,Stroma,Białystok
+53.1290681,23.1006475,37,Stroma,Białystok
 53.1285764,23.1006859,90,Upalna,Białystok
 53.1264973,23.1041678,3,Upalna,Białystok
 53.1295178,23.103538,21,Stroma,Białystok
-53.1293454,23.0999926,45,Stroma,Białystok
+53.1293594,23.0999528,45,Stroma,Białystok
 53.1297517,23.1020308,31,Stroma,Białystok
 53.1289461,23.1001938,43,Stroma,Białystok
 53.1265552,23.1054238,1A,Upalna,Białystok
@@ -116234,17 +116232,17 @@ lat,lon,housenumber,street,city
 53.127608,23.1038954,60,Upalna,Białystok
 53.1276224,23.102913,68,Upalna,Białystok
 53.1293708,23.1048003,13,Stroma,Białystok
-53.1301817,23.1057753,11,Stroma,Białystok
-53.1300095,23.1066527,7,Stroma,Białystok
-53.1298143,23.1060531,9,Stroma,Białystok
-53.1287729,23.1053802,52,Upalna,Białystok
-53.1285481,23.1048587,54,Upalna,Białystok
+53.1301892,23.1057324,11,Stroma,Białystok
+53.1300152,23.1066033,7,Stroma,Białystok
+53.1298238,23.1060057,9,Stroma,Białystok
+53.1287911,23.1053177,52,Upalna,Białystok
+53.1285572,23.1048264,54,Upalna,Białystok
 53.1302036,23.1079769,1A,Stroma,Białystok
-53.1306631,23.1060093,18,Stroma,Białystok
-53.1288198,23.1060023,50,Upalna,Białystok
+53.1306632,23.1060094,18,Stroma,Białystok
+53.128838,23.1059378,50,Upalna,Białystok
 53.1284729,23.1062224,48,Upalna,Białystok
-53.1282308,23.105263,56,Upalna,Białystok
-53.1303001,23.1070859,5,Stroma,Białystok
+53.1282477,23.1052317,56,Upalna,Białystok
+53.1303134,23.1070328,5,Stroma,Białystok
 53.1294446,23.1075617,26,Upalna,Białystok
 53.1282635,23.101865,78,Upalna,Białystok
 53.129835,23.1027388,27,Stroma,Białystok
@@ -118091,9 +118089,9 @@ lat,lon,housenumber,street,city
 54.0837014,22.9290927,46,Wojska Polskiego,Suwałki
 54.0861961,22.9290565,38,Wojska Polskiego,Suwałki
 54.0828582,22.9295356,3,Bydgoska,Suwałki
-54.0924979,22.9266574,2,Wojska Polskiego,Suwałki
-54.0922168,22.927371,2,Wojska Polskiego,Suwałki
-54.0931821,22.9285881,2,Wojska Polskiego,Suwałki
+54.0924796,22.9268105,2,Wojska Polskiego,Suwałki
+54.0921739,22.9266911,2,Wojska Polskiego,Suwałki
+54.0931355,22.9278013,2,Wojska Polskiego,Suwałki
 52.7328211,23.5891896,4,Elizy Orzeszkowej,Hajnówka
 52.7244445,23.5792071,77,Warszawska,Hajnówka
 52.7224724,23.5872415,29,Juliusza Słowackiego,Hajnówka
@@ -121686,7 +121684,7 @@ lat,lon,housenumber,street,city
 53.0989701,23.2107562,25,Dojlidy Górne,Białystok
 53.0993896,23.20765,26,Browarowa,Białystok
 53.1015838,23.2104047,2,Dojlidy Górne,Białystok
-53.1105859,23.2028828,26,Księdza Stanisława Suchowolca,Białystok
+53.1105789,23.2028641,26,Księdza Stanisława Suchowolca,Białystok
 53.1059173,23.2013436,9A,Myśliwska,Białystok
 53.112564,23.2007211,69,Niedźwiedzia,Białystok
 53.0989984,23.2124711,3,Motyla,Białystok
@@ -122305,7 +122303,6 @@ lat,lon,housenumber,street,city
 53.1321997,23.1231719,24,Władysława Reymonta,Białystok
 53.1331849,23.1203112,5,Ślusarska,Białystok
 53.1354405,23.1231937,18,Ślusarska,Białystok
-53.1347801,23.1271292,2/1,Adama Asnyka,Białystok
 53.1343013,23.1261336,2,Adama Asnyka,Białystok
 53.1267175,23.1365692,4,Warecka,Białystok
 53.133159,23.1264676,26,Prowiantowa,Białystok
@@ -122499,7 +122496,7 @@ lat,lon,housenumber,street,city
 53.1238058,23.1262012,26,Celownicza,Białystok
 53.1233681,23.140856,62A,Generała Józefa Bema,Białystok
 53.1250882,23.1314392,6,Celownicza,Białystok
-53.1210483,23.1445679,5,Mikołaja Kopernika,Białystok
+53.1210483,23.1445679,5/LOK. 17,Mikołaja Kopernika,Białystok
 53.1253548,23.1359973,4A,Depowa,Białystok
 53.1190848,23.1406411,8,Pogodna,Białystok
 53.1236166,23.1314198,6,Kanonierska,Białystok
@@ -123217,15 +123214,15 @@ lat,lon,housenumber,street,city
 53.1506732,23.1186645,11,Porzeczkowa,Białystok
 53.1510021,23.1118809,2A,Jarzębinowa,Białystok
 53.1509314,23.1137048,11,Zagórna,Białystok
-53.1543343,23.1163913,81,Gajowa,Białystok
+53.1543299,23.1163722,81,Gajowa,Białystok
 53.1493848,23.1156549,2,Zagórna,Białystok
 53.1499265,23.1207684,12,Świętego Kazimierza,Białystok
-53.152772,23.1163949,33,Zagórna,Białystok
-53.1535937,23.1142192,16,Jarzębinowa,Białystok
+53.1527806,23.1164005,33,Zagórna,Białystok
+53.1535941,23.1142165,16,Jarzębinowa,Białystok
 53.1499327,23.1204396,2,Porzeczkowa,Białystok
 53.1497994,23.1148993,5,Zagórna,Białystok
-53.154916,23.115183,26,Jarzębinowa,Białystok
-53.1525472,23.119579,39,Zagórna,Białystok
+53.154915,23.1151826,26,Jarzębinowa,Białystok
+53.1525405,23.1195594,39,Zagórna,Białystok
 53.1514258,23.1128725,6,Jarzębinowa,Białystok
 53.1509291,23.1134904,56,Antoniuk Fabryczny,Białystok
 53.1523132,23.1225657,53,Gajowa,Białystok
@@ -123317,7 +123314,7 @@ lat,lon,housenumber,street,city
 53.1527304,23.0853695,4,Rotmistrza Witolda Pileckiego,Białystok
 53.1542277,23.0864558,2,Michała Pietkiewicza,Białystok
 53.1504431,23.0830355,52,Komisji Edukacji Narodowej,Białystok
-53.1264067,23.1702138,15,Świętojańska,Białystok
+53.1264238,23.1702208,15,Świętojańska,Białystok
 53.1276563,23.1802488,74,Warszawska,Białystok
 53.1277509,23.1799879,72,Warszawska,Białystok
 53.1280213,23.1792471,70,Warszawska,Białystok
@@ -123835,7 +123832,7 @@ lat,lon,housenumber,street,city
 54.3848476,22.8046233,10,,Varteliai
 54.3733466,22.8160002,8,,
 53.1281417,23.156645,7,Legionowa,Białystok
-53.1281639,23.1614281,4,Jerzego Waszyngtona,Białystok
+53.1282799,23.1613143,4,Jerzego Waszyngtona,Białystok
 53.1277528,23.1601366,11,Marii Skłodowskiej-Curie,Białystok
 53.1291051,23.1573611,6,Marii Skłodowskiej-Curie,Białystok
 53.1278976,23.1589406,14A,Marii Skłodowskiej-Curie,Białystok
@@ -123852,7 +123849,7 @@ lat,lon,housenumber,street,city
 53.1280429,23.158742,14,Marii Skłodowskiej-Curie,Białystok
 54.1042035,22.9282199,110,Tadeusza Kościuszki,Suwałki
 54.1044972,22.9367903,2,Utrata,Suwałki
-53.1250481,23.1515122,36,Jerzego Waszyngtona,Białystok
+53.1250469,23.1515789,36,Jerzego Waszyngtona,Białystok
 53.1317721,23.1381296,2/1,Kardynała Stefana Wyszyńskiego,Białystok
 53.129371,23.1368078,11,Bohaterów Monte Cassino,Białystok
 53.1558318,23.1313841,1A,Jesionowa,Białystok
@@ -124158,7 +124155,7 @@ lat,lon,housenumber,street,city
 53.139499,23.1617058,32A,Jurowiecka,Białystok
 53.140226,23.1648848,2A,Nowogródzka,Białystok
 53.1375213,23.1565176,16,Częstochowska,Białystok
-53.1370589,23.1545645,13,Aleja Józefa Piłsudskiego,Białystok
+53.1370617,23.1545636,13,Aleja Józefa Piłsudskiego,Białystok
 53.1409938,23.1626876,8/1,Nowogródzka,Białystok
 53.1391208,23.1633102,5,Ciepła,Białystok
 53.1409761,23.1551147,50,Poleska,Białystok
@@ -124334,7 +124331,6 @@ lat,lon,housenumber,street,city
 53.1371396,23.1766405,4,Sina,Białystok
 53.1376272,23.1809428,3,Dobra,Białystok
 53.1330057,23.1572349,2,Lipowa,Białystok
-53.1346254,23.1602722,25,Ludwika Zamenhofa,Białystok
 53.1330484,23.1560255,6,Lipowa,Białystok
 53.1356241,23.1551052,11C,Nowy Świat,Białystok
 53.138114,23.1815586,14,Dobra,Białystok
@@ -124644,7 +124640,7 @@ lat,lon,housenumber,street,city
 53.1228566,23.1032458,15,Różana,Białystok
 53.1226228,23.1035635,10,Rumiankowa,Białystok
 53.1287747,23.1693833,1,Adama Mickiewicza,Białystok
-53.1303672,23.1074193,3/1,Stroma,Białystok
+53.1303545,23.1074026,3/1,Stroma,Białystok
 53.8430166,22.9812893,10,3 Maja,Augustów
 53.1315462,23.1063874,7,Wincentego Witosa,Białystok
 53.1315402,23.1055545,11,Wincentego Witosa,Białystok
@@ -124712,7 +124708,6 @@ lat,lon,housenumber,street,city
 53.1354772,23.1325533,8F,Zwycięstwa,Białystok
 53.1361673,23.1390127,3,Kolejowa,Białystok
 53.1363913,23.1366324,12B,Kolejowa,Białystok
-53.1351782,23.1260851,23,Zwycięstwa,Białystok
 53.1371412,23.1355069,12/4,Kolejowa,Białystok
 53.1366731,23.1364621,12C,Kolejowa,Białystok
 53.136112,23.126735,21,Zwycięstwa,Białystok
@@ -126232,7 +126227,7 @@ lat,lon,housenumber,street,city
 53.1198155,23.1703033,8A,Przemysłowa,Białystok
 53.1198472,23.1701675,8,Przemysłowa,Białystok
 53.1198352,23.1699718,6C,Przemysłowa,Białystok
-53.1276019,23.1530227,15,Legionowa,Białystok
+53.127602,23.1530234,15,Legionowa,Białystok
 53.151157,23.1203094,13,Porzeczkowa,Białystok
 53.1513552,23.1207268,15,Porzeczkowa,Białystok
 53.1530041,23.1242988,17,Generała Józefa Hallera,Białystok
@@ -126245,8 +126240,8 @@ lat,lon,housenumber,street,city
 53.1514459,23.1164943,25,Zagórna,Białystok
 53.1516811,23.1160124,25A,Zagórna,Białystok
 53.1520851,23.1152452,25B,Zagórna,Białystok
-53.1528669,23.1183809,27,Zagórna,Białystok
-53.1530259,23.118111,29,Zagórna,Białystok
+53.1528583,23.118377,27,Zagórna,Białystok
+53.1530256,23.118111,29,Zagórna,Białystok
 53.1498793,23.1159684,2A,Zagórna,Białystok
 53.150161,23.1163908,2B,Zagórna,Białystok
 53.1504667,23.1168003,2C,Zagórna,Białystok
@@ -126255,7 +126250,7 @@ lat,lon,housenumber,street,city
 53.1510231,23.1179013,2F,Zagórna,Białystok
 53.151115,23.1186136,2G,Zagórna,Białystok
 53.1521448,23.1168079,35A,Zagórna,Białystok
-53.1527205,23.1188466,37,Zagórna,Białystok
+53.1527142,23.118844,37,Zagórna,Białystok
 53.1516955,23.120374,4,Zagórna,Białystok
 53.1533622,23.120638,59,Gajowa,Białystok
 53.1536565,23.1210551,59A,Gajowa,Białystok
@@ -126323,10 +126318,10 @@ lat,lon,housenumber,street,city
 53.1261708,23.1623061,19,Marii Skłodowskiej-Curie,Białystok
 53.1265106,23.1615396,15,Marii Skłodowskiej-Curie,Białystok
 53.1265106,23.1615396,15A,Marii Skłodowskiej-Curie,Białystok
-53.1271341,23.1614525,11,Jerzego Waszyngtona,Białystok
-53.1272868,23.1614691,9,Jerzego Waszyngtona,Białystok
-53.1273748,23.1616409,7,Jerzego Waszyngtona,Białystok
-53.1274555,23.1617981,5,Jerzego Waszyngtona,Białystok
+53.1271025,23.1613672,11,Jerzego Waszyngtona,Białystok
+53.127268,23.1614136,9,Jerzego Waszyngtona,Białystok
+53.127368,23.1616132,7,Jerzego Waszyngtona,Białystok
+53.1274491,23.1617704,5,Jerzego Waszyngtona,Białystok
 53.126833,23.1616286,8,Tadeusza Czackiego,Białystok
 53.127227,23.1629692,28,Akademicka,Białystok
 53.1268555,23.1634343,30,Akademicka,Białystok
@@ -126335,12 +126330,12 @@ lat,lon,housenumber,street,city
 53.1272245,23.1605578,10,Jerzego Waszyngtona,Białystok
 53.1337049,23.1721494,3,Pałacowa,Białystok
 53.1335311,23.1717182,3/1,Pałacowa,Białystok
-54.0922134,22.9282451,2,Wojska Polskiego,Suwałki
-54.091747,22.9267708,6,Zastawie,Suwałki
+54.0922229,22.9285541,2,Wojska Polskiego,Suwałki
+54.0918767,22.9268116,6,Zastawie,Suwałki
 54.0907872,22.9221339,38a,Zastawie,Suwałki
 54.0904097,22.9217923,38,Zastawie,Suwałki
-54.0910256,22.9267179,12,Zastawie,Suwałki
-54.0917119,22.9269743,8,Zastawie,Suwałki
+54.0910514,22.9264453,12,Zastawie,Suwałki
+54.0917059,22.9269571,8,Zastawie,Suwałki
 54.0906024,22.9204995,44,Zastawie,Suwałki
 54.090846,22.9211437,42,Zastawie,Suwałki
 53.1343108,23.175019,2,Słonimska,Białystok
@@ -126553,6 +126548,10 @@ lat,lon,housenumber,street,city
 53.1473044,23.1103598,25,Swobodna,Białystok
 53.1475348,23.1108397,25A,Swobodna,Białystok
 53.1455743,23.1089318,10,Łagodna,Białystok
+53.1447376,23.1113021,10,Łagodna,
+53.1444374,23.1108937,10,Łagodna,
+53.1454368,23.1113546,10,Łagodna,
+53.1450046,23.111639,10,Łagodna,
 53.154347,23.1213179,68B,Gajowa,Białystok
 53.1519372,23.0898957,38,Komisji Edukacji Narodowej,Białystok
 53.1160683,23.1431551,62,Wiejska,Białystok
@@ -126851,8 +126850,8 @@ lat,lon,housenumber,street,city
 53.1463554,22.9905532,6D,Powstania Styczniowego,Choroszcz
 53.1444298,22.9891125,2,Lipowa,Choroszcz
 53.1438249,22.9904834,18,Adama Mickiewicza,Choroszcz
-53.1255142,23.1519352,32,Jerzego Waszyngtona,Białystok
-53.1247214,23.1517799,34,Jerzego Waszyngtona,Białystok
+53.1255206,23.1519433,32,Jerzego Waszyngtona,Białystok
+53.1247203,23.1517841,34,Jerzego Waszyngtona,Białystok
 53.1449991,22.9912325,21,Adama Mickiewicza,Choroszcz
 53.1455017,22.9900971,1,Powstania Styczniowego,Choroszcz
 53.1669174,23.1912249,52,Rycerska,Białystok
@@ -127002,8 +127001,8 @@ lat,lon,housenumber,street,city
 53.9838106,23.0869051,25,,
 53.9841594,23.0890763,27,,
 53.1072543,23.1274595,49,Świętego Jerzego,Białystok
-53.1147679,23.1425827,2/A1,Zachodnia,Białystok
-53.1147208,23.1423849,2/A2,Zachodnia,Białystok
+53.1147671,23.1425969,2/A1,Zachodnia,Białystok
+53.1146841,23.1423921,2/A2,Zachodnia,Białystok
 52.8172636,23.1219387,50,,
 52.817019,23.1226864,41,,
 52.817416,23.1231568,46,,
@@ -128598,7 +128597,7 @@ lat,lon,housenumber,street,city
 53.1157764,23.1741468,12,Księżycowa,Białystok
 53.1150192,23.1762773,5,Bolesława Prusa,Białystok
 53.1088858,23.190019,14,Żurawia,Białystok
-53.1247742,23.1523318,30,Jerzego Waszyngtona,Białystok
+53.1247696,23.1523562,30,Jerzego Waszyngtona,Białystok
 53.1231126,23.1572502,24A,Marii Skłodowskiej-Curie,Białystok
 53.1265058,23.1602068,4,Wojskowa,Białystok
 53.127487,23.1778277,23,Jana Klemensa Branickiego,Białystok
@@ -129134,11 +129133,11 @@ lat,lon,housenumber,street,city
 53.0893101,23.1187472,8C,Jodłowa,Ignatki-Osiedle
 53.089295,23.1213585,5,Leśna,Ignatki-Osiedle
 53.0895255,23.1218276,8,Leśna,Ignatki-Osiedle
-53.0877654,23.1166179,3A,Jodłowa,Ignatki-Osiedle
+53.0877754,23.1166116,3A,Jodłowa,Ignatki-Osiedle
 53.0875075,23.1222609,6,Różana,Ignatki-Osiedle
 53.0894285,23.1191354,11,Leśna,Ignatki-Osiedle
 53.0904458,23.1235311,4,Leśna,Ignatki-Osiedle
-53.0877669,23.1172662,3,Jodłowa,Ignatki-Osiedle
+53.0877447,23.1172456,3,Jodłowa,Ignatki-Osiedle
 53.0893633,23.1220735,6,Leśna,Ignatki-Osiedle
 53.0897557,23.1206157,9,Leśna,Ignatki-Osiedle
 53.0887879,23.1192223,6b,Jodłowa,Ignatki-Osiedle
@@ -130341,22 +130340,22 @@ lat,lon,housenumber,street,city
 52.78355,23.2010374,129D,Ogrodowa,Bielsk Podlaski
 52.7678614,23.2050437,10,Wczasowa,Bielsk Podlaski
 53.7304773,22.6805226,14,Jaćwieska,Rajgród
-53.7303941,22.680622,12,Jaćwieska,Rajgród
-53.7304843,22.6813529,6,Jaćwieska,Rajgród
+53.7304069,22.6806238,12,Jaćwieska,Rajgród
+53.7304938,22.6813551,6,Jaćwieska,Rajgród
 53.7305573,22.6784578,26A,Jaćwieska,Rajgród
 53.7305802,22.6795277,20,Jaćwieska,Rajgród
 53.7305689,22.6776243,32,Jaćwieska,Rajgród
 53.730627,22.6787675,26,Jaćwieska,Rajgród
 53.7305637,22.6780277,30,Jaćwieska,Rajgród
 53.7305049,22.6802303,16,Jaćwieska,Rajgród
-53.7303789,22.6811138,8,Jaćwieska,Rajgród
-53.7303909,22.681741,4,Jaćwieska,Rajgród
+53.7303967,22.6811023,8,Jaćwieska,Rajgród
+53.7304522,22.6817515,4,Jaćwieska,Rajgród
 53.7305649,22.6774971,34,Jaćwieska,Rajgród
 53.730541,22.6792654,22,Jaćwieska,Rajgród
 53.730506,22.6791676,24,Jaćwieska,Rajgród
 53.7305071,22.6799171,18,Jaćwieska,Rajgród
-53.7303703,22.6810318,10,Jaćwieska,Rajgród
-53.7306053,22.6818843,2,Jaćwieska,Rajgród
+53.7303968,22.681018,10,Jaćwieska,Rajgród
+53.7306295,22.6818667,2,Jaćwieska,Rajgród
 53.7305254,22.6783199,28,Jaćwieska,Rajgród
 53.7297508,22.6787226,24,Franciszka Zabielskiego,Rajgród
 53.7297763,22.6773504,5,Piastowska,Rajgród
@@ -130382,7 +130381,7 @@ lat,lon,housenumber,street,city
 53.7317374,22.6571377,4,Okoniówek,Rajgród
 53.7309804,22.6702084,12,Wawra,Rajgród
 53.7332681,22.6672768,1A,Opartowo,Rajgród
-53.7346661,22.6687131,2,Opartowo,Rajgród
+53.7346167,22.6686846,2,Opartowo,Rajgród
 53.7307444,22.6702102,8,Wawra,Rajgród
 53.7345341,22.6681517,3,Opartowo,Rajgród
 53.7315919,22.6706879,40,Stanki,Rajgród
@@ -130412,7 +130411,7 @@ lat,lon,housenumber,street,city
 53.8487818,22.9950582,10,Marii Konopnickiej,Augustów
 53.7294649,22.6902454,32,Warszawska,Rajgród
 53.7302418,22.6832158,6,Franciszka Zabielskiego,Rajgród
-53.7323738,22.6901252,24,Szkolna,Rajgród
+53.732356,22.6901138,24,Szkolna,Rajgród
 53.1486386,23.1798065,10,Władysława Warneńczyka,Białystok
 53.1484251,23.1808799,12,Króla Zygmunta Augusta,Białystok
 53.1484702,23.1809572,12A,Króla Zygmunta Augusta,Białystok
@@ -131978,7 +131977,7 @@ lat,lon,housenumber,street,city
 52.4193326,22.8771481,5,Marii Konopnickiej,Siemiatycze
 52.4089733,22.8717645,189,11 Listopada,Siemiatycze
 52.4224872,22.8770801,6,Ignacego Gilewskiego,Siemiatycze
-52.4244366,22.8729473,35,Tadeusza Kościuszki,Siemiatycze
+52.4244321,22.8729342,35,Tadeusza Kościuszki,Siemiatycze
 52.4256818,22.8673568,17,Świętojańska,Siemiatycze
 52.4196535,22.8753823,55,Tadeusza Kościuszki,Siemiatycze
 52.4188548,22.8696539,6,Armii Krajowej,Siemiatycze
@@ -134357,7 +134356,7 @@ lat,lon,housenumber,street,city
 53.8486719,22.9791059,40,Nadrzeczna,Augustów
 53.8479143,22.9802376,26,Nadrzeczna,Augustów
 53.8488369,22.9789478,42a,Nadrzeczna,Augustów
-54.0044499,23.0944369,2A,,
+54.0044855,23.0945836,2A,,
 53.984382,23.0865681,25,,
 52.4045941,22.6726172,30,Wojska Polskiego,Drohiczyn
 52.411276,22.6879469,11,,Drohiczyn
@@ -135084,7 +135083,7 @@ lat,lon,housenumber,street,city
 53.6569402,23.36582,68A,Generała Edwarda Józefa Godlewskiego,Dąbrowa Białostocka
 53.6573479,23.3680383,68D,Generała Edwarda Józefa Godlewskiego,Dąbrowa Białostocka
 53.6692488,23.5193675,37,,
-53.1278565,23.1535813,9A,Legionowa,Białystok
+53.1276792,23.1537875,9A,Legionowa,Białystok
 53.1242168,23.1541851,16/2,Szpitalna,Białystok
 53.123906,23.1543776,18,Szpitalna,Białystok
 53.0126629,23.333657,7,Generała Władysława Sikorskiego,Zabłudów
@@ -138371,7 +138370,7 @@ lat,lon,housenumber,street,city
 53.1954452,23.2025308,22A,Nadrzeczna,Wasilków
 53.1980799,23.2050464,1,Białostocka,Wasilków
 53.198356,23.2042384,1A,Białostocka,Wasilków
-53.1294027,23.1569819,4,Marii Skłodowskiej-Curie,Białystok
+53.1293952,23.156984,4,Marii Skłodowskiej-Curie,Białystok
 53.6277186,22.9203177,5,,
 52.9202798,22.5076623,2,Kościelna,Wysokie Mazowieckie
 53.0418784,21.9909217,29,Łomżyńska,Śniadowo
@@ -140461,7 +140460,7 @@ lat,lon,housenumber,street,city
 53.0558439,23.1118024,45,,
 53.0499613,23.1105332,45,,
 53.0561906,23.1119769,45/1,,
-53.0498081,23.1108094,46,,
+53.0498702,23.1107529,46,,
 53.0494666,23.1107563,46a,,
 53.0494761,23.1110058,47,,
 53.0564184,23.1124077,47,,
@@ -143673,12 +143672,12 @@ lat,lon,housenumber,street,city
 52.3274795,23.0477404,61,Brzeska,Mielnik
 52.3276514,23.0477233,63,Brzeska,Mielnik
 52.3280185,23.047714,65,Brzeska,Mielnik
-52.3286282,23.0476152,67,Brzeska,Mielnik
+52.3285928,23.0476244,67,Brzeska,Mielnik
 52.328852,23.0477133,69,Brzeska,Mielnik
 52.3286702,23.0456959,7,Bugowa,Mielnik
 52.3326506,23.0382212,7,Górna,Mielnik
 52.3318887,23.0459368,7,Królewska,Mielnik
-52.3307488,23.0433151,7,Plac Tadeusza Kościuszki,Mielnik
+52.3307475,23.0433364,7,Plac Tadeusza Kościuszki,Mielnik
 52.3357701,23.0287716,7,Polna,Mielnik
 52.3291851,23.047524,71,Brzeska,Mielnik
 52.3301373,23.0470221,75,Brzeska,Mielnik
@@ -143700,7 +143699,6 @@ lat,lon,housenumber,street,city
 52.332041,23.0419428,89,Brzeska,Mielnik
 52.328946,23.0457302,9,Bugowa,Mielnik
 52.3331929,23.0387745,9,Górna,Mielnik
-52.3325855,23.0461658,9,Królewska,Mielnik
 52.3312087,23.0432373,9,Plac Tadeusza Kościuszki,Mielnik
 52.3368142,23.0293822,9,Polna,Mielnik
 52.3323579,23.0416581,91,Brzeska,Mielnik
@@ -144918,7 +144916,7 @@ lat,lon,housenumber,street,city
 53.1435787,23.1221007,39/2,Ogrodniczki,Białystok
 53.1477283,23.1281419,4,Akacjowa,Białystok
 53.1450774,23.1166842,4,Budowlana,Białystok
-53.1454494,23.1192381,4,Dziecinna,Białystok
+53.1454743,23.1191768,4,Dziecinna,Białystok
 53.1466762,23.1266839,4,Gajowa,Białystok
 53.1445908,23.1170026,4,Pomiarowa,Białystok
 53.1429788,23.1216099,40,Ogrodniczki,Białystok
@@ -148639,19 +148637,19 @@ lat,lon,housenumber,street,city
 53.7280407,22.6846988,3,Warszawska,Rajgród
 53.7284843,22.6865288,4/1,Warszawska,Rajgród
 53.7285318,22.6866524,4/2,Warszawska,Rajgród
-53.7302198,22.6952564,41/1,Warszawska,Rajgród
-53.7301445,22.6953936,41/2,Warszawska,Rajgród
-53.7304312,22.6958083,41A,Warszawska,Rajgród
-53.730344,22.6963353,43,Warszawska,Rajgród
-53.7303266,22.6960544,43A,Warszawska,Rajgród
-53.730304,22.6968067,45,Warszawska,Rajgród
+53.7302074,22.6952696,41/1,Warszawska,Rajgród
+53.7301459,22.6953753,41/2,Warszawska,Rajgród
+53.7304292,22.6958214,41A,Warszawska,Rajgród
+53.7303431,22.6963343,43,Warszawska,Rajgród
+53.7303225,22.6960615,43A,Warszawska,Rajgród
+53.7303023,22.6968015,45,Warszawska,Rajgród
 53.7307009,22.6971032,47,Warszawska,Rajgród
-53.7307757,22.6971742,49,Warszawska,Rajgród
+53.7307736,22.6971651,49,Warszawska,Rajgród
 53.7283084,22.6847768,5,Warszawska,Rajgród
-53.7306917,22.6976303,51,Warszawska,Rajgród
+53.7306937,22.6976312,51,Warszawska,Rajgród
 53.7307659,22.7008282,53,Warszawska,Rajgród
 53.7298253,22.6938859,54,Warszawska,Rajgród
-53.7298395,22.6940321,54A,Warszawska,Rajgród
+53.7298396,22.6940322,54A,Warszawska,Rajgród
 53.7297567,22.6941511,54B,Warszawska,Rajgród
 53.7309317,22.7024492,55,Warszawska,Rajgród
 53.7309696,22.7035309,57,Warszawska,Rajgród
@@ -148714,45 +148712,45 @@ lat,lon,housenumber,street,city
 52.9937902,22.8873868,18,Generała Władysława Sikorskiego,Łapy
 52.9888635,22.8760914,14,Bohaterów Westerplatte,Łapy
 52.9885322,22.8757392,16,Bohaterów Westerplatte,Łapy
-53.7313115,22.6976755,1,Piaski,Rajgród
-53.732215,22.6989245,10,Piaski,Rajgród
+53.7313293,22.697626,1,Piaski,Rajgród
+53.7322202,22.6989252,10,Piaski,Rajgród
 53.7302734,22.707436,10,Plancik,Rajgród
-53.7323231,22.6986441,11,Piaski,Rajgród
+53.7323419,22.6986053,11,Piaski,Rajgród
 53.732051,22.7061135,11,Plancik,Rajgród
-53.7323205,22.698967,12,Piaski,Rajgród
-53.732455,22.6987928,13,Piaski,Rajgród
-53.7324211,22.6990584,14,Piaski,Rajgród
-53.7325882,22.6987737,15,Piaski,Rajgród
+53.7323177,22.6989663,12,Piaski,Rajgród
+53.7324643,22.6987865,13,Piaski,Rajgród
+53.7324278,22.6990516,14,Piaski,Rajgród
+53.7326045,22.69876,15,Piaski,Rajgród
 53.7325944,22.705966,15,Plancik,Rajgród
 53.7289206,22.6943863,15,Rajgrodzik,Rajgród
-53.732494,22.6991858,16,Piaski,Rajgród
+53.732498,22.6991991,16,Piaski,Rajgród
 53.7321634,22.7063505,16,Plancik,Rajgród
-53.7326938,22.6989012,17,Piaski,Rajgród
+53.7327049,22.698904,17,Piaski,Rajgród
 53.7287841,22.6947306,17,Rajgrodzik,Rajgród
-53.7327792,22.6990626,17A,Piaski,Rajgród
+53.7327848,22.6990711,17A,Piaski,Rajgród
 53.7325746,22.7061245,18,Plancik,Rajgród
 53.7278203,22.6943145,19,Rajgrodzik,Rajgród
-53.7310602,22.6975863,1A,Piaski,Rajgród
-53.7309182,22.697427,1B,Piaski,Rajgród
-53.7311381,22.6992517,2,Piaski,Rajgród
+53.7310496,22.6975888,1A,Piaski,Rajgród
+53.7309132,22.6974144,1B,Piaski,Rajgród
+53.731151,22.6992522,2,Piaski,Rajgród
 53.7294101,22.6925611,2B,Rajgrodzik,Rajgród
-53.731446,22.6980069,3,Piaski,Rajgród
+53.7314532,22.6980006,3,Piaski,Rajgród
 53.7301679,22.7070834,3,Plancik,Rajgród
-53.7315792,22.6982278,3a,Piaski,Rajgród
-53.7313555,22.6988693,4,Piaski,Rajgród
+53.7315858,22.6982339,3a,Piaski,Rajgród
+53.7313649,22.6988761,4,Piaski,Rajgród
 53.7298902,22.7080711,4,Plancik,Rajgród
 53.7286309,22.6939869,4,Rajgrodzik,Rajgród
-53.7318983,22.6983021,5,Piaski,Rajgród
-53.7317011,22.6986802,6,Piaski,Rajgród
+53.731913,22.6983096,5,Piaski,Rajgród
+53.7317074,22.6986672,6,Piaski,Rajgród
 53.7283894,22.6943727,6,Rajgrodzik,Rajgród
-53.7320353,22.6984317,7,Piaski,Rajgród
+53.7320419,22.6984317,7,Piaski,Rajgród
 53.730619,22.7066883,7,Plancik,Rajgród
 53.729146,22.6957178,7,Rajgrodzik,Rajgród
-53.7319989,22.6989224,8,Piaski,Rajgród
+53.7320041,22.6989132,8,Piaski,Rajgród
 53.7280134,22.6946083,8,Rajgrodzik,Rajgród
-53.7321333,22.6984976,9,Piaski,Rajgród
+53.7321347,22.6985189,9,Piaski,Rajgród
 53.7308238,22.7066755,9,Plancik,Rajgród
-53.732194,22.6985403,9A,Piaski,Rajgród
+53.7321967,22.6985653,9A,Piaski,Rajgród
 52.993998,22.877172,9,Piaskowa,Łapy
 53.7324048,22.7046495,10,Żabia,Rajgród
 53.731982,22.7045904,4,Żabia,Rajgród
@@ -163572,7 +163570,7 @@ lat,lon,housenumber,street,city
 53.357824,22.8294055,46,,
 53.3566795,22.8301604,47,,
 53.4095002,22.7839547,47a,Ełcka,Mońki
-53.3532341,22.8331349,48,,
+53.3532317,22.8331094,48,,
 53.3520079,22.8359696,48a,,
 53.4020525,22.8002097,49,Białostocka,Mońki
 53.3656925,22.8578552,5,,
@@ -165455,11 +165453,11 @@ lat,lon,housenumber,street,city
 53.1703068,22.0830168,54,Szosa Zambrowska,Łomża
 53.1253546,23.1568303,18,Jerzego Waszyngtona,Białystok
 53.1280847,23.153645,9/1,Legionowa,Białystok
-53.1278202,23.1548805,11,Legionowa,Białystok
-53.1270673,23.1542684,13,Legionowa,Białystok
+53.1278111,23.1548944,11,Legionowa,Białystok
+53.1271254,23.1544012,13,Legionowa,Białystok
 53.1262181,23.1563154,18A,Jerzego Waszyngtona,Białystok
 53.1263963,23.1560226,18B,Jerzego Waszyngtona,Białystok
-53.127728,23.1537523,9,Legionowa,Białystok
+53.1277398,23.1537802,9,Legionowa,Białystok
 53.1250557,23.1541885,24A,Jerzego Waszyngtona,Białystok
 53.1275118,23.1580298,14a,Jerzego Waszyngtona,Białystok
 53.1266197,23.1558249,16,Jerzego Waszyngtona,Białystok
@@ -174588,7 +174586,7 @@ lat,lon,housenumber,street,city
 53.0225922,22.3773565,9,Kościelna,Kołaki Kościelne
 53.0229255,22.3774513,9B,Kościelna,Kołaki Kościelne
 53.1262415,23.1605102,1,Wojskowa,Białystok
-53.1247214,23.1517799,34,Jerzego Waszyngtona,Białystok
+53.1247203,23.1517841,34,Jerzego Waszyngtona,Białystok
 53.022949,22.3780872,18,Kościelna,Kołaki Kościelne
 53.0230944,22.3779531,20,Kościelna,Kołaki Kościelne
 53.0233141,22.3780107,22,Kościelna,Kołaki Kościelne
@@ -175314,7 +175312,6 @@ lat,lon,housenumber,street,city
 53.1123023,23.1465049,4/3,Kawaleryjska,Białystok
 53.1122221,23.1467688,4/2,Kawaleryjska,Białystok
 53.1161896,23.1454296,47,Wiejska,Białystok
-53.1160804,23.1453805,49,Wiejska,Białystok
 53.1206079,23.1426942,4B/1,Wiejska,Białystok
 53.112074,23.146586,4C,Kawaleryjska,Białystok
 53.1156898,23.1457332,51,Wiejska,Białystok
@@ -187801,7 +187798,7 @@ lat,lon,housenumber,street,city
 52.5151373,23.1255542,5,Nowy Świat,Milejczyce
 52.5185268,23.1310372,42,3 Maja,Milejczyce
 52.5129471,23.1265422,1A,3 Maja,Milejczyce
-52.5195162,23.1328443,1,Parkowa,Milejczyce
+52.5195306,23.13284,1,Parkowa,Milejczyce
 52.5164888,23.1295546,17,3 Maja,Milejczyce
 52.5191309,23.1311537,43,3 Maja,Milejczyce
 52.5152543,23.1298362,2,Magazynowa,Milejczyce
@@ -190753,7 +190750,6 @@ lat,lon,housenumber,street,city
 53.1260628,23.2589255,2,Białostocka,Grabówka
 53.1242601,23.2608934,5,Sobolewska,Sobolewo
 53.123153,23.2655743,13,Sarnia,Sobolewo
-53.1244257,23.2666625,128,Szosa Baranowicka,Sobolewo
 53.1265369,23.260122,8,Świerkowa,Grabówka
 53.1264305,23.2618163,20,Świerkowa,Grabówka
 53.126148,23.2637052,34/1,Świerkowa,Grabówka
@@ -190845,7 +190841,7 @@ lat,lon,housenumber,street,city
 53.1272871,23.2592392,6,Sportowa,Grabówka
 53.127342,23.2584892,2,Sportowa,Grabówka
 53.1266475,23.2621387,19,Świerkowa,Grabówka
-53.1263524,23.2714132,109,Szosa Baranowicka,Grabówka
+53.1263648,23.2714269,109,Szosa Baranowicka,Grabówka
 53.1271864,23.2817876,4,Macierzankowa,Grabówka
 53.1273577,23.2746729,8,Koperkowa,Grabówka
 53.1267594,23.2614055,15,Świerkowa,Grabówka
@@ -190854,7 +190850,7 @@ lat,lon,housenumber,street,city
 53.1268465,23.2592967,3,Świerkowa,Grabówka
 53.126778,23.2610354,13,Świerkowa,Grabówka
 53.1272364,23.2598366,10,Sportowa,Grabówka
-53.1263706,23.271948,113,Szosa Baranowicka,Grabówka
+53.1263329,23.2718844,113,Szosa Baranowicka,Grabówka
 53.1268624,23.2589023,1,Świerkowa,Grabówka
 53.1265965,23.2629811,23A,Świerkowa,Grabówka
 53.1271299,23.2581317,22,Białostocka,Grabówka
@@ -190863,7 +190859,7 @@ lat,lon,housenumber,street,city
 53.1271069,23.2584555,22A,Białostocka,Grabówka
 53.1269224,23.2601153,9/1,Świerkowa,Grabówka
 53.1273163,23.2588121,4,Sportowa,Grabówka
-53.1264576,23.2725967,115,Szosa Baranowicka,Grabówka
+53.1263337,23.2725756,115,Szosa Baranowicka,Grabówka
 53.1270861,23.2616846,18,Sportowa,Grabówka
 53.1266758,23.2794701,13,Szałwiowa,Grabówka
 53.1274923,23.2597206,5,Sportowa,Grabówka
@@ -192538,16 +192534,16 @@ lat,lon,housenumber,street,city
 54.0900115,22.922487,65,Zastawie,Suwałki
 54.0901795,22.9210604,79,Zastawie,Suwałki
 54.0900957,22.9217375,71,Zastawie,Suwałki
-54.0903436,22.9226347,32,Zastawie,Suwałki
+54.0903277,22.922488,32,Zastawie,Suwałki
 54.0899432,22.9219039,71,Zastawie,Suwałki
 54.0901571,22.9214621,73,Zastawie,Suwałki
 54.0900858,22.9221123,67,Zastawie,Suwałki
-54.0897723,22.9238732,55,Zastawie,Suwałki
-54.0899075,22.9235464,57,Zastawie,Suwałki
+54.0897455,22.9237156,55,Zastawie,Suwałki
+54.0898906,22.9234006,57,Zastawie,Suwałki
 54.0902115,22.9228666,30,Zastawie,Suwałki
-54.0896786,22.9243646,53,Zastawie,Suwałki
-54.0903456,22.9231563,28,Zastawie,Suwałki
-54.0902119,22.9238115,26,Zastawie,Suwałki
+54.0895951,22.9243747,53,Zastawie,Suwałki
+54.0903385,22.9231562,28,Zastawie,Suwałki
+54.0901448,22.9241037,26,Zastawie,Suwałki
 54.0903343,22.9202108,87,Zastawie,Suwałki
 54.0899887,22.9212433,77,Zastawie,Suwałki
 53.1246702,23.0911236,5,Miodowa,Białystok
@@ -194977,7 +194973,7 @@ lat,lon,housenumber,street,city
 54.192148,22.648907,30,,
 54.1919825,22.6488836,30a,,
 54.1786363,22.6631523,49,,
-53.9597295,22.9536859,5,,
+53.9597264,22.9536709,5,,
 54.3048792,23.1407532,1,,
 54.1042934,22.924522,31,Emilii Plater,
 54.1020606,22.9242485,4,Kamedulska,Suwałki
@@ -194987,7 +194983,7 @@ lat,lon,housenumber,street,city
 53.2051978,23.2078828,2/1,Polna,Wasilków
 53.2052204,23.207629,2/2,Polna,Wasilków
 53.209716,23.3297193,19,Białostocka,Supraśl
-53.2615476,23.6353265,6,,
+53.2615927,23.6353151,6,,
 53.2609383,23.6350076,6a,,
 53.2609383,23.6353455,6b,,
 53.2611461,23.6365879,7A,,
@@ -195177,24 +195173,24 @@ lat,lon,housenumber,street,city
 54.2083194,22.8693795,8,,
 54.3112215,23.0140399,4,,
 53.9841514,22.7900605,5,Michała Górskiego,Raczki
-54.0919337,22.9279666,5,Zastawie,Suwałki
+54.091937,22.927952,5,Zastawie,Suwałki
 54.0906788,22.9277494,8,Raczkowska,Suwałki
 54.0917909,22.9285864,6,Wojska Polskiego,Suwałki
 54.090379,22.9275051,10,Raczkowska,Suwałki
-54.0918548,22.9279241,7,Zastawie,Suwałki
-54.0910596,22.9274369,19,Zastawie,Suwałki
-54.0918097,22.9275654,9,Zastawie,Suwałki
-54.0905639,22.927234,25,Zastawie,Suwałki
+54.0917912,22.9277768,7,Zastawie,Suwałki
+54.0910447,22.9273227,19,Zastawie,Suwałki
+54.0918976,22.9275144,9,Zastawie,Suwałki
+54.0905141,22.9270587,25,Zastawie,Suwałki
 54.091954,22.9287144,4,Wojska Polskiego,Suwałki
 54.0913963,22.9286386,10,Wojska Polskiego,Suwałki
 54.091276,22.9283721,2,Raczkowska,Suwałki
 54.0914708,22.9278888,4c,Raczkowska,Suwałki
-54.0916126,22.9273081,15,Zastawie,Suwałki
-54.091242,22.9273249,17,Zastawie,Suwałki
+54.0914905,22.9271367,15,Zastawie,Suwałki
+54.0912448,22.927302,17,Zastawie,Suwałki
 54.0916266,22.9287363,8,Wojska Polskiego,Suwałki
 54.0919378,22.9284611,1,Zastawie,Suwałki
 54.0908421,22.9278977,6,Raczkowska,Suwałki
-54.0903343,22.9268181,27,Zastawie,Suwałki
+54.0902429,22.9268697,27,Zastawie,Suwałki
 54.0910036,22.9281105,4,Raczkowska,Suwałki
 54.0902029,22.9273645,12,Raczkowska,Suwałki
 54.092303,22.9315264,4A,Polna,Suwałki
@@ -195258,7 +195254,6 @@ lat,lon,housenumber,street,city
 54.0895859,22.9222562,8,Bohaterów,Suwałki
 54.0895656,22.9216347,14,Bohaterów,Suwałki
 54.0894202,22.9238187,16,Kawaleryjska,Suwałki
-54.0895092,22.9237496,16,Kawaleryjska,Suwałki
 54.0895809,22.9214857,16,Bohaterów,Suwałki
 54.0904344,22.9197149,91,Zastawie,Suwałki
 54.0903458,22.9180361,109,Zastawie,Suwałki
@@ -195269,7 +195264,7 @@ lat,lon,housenumber,street,city
 54.0895813,22.9187222,35,Bohaterów,Suwałki
 54.0893543,22.9182609,54,Powstańców Wielkopolskich,Suwałki
 54.089124,22.9218334,20,Kawaleryjska,Suwałki
-54.0896072,22.9236393,20,Artyleryjska,Suwałki
+54.0895284,22.9235058,20,Artyleryjska,Suwałki
 54.0893597,22.9235855,18,Artyleryjska,Suwałki
 54.0903177,22.9177894,113,Zastawie,Suwałki
 54.0899235,22.9192081,40,Bohaterów,Suwałki
@@ -195313,7 +195308,7 @@ lat,lon,housenumber,street,city
 54.0884387,22.9240449,6,Artyleryjska,Suwałki
 54.0888194,22.9252277,5,Kawaleryjska,Suwałki
 54.0887226,22.9238481,10,Artyleryjska,Suwałki
-54.0902699,22.9265026,31,Zastawie,Suwałki
+54.0902257,22.9263621,31,Zastawie,Suwałki
 54.089563,22.9268158,20,Raczkowska,Suwałki
 54.0890907,22.923706,16,Artyleryjska,Suwałki
 54.0880301,22.9254096,34,Raczkowska,Suwałki
@@ -196783,10 +196778,10 @@ lat,lon,housenumber,street,city
 52.4604783,23.0814935,1,Kolejowa,Nurzec-Stacja
 52.4584795,23.0868194,3,Akacjowa,Nurzec-Stacja
 52.4553275,23.0796195,10,Zaolzie,Nurzec-Stacja
-52.4612244,23.0826256,4,Kolejowa,Nurzec-Stacja
+52.4612274,23.0826466,4,Kolejowa,Nurzec-Stacja
 52.4548292,23.0791995,13,Zaolzie,Nurzec-Stacja
 52.4544451,23.0798862,14,Zaolzie,Nurzec-Stacja
-52.4627867,23.0801887,3,Szkolna,Nurzec-Stacja
+52.4627686,23.0801631,3,Szkolna,Nurzec-Stacja
 52.4552605,23.0788286,11,Zaolzie,Nurzec-Stacja
 52.4584588,23.0875246,3,Akacjowa,Nurzec-Stacja
 52.4605709,23.0836478,2,Kolejowa,Nurzec-Stacja
@@ -210019,7 +210014,7 @@ lat,lon,housenumber,street,city
 52.2745718,23.1629491,5,,
 52.2753541,23.1629491,2,,
 52.2759739,23.1639128,1,,
-53.1144815,23.1415283,2/A3,Zachodnia,Białystok
+53.1144747,23.1415052,2/A3,Zachodnia,Białystok
 53.1330395,23.1437429,6,Stołeczna,Białystok
 53.1284071,23.1375306,17,Bohaterów Monte Cassino,Białystok
 53.1306278,23.1376328,2A,Kardynała Stefana Wyszyńskiego,Białystok
@@ -213030,11 +213025,10 @@ lat,lon,housenumber,street,city
 52.5143682,23.0198834,39,,
 52.514207,23.0209112,38,,
 52.5152383,23.0173234,40,,
-52.5414893,23.0439033,37A,,
+52.5414821,23.0439097,37A,,
 52.5719674,23.0755797,5,,
 52.5727495,23.0751085,8,,
-52.5498654,23.0342861,17,,
-52.5466245,23.0380867,1,,
+52.5498653,23.0342862,17,,
 52.5640397,23.0191503,49,,
 52.5620332,23.0460071,37,,
 52.5534625,23.0506011,7,,
@@ -213083,7 +213077,7 @@ lat,lon,housenumber,street,city
 52.5642572,22.9149591,1,,
 52.5654345,22.9073879,31,,
 52.5634347,22.9114898,67,,
-52.5404988,22.8589401,20,,
+52.540468,22.859006,20,,
 52.5404386,22.8562401,17,,
 52.5238971,22.9312629,39c,,
 52.5245857,22.9273359,18a,,
@@ -216609,8 +216603,10 @@ lat,lon,housenumber,street,city
 52.7613561,23.1703425,91A,Brańska,Bielsk Podlaski
 52.7840735,23.1888329,64,Białostocka,Bielsk Podlaski
 52.7755259,23.1987756,5B,Widowska,Bielsk Podlaski
+52.785719,23.1918278,80E,Białostocka,Bielsk Podlaski
 52.780406,23.1886189,6A,Okrężna,Bielsk Podlaski
 52.782612,23.186731,63,Białostocka,Bielsk Podlaski
+52.7859458,23.1894031,80a,Białostocka,Bielsk Podlaski
 52.7757264,23.1749975,41A,Wierzbowa,Bielsk Podlaski
 52.7707476,23.1775038,4A,Zachodnia,Bielsk Podlaski
 52.8098211,23.194005,65A,,
@@ -218918,8 +218914,8 @@ lat,lon,housenumber,street,city
 53.0002058,22.6427027,12,,
 52.999364,22.6427162,11,,
 53.0036903,22.6502898,30,,
-53.0031427,22.6503317,29,,
-53.0032201,22.6489059,32,,
+53.0031427,22.6503317,31,,
+53.0032201,22.6489059,29,,
 53.0030384,22.6487082,28,,
 53.0028966,22.6484414,27,,
 53.0026627,22.648111,26,,
@@ -223804,9 +223800,7 @@ lat,lon,housenumber,street,city
 53.1936397,22.0991073,4,Jedwabieńska,Piątnica Poduchowna
 53.1936615,22.0987256,2,Jedwabieńska,Piątnica Poduchowna
 53.1935628,22.0981318,16,Szkolna,Piątnica Poduchowna
-53.1934551,22.098399,14,Szkolna,Piątnica Poduchowna
 53.193372,22.098562,12,Szkolna,Piątnica Poduchowna
-53.1932304,22.0985792,10,Szkolna,Piątnica Poduchowna
 53.1930614,22.098655,8,Szkolna,Piątnica Poduchowna
 53.1935308,22.0992372,10A,Szkolna,Piątnica Poduchowna
 53.1936009,22.0994598,6,Jedwabieńska,Piątnica Poduchowna
@@ -233245,7 +233239,7 @@ lat,lon,housenumber,street,city
 53.1201703,23.2655293,3,Szpacza,Sobolewo
 53.1233864,23.2658474,8,Wilcza,Sobolewo
 53.1225061,23.2647816,18,Sarnia,Sobolewo
-53.1203467,23.2579801,31,Wiewiórcza,Sobolewo
+53.1205417,23.2580561,31,Wiewiórcza,Sobolewo
 53.1205117,23.2587508,8/4,Zajęcza,Sobolewo
 53.1202542,23.2587836,8/3,Zajęcza,Sobolewo
 53.1202534,23.2591649,8/2,Zajęcza,Sobolewo
@@ -233257,7 +233251,7 @@ lat,lon,housenumber,street,city
 53.1208629,23.2617255,1,Zajęcza,Sobolewo
 53.1204267,23.2609038,6,Zajęcza,Sobolewo
 53.1204599,23.2605407,6/1,Zajęcza,Sobolewo
-53.1208448,23.26109,2/2,Zajęcza,Sobolewo
+53.1208448,23.26109,4,Zajęcza,Sobolewo
 53.1211732,23.2599938,3/2,Borsucza,Sobolewo
 53.1242687,23.2606529,3,Sobolewska,Sobolewo
 53.1236496,23.2576696,18,Wiewiórcza,Sobolewo
@@ -241145,6 +241139,7 @@ lat,lon,housenumber,street,city
 53.1314108,23.1383516,2B,Kardynała Stefana Wyszyńskiego,Białystok
 53.0892907,22.6721974,6,Południowa,Kobylin-Borzymy
 53.0889157,22.6729356,9,Południowa,Kobylin-Borzymy
+53.1448928,23.1108771,10,Łagodna,
 53.1119808,23.0846948,9,Belgijska,Białystok
 53.0953366,22.6254385,11,,
 53.0954665,22.6240763,13,,
@@ -241540,6 +241535,7 @@ lat,lon,housenumber,street,city
 53.9994128,23.0806416,8A,,
 53.9994252,23.0814341,8B,,
 53.9947839,23.0976414,18,,
+54.0047493,23.103327,4,,
 54.0051786,23.1063636,5,,
 54.0054361,23.1068435,7,,
 54.0113595,22.8895741,30,,
@@ -241688,7 +241684,7 @@ lat,lon,housenumber,street,city
 54.0208626,23.3277441,154,,
 53.0928721,23.22969,38,Potokowa,Białystok
 53.104024,23.1202226,2F,Józefa Ignacego Kraszewskiego,Kleosin
-53.7310886,22.6970371,49A,Warszawska,Rajgród
+53.7310991,22.6970488,49A,Warszawska,Rajgród
 53.8064516,22.9636194,86,,
 53.80575,22.967272,7,,
 53.8014277,22.9608455,60A,,
@@ -242747,6 +242743,7 @@ lat,lon,housenumber,street,city
 54.0457875,22.9172783,60,Dubowo I,Suwałki
 54.0539374,22.9097408,11,Brylantowa,Suwałki
 54.3239647,22.974078,9,Wojska Polskiego,Rutka-Tartak
+53.1450461,23.1102192,10,Łagodna,
 53.1623824,22.0780315,3A,Księcia Janusza I,
 53.1549301,23.1894029,28B,Łącznikowa,Białystok
 53.1548531,23.1893073,28A,Łącznikowa,Białystok
@@ -243838,6 +243835,12 @@ lat,lon,housenumber,street,city
 53.9589022,23.1062958,22H,,
 53.95884,23.106123,22G,,
 54.0004439,23.0858072,5A,,
+54.0072087,23.1039704,6,,
+54.0066986,23.1087763,8,,
+54.006688,23.1093986,9,,
+54.0068255,23.110219,10,,
+54.0074531,23.1123219,11,,
+54.0076358,23.1136154,12,,
 54.0441196,23.1299999,33I,,Krasnopol
 54.043853,23.1303098,33H,,Krasnopol
 54.0436174,23.1304427,33G,,Krasnopol
@@ -243869,7 +243872,7 @@ lat,lon,housenumber,street,city
 54.0861048,22.9146482,24,Powstańców Śląskich,Suwałki
 54.0304199,22.9756835,55,,
 54.0295079,22.9790821,71,,
-53.124741,23.1505663,38,Jerzego Waszyngtona,Białystok
+53.1247759,23.1505544,38,Jerzego Waszyngtona,Białystok
 54.081392,22.9272238,12,Białostocka,Suwałki
 54.0816379,22.9268231,3,Ciechanowska,Suwałki
 54.0812012,22.9262531,14,Ciechanowska,Suwałki
@@ -248689,6 +248692,7 @@ lat,lon,housenumber,street,city
 53.128405,23.122412,11A,Marczukowska,Białystok
 53.128429,23.122508,11,Marczukowska,Białystok
 53.109292,23.1967093,6A,Borsucza,Białystok
+54.0085013,23.1030079,6A,,
 54.249642,23.0656732,12A,Lipowa,Szypliszki
 54.2606821,23.0708626,6A,4 Sierpnia,Szypliszki
 54.2599497,23.0637361,24,Tadeusza Kościuszki,Szypliszki
@@ -249609,7 +249613,7 @@ lat,lon,housenumber,street,city
 52.4556329,22.904613,75A,,
 52.4400284,22.8828297,108,Słowiczyńska,Siemiatycze
 52.4412889,22.8871269,11,Słowicza,Siemiatycze
-52.428014,22.871222,46,Grodzieńska,Siemiatycze
+52.4279969,22.8712173,46,Grodzieńska,Siemiatycze
 52.4305092,22.8777143,6,Leśna,Siemiatycze
 52.4334993,22.8859534,5,Obrońców Warszawy,Siemiatycze
 52.4334819,22.8858779,26,Obrońców Westerplatte,Siemiatycze
@@ -262081,7 +262085,7 @@ lat,lon,housenumber,street,city
 53.7318038,23.230731,39,,
 53.7183699,23.165181,36,,
 53.7708505,23.145825,32,,
-53.7206267,23.1112565,25A,,
+53.7206194,23.111237,25A,,
 53.7460595,23.1273645,14,,
 53.7597786,23.1245687,37,,
 53.7304444,23.232715,33,,
@@ -262372,7 +262376,7 @@ lat,lon,housenumber,street,city
 53.7456191,23.2415569,24,,
 53.7256499,23.2011095,27,,
 53.7531213,23.1421022,12,,
-53.7208392,23.1103347,25,,
+53.7208302,23.1103327,25,,
 53.7415466,23.2142652,58,,
 53.7529212,23.1434597,11,,
 53.485613,23.4627488,1A,,
@@ -272854,7 +272858,7 @@ lat,lon,housenumber,street,city
 54.1061125,22.9485636,33,Kolejowa,Suwałki
 54.0976387,22.9288144,38,Tadeusza Kościuszki,Suwałki
 54.0977925,22.929053,40a,Tadeusza Kościuszki,Suwałki
-54.0918958,22.9275183,11,Zastawie,Suwałki
+54.0918708,22.9273838,11,Zastawie,Suwałki
 54.0920153,22.9284413,3,Zastawie,Suwałki
 54.0977604,22.9372857,29g,1 Maja,Suwałki
 54.092815,22.9511012,1a,Sianożęć,Suwałki
@@ -277307,7 +277311,7 @@ lat,lon,housenumber,street,city
 52.422936,22.8775741,10,Ignacego Gilewskiego,Siemiatycze
 52.4232832,22.8784582,10C,Ignacego Gilewskiego,Siemiatycze
 52.4232581,22.8787523,10E,Ignacego Gilewskiego,Siemiatycze
-52.4267203,22.8881713,57,Wysoka,Siemiatycze
+52.4267141,22.8881644,57,Wysoka,Siemiatycze
 52.4300951,22.8898926,11,Kościelna,Siemiatycze
 52.4300534,22.8908424,1,Lawendowa,Siemiatycze
 52.4307741,22.8899291,27,Fiołkowa,Siemiatycze
@@ -277758,7 +277762,7 @@ lat,lon,housenumber,street,city
 53.0844964,23.1195019,7,Dereniowa,Ignatki-Osiedle
 53.0848009,23.1191837,3,Śródleśna,Ignatki-Osiedle
 53.0849249,23.1180089,7,Śródleśna,Ignatki-Osiedle
-53.0857691,23.1155192,37,,
+53.0857691,23.1155192,37,Ogrodowa,Ignatki-Osiedle
 53.0709856,23.0965218,20B,Spokojna,Ignatki
 53.0712041,23.0956442,20D,Spokojna,Ignatki
 53.071284,23.0953155,20E,Spokojna,Ignatki
@@ -281558,7 +281562,7 @@ lat,lon,housenumber,street,city
 53.4196564,21.9532674,17A,,
 53.41263,21.9927746,9A,,
 53.4148139,21.9707272,18,,
-53.424753,21.9879191,10A,,
+53.424745,21.9879308,10A,,
 53.4272137,21.952119,30A,,
 53.4333194,21.9539241,37E,,Stary Gromadzyn
 53.4290412,21.9480933,43B,,
@@ -284353,6 +284357,7 @@ lat,lon,housenumber,street,city
 53.6921764,22.4593277,15,Sosnowa,Bogusze
 53.6935181,22.4605788,17,Szyszkowa,Bogusze
 53.6925127,22.4621196,40,Sosnowa,Bogusze
+53.6928302,22.4666688,82,Bojowników,Bogusze
 53.6942425,22.4696043,14,Poziomkowa,Bogusze
 53.6940867,22.4683154,6,Poziomkowa,Bogusze
 53.1293448,23.1451874,9,Oskara Sosnowskiego,Białystok
@@ -287212,7 +287217,7 @@ lat,lon,housenumber,street,city
 54.0812401,23.2805365,32C,,
 54.1015201,23.3452469,6,Jodłowa,Sejny
 53.1275427,23.1628652,1A,Jerzego Waszyngtona,Białystok
-53.127528,23.1619396,3,Jerzego Waszyngtona,Białystok
+53.1275173,23.1619037,3,Jerzego Waszyngtona,Białystok
 53.4665828,22.1532211,4B,Generała Władysława Sikorskiego,Grabowo
 54.2941654,22.8739815,48,,
 54.2621287,22.8441616,5,,
@@ -287280,7 +287285,7 @@ lat,lon,housenumber,street,city
 53.0933505,23.6538917,10A,Polna,Gródek
 53.0920702,23.6743328,7,Fabryczna,Gródek
 53.0932136,23.6753374,28,Aleksandra i Grzegorza Chodkiewiczów,Gródek
-52.426653,22.8887676,59,Wysoka,Siemiatycze
+52.4266429,22.888749,59,Wysoka,Siemiatycze
 52.419456,22.8657173,9,Franciszka Miłkowskiego,Siemiatycze
 52.4313532,22.8891896,21A,Fiołkowa,Siemiatycze
 52.430774,22.891605,8,Lawendowa,Siemiatycze
@@ -292737,6 +292742,7 @@ lat,lon,housenumber,street,city
 53.1635703,23.109211,42B,Dolna,Białystok
 53.16345,23.10954,40D,Dolna,Białystok
 53.165302,23.11585,15,Chłodna,Białystok
+53.128389,23.119102,77,Hetmańska,Białystok
 53.135868,23.205421,7A,Pieczurki,Białystok
 53.135995,23.20545,7B,Pieczurki,Białystok
 53.136064,23.205465,7C,Pieczurki,Białystok
@@ -292806,7 +292812,7 @@ lat,lon,housenumber,street,city
 52.4279724,22.8758518,23C,Wysoka,Siemiatycze
 52.4279864,22.8757408,23B,Wysoka,Siemiatycze
 52.4271523,22.8791063,50A,Wysoka,Siemiatycze
-52.4265578,22.8895538,61,Wysoka,Siemiatycze
+52.4265526,22.8895257,61,Wysoka,Siemiatycze
 53.1195652,23.0948494,10,Magnoliowa,Białystok
 52.4296251,22.8790243,28A,Górna,Siemiatycze
 52.393306,22.8264867,61,,
@@ -293453,7 +293459,6 @@ lat,lon,housenumber,street,city
 53.1368563,23.2647725,6C,Storczykowa,Grabówka
 53.1367836,23.2646135,6D,Storczykowa,Grabówka
 53.1375042,23.2727095,10C,Wypoczynkowa,Grabówka
-53.1741338,23.1477023,1,Leśna,Wasilków
 53.1437314,23.2403309,3G,Przyjazna,Sowlany
 53.143724,23.2404223,3F,Przyjazna,Sowlany
 53.1437062,23.2406485,3E,Przyjazna,Sowlany
@@ -293551,6 +293556,7 @@ lat,lon,housenumber,street,city
 54.0841279,22.9344427,40B,Sportowa,Suwałki
 54.0841607,22.9350493,40A,Sportowa,Suwałki
 54.084208,22.9356672,40,Sportowa,Suwałki
+53.7247828,22.6792405,4B,Podchoinki,Rajgród
 53.1975416,23.1850659,34,Jurowiecka,Wasilków
 53.1979837,23.1851768,34C,Jurowiecka,Wasilków
 53.1978626,23.1851357,34B,Jurowiecka,Wasilków
@@ -294059,6 +294065,7 @@ lat,lon,housenumber,street,city
 53.0895459,23.0507324,16,Leśna Polana,Niewodnica Kościelna
 53.082215,23.0834439,7,Graniczna,Niewodnica Kościelna
 53.0831449,23.0823667,3,Graniczna,Niewodnica Kościelna
+53.0874673,23.1152272,1,Działkowa,Ignatki-Osiedle
 53.1251379,22.9939291,59,Zastawie I,Choroszcz
 53.1210693,22.9566881,104,Kościukowska,Choroszcz
 53.1258827,22.9648707,65,Kościukowska,Choroszcz
@@ -294363,3 +294370,8 @@ lat,lon,housenumber,street,city
 53.1336603,23.2573449,1A,Jodłowa,Grabówka
 53.1191673,23.235303,10F,Szlachecka,Zaścianki
 52.4276385,22.8575081,21A,Wesoła,Siemiatycze
+53.730656,22.682343,2A,Jaćwieska,Rajgród
+54.0030127,23.0970399,3A,,
+54.0050666,23.0964342,3,,
+53.4218872,22.7965119,2,Bursztynowa,Hornostaje-Osada
+53.6926484,22.4579546,2,Szyszkowa,Bogusze
